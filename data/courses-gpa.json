@@ -213,6 +213,313 @@
     }
   },
   {
+    "CHEM": {
+      "courses": [
+        {
+          "code": "CHEM 101",
+          "name": "Principles of Chemistry I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ömer Dağ",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.58"
+        },
+        {
+          "code": "CHEM 102",
+          "name": "Principles of Chemistry II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Halil İbrahim Okur",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Ferdi Karadaş",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.53"
+        },
+        {
+          "code": "CHEM 111",
+          "name": "Chemistry for the Society and Planet",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Todd James Cowen",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Todd James Cowen",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Engin Umut Akkaya",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Halil İbrahim Okur",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.85"
+        },
+        {
+          "code": "CHEM 120",
+          "name": "Perspectives in Chemistry",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ferdi Karadaş",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.78"
+        },
+        {
+          "code": "CHEM 201",
+          "name": "Materials Science and Technology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Bilge Baytekin",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Burak Aktekin",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.39"
+        },
+        {
+          "code": "CHEM 212",
+          "name": "Analytical Chemistry II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Burak Ülgüt",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.31"
+        },
+        {
+          "code": "CHEM 213",
+          "name": "Analytical Chemistry Laboratory I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Burak Ülgüt",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.84"
+        },
+        {
+          "code": "CHEM 232",
+          "name": "Organic Chemistry II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Bilge Baytekin",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.19"
+        },
+        {
+          "code": "CHEM 236",
+          "name": "Organic Chemistry Laboratory II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Bilge Baytekin",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.88"
+        },
+        {
+          "code": "CHEM 324",
+          "name": "Physical Chemistry II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Emrah Özensoy",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.55"
+        },
+        {
+          "code": "CHEM 327",
+          "name": "Quantum Chemistry",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Fahri Alkan",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.22"
+        },
+        {
+          "code": "CHEM 340",
+          "name": "Inorganic Chemistry Laboratory ",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ömer Dağ",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.37"
+        },
+        {
+          "code": "CHEM 342",
+          "name": "Inorganic Chemistry II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ömer Dağ",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.64"
+        },
+        {
+          "code": "CHEM 422",
+          "name": "Introduction to Statistical Thermodynamics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Fahri Alkan",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.45"
+        },
+        {
+          "code": "CHEM 492",
+          "name": "Senior Project II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ferdi Karadaş",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.15"
+        },
+        {
+          "code": "CHEM 507",
+          "name": "Statistical Thermodynamics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Fahri Alkan",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "CHEM 515",
+          "name": "Molecular Spectroscopy",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Şefik Süzer",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.44"
+        },
+        {
+          "code": "CHEM 521",
+          "name": "Surface Chemistry I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Emrah Özensoy",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.63"
+        },
+        {
+          "code": "CHEM 571",
+          "name": "Special Topics in Organic Chemistry I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Engin Umut Akkaya",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.58"
+        },
+        {
+          "code": "CHEM 591",
+          "name": "Graduate Seminar I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ferdi Karadaş",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "CHEM 599",
+          "name": "Master's Thesis",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ferdi Karadaş",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "CHEM 691",
+          "name": "Advanced Seminar I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ferdi Karadaş",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "CHEM 699",
+          "name": "Ph.D. Dissertation",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ferdi Karadaş",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        }
+      ]
+    }
+  },
+  {
     "COMD": {
       "courses": [
         {
@@ -763,6 +1070,87 @@
     "CS": {
       "courses": [
         {
+          "code": "CS 101",
+          "name": "Algorithms and Programming I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Lori Russell Dağ",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Lori Russell Dağ",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.67"
+        },
+        {
+          "code": "CS 102",
+          "name": "Algorithms and Programming II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Aynur Dayanık",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Aynur Dayanık",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Uğur Güdükbay",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.65"
+        },
+        {
+          "code": "CS 115",
+          "name": "Introduction to Programming in Python",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "İpek Sözen",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Lori Russell Dağ",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "İpek Sözen",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Lori Russell Dağ",
+              "schedule": []
+            },
+            {
+              "number": "6",
+              "instructor": "Aynur Dayanık",
+              "schedule": []
+            },
+            {
+              "number": "7",
+              "instructor": "Aynur Dayanık",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.36"
+        },
+        {
           "code": "CS 154",
           "name": "Introduction to Web Design",
           "sections": [
@@ -785,6 +1173,618 @@
             }
           ],
           "gpa": "2.70"
+        },
+        {
+          "code": "CS 211",
+          "name": "Data Structures",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Selim Aksoy",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Selim Aksoy",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "CS 223",
+          "name": "Digital Design",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Doruk Öner",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Doruk Öner",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.42"
+        },
+        {
+          "code": "CS 224",
+          "name": "Computer Organization",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Fazlı Can",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Fazlı Can",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Fazlı Can",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Fazlı Can",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Ayşegül Dündar Boral",
+              "schedule": []
+            },
+            {
+              "number": "6",
+              "instructor": "Ayşegül Dündar Boral",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.52"
+        },
+        {
+          "code": "CS 281",
+          "name": "Computers and Data Organization",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "İpek Sözen",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "İpek Sözen",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.67"
+        },
+        {
+          "code": "CS 299",
+          "name": "Summer Training I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "CS 311",
+          "name": "Mathematical and Computational Foundations of Artificial Intelligence",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Doruk Öner",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.68"
+        },
+        {
+          "code": "CS 315",
+          "name": "Programming Languages",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Halil Altay Güvenir",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.56"
+        },
+        {
+          "code": "CS 319",
+          "name": "Object-Oriented Software Engineering",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Eray Tüzün",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Eray Tüzün",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Eray Tüzün",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.61"
+        },
+        {
+          "code": "CS 342",
+          "name": "Operating Systems",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Yusuf Sahillioğlu",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Yusuf Sahillioğlu",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Abdullah Talayhan",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.50"
+        },
+        {
+          "code": "CS 353",
+          "name": "Database Systems ",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Özgür Ulusoy",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Özgür Ulusoy",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.46"
+        },
+        {
+          "code": "CS 390",
+          "name": "Individual Research Study",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.59"
+        },
+        {
+          "code": "CS 399",
+          "name": "Summer Training II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "CS 421",
+          "name": "Computer Networks",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ezhan Karaşan",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.80"
+        },
+        {
+          "code": "CS 437",
+          "name": "Software Design Patterns",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Anıl Koyuncu",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.00"
+        },
+        {
+          "code": "CS 449",
+          "name": "Learning for Robotics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Salih Özgür Öğüz",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.98"
+        },
+        {
+          "code": "CS 458",
+          "name": "Software Verification and Validation",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.42"
+        },
+        {
+          "code": "CS 464",
+          "name": "Introduction to Machine Learning",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ercüment Çiçek",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Sinem Sav",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Ercüment Çiçek",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.50"
+        },
+        {
+          "code": "CS 470",
+          "name": "Introduction to Applied Cryptography",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Abdullah Talayhan",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.01"
+        },
+        {
+          "code": "CS 472",
+          "name": "Computer Systems Performance Analysis",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Nail Akar",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "CS 473",
+          "name": "Algorithms I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Salih Özgür Öğüz",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Cevdet Aykanat",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.27"
+        },
+        {
+          "code": "CS 474",
+          "name": "Algorithms II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Cevdet Aykanat",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.83"
+        },
+        {
+          "code": "CS 475",
+          "name": "Data Privacy",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Sinem Sav",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.02"
+        },
+        {
+          "code": "CS 476",
+          "name": "Automata Theory and Formal Languages",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Can Alkan",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Mohammad Mahmoody",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.25"
+        },
+        {
+          "code": "CS 478",
+          "name": "Computational Geometry",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Uğur Güdükbay",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.83"
+        },
+        {
+          "code": "CS 481",
+          "name": "Bioinformatics Algorithms",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Can Alkan",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.39"
+        },
+        {
+          "code": "CS 485",
+          "name": "Deep Generative Networks",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ayşegül Dündar Boral",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.24"
+        },
+        {
+          "code": "CS 489",
+          "name": "Teaching Project in Computer Engineering ",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.89"
+        },
+        {
+          "code": "CS 490",
+          "name": "Senior Research Project",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.92"
+        },
+        {
+          "code": "CS 492",
+          "name": "Senior Design Project II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.78"
+        },
+        {
+          "code": "CS 502",
+          "name": "Algorithms II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Cevdet Aykanat",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.10"
+        },
+        {
+          "code": "CS 519",
+          "name": "Introduction to Applied Cryptography",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Abdullah Talayhan",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.38"
+        },
+        {
+          "code": "CS 537",
+          "name": "Software Design Patterns",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Anıl Koyuncu",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.62"
+        },
+        {
+          "code": "CS 549",
+          "name": "Learning for Robotics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Salih Özgür Öğüz",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.40"
+        },
+        {
+          "code": "CS 564",
+          "name": "Computational Geometry",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Uğur Güdükbay",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.25"
+        },
+        {
+          "code": "CS 573",
+          "name": "Algorithms I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Salih Özgür Öğüz",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Cevdet Aykanat",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.09"
+        },
+        {
+          "code": "CS 577",
+          "name": "Data Privacy",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Sinem Sav",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.62"
+        },
+        {
+          "code": "CS 583",
+          "name": "Bioinformatics Algorithms",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Sinem Sav",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.34"
+        },
+        {
+          "code": "CS 585",
+          "name": "Deep Generative Networks",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ayşegül Dündar Boral",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.69"
+        },
+        {
+          "code": "CS 590",
+          "name": "Research Seminar I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Sinem Sav",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "CS 599",
+          "name": "Master's Thesis",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "CS 690",
+          "name": "Research Seminar II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Doruk Öner",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "CS 699",
+          "name": "Ph.D. Dissertation",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
         }
       ]
     }
@@ -955,7 +1955,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Ardan Özmenoğlu",
+              "instructor": "Staff",
               "schedule": []
             }
           ],
@@ -2228,11 +3228,6 @@
               "number": "6",
               "instructor": "Staff",
               "schedule": []
-            },
-            {
-              "number": "7",
-              "instructor": "Staff",
-              "schedule": []
             }
           ],
           "gpa": "2.25"
@@ -2310,6 +3305,26 @@
             },
             {
               "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "6",
               "instructor": "Staff",
               "schedule": []
             }
@@ -3041,9 +4056,122 @@
               "number": "11",
               "instructor": "Staff",
               "schedule": []
+            },
+            {
+              "number": "12",
+              "instructor": "Staff",
+              "schedule": []
             }
           ],
           "gpa": "2.30"
+        },
+        {
+          "code": "PHYS 124",
+          "name": "Freshman Project",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.69"
+        },
+        {
+          "code": "PHYS 212",
+          "name": "Modern Physics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.37"
+        },
+        {
+          "code": "PHYS 218",
+          "name": "Analytical Mechanics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "1.91"
+        },
+        {
+          "code": "PHYS 242",
+          "name": "Advanced Calculus for Applications in Physics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.09"
+        },
+        {
+          "code": "PHYS 316",
+          "name": "Electromagnetic Theory II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.01"
+        },
+        {
+          "code": "PHYS 326",
+          "name": "Quantum Mechanics II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.71"
+        },
+        {
+          "code": "PHYS 334",
+          "name": "Statistical Physics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.62"
+        },
+        {
+          "code": "PHYS 374",
+          "name": "Experimental Methods of Physics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.21"
+        },
+        {
+          "code": "PHYS 453",
+          "name": "Nuclear and Particle Physics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.27"
         }
       ]
     }
@@ -3524,12 +4652,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Mauro Cazzolla",
+              "instructor": "Bahtınur Gündoğdu",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Mauro Cazzolla",
+              "instructor": "Bahtınur Gündoğdu",
               "schedule": []
             }
           ],
@@ -3541,12 +4669,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Büşra Kurt Uçar",
+              "instructor": "Mauro Cazzolla",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Büşra Kurt Uçar",
+              "instructor": "Mauro Cazzolla",
               "schedule": []
             }
           ],
@@ -3592,12 +4720,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Büşra Kurt Uçar & Barışcan Yılmaz",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Büşra Kurt Uçar & Barışcan Yılmaz",
               "schedule": []
             }
           ],
@@ -3626,7 +4754,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Zeynep Şengel & Safiye Bal Kuzucu",
               "schedule": []
             }
           ],
@@ -3650,7 +4778,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Fatma Aksoy",
               "schedule": []
             }
           ],
@@ -3681,23 +4809,16 @@
           "gpa": "0.00"
         },
         {
-          "code": "TRIN 470",
-          "name": "Translation for EU and International Institutions ",
-          "sections": [
-            {
-              "number": "1",
-              "instructor": "Staff",
-              "schedule": []
-            }
-          ],
-          "gpa": "3.08"
-        },
-        {
           "code": "TRIN 473",
           "name": "Advanced Turkish Communication",
           "sections": [
             {
               "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
               "instructor": "Staff",
               "schedule": []
             }
@@ -3710,7 +4831,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Duygu Duman",
               "schedule": []
             }
           ],
@@ -3722,7 +4843,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Zeynep Şengel",
               "schedule": []
             }
           ],
@@ -3734,7 +4855,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Büşra Kurt Uçar",
               "schedule": []
             }
           ],
@@ -3746,7 +4867,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Zeynep Şengel & Safiye Bal Kuzucu",
               "schedule": []
             }
           ],
@@ -3758,12 +4879,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Esmaeil Kalantari",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Esmaeil Kalantari",
               "schedule": []
             }
           ],

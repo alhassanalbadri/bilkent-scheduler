@@ -1,5 +1,126 @@
 [
   {
+    "ADA": {
+      "courses": [
+        {
+          "code": "ADA 131",
+          "name": "Architectural Drawing",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Yiğit Acar",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.36"
+        },
+        {
+          "code": "ADA 134",
+          "name": "Designing with Digital Media",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Yiğit Acar",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Carolina Belen Espinoza Sanhueza",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.43"
+        },
+        {
+          "code": "ADA 264",
+          "name": "History of Built Environment II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Semra Horuz",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Pınar Sezginalp",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Aslıhan Günhan Çalışkan",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Aslıhan Günhan Çalışkan",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.37"
+        },
+        {
+          "code": "ADA 265",
+          "name": "How Houses Build People",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Segah Sak",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Segah Sak",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Cem Dedekargınoğlu",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Cem Dedekargınoğlu",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Emine Çiğdem Asrav",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.99"
+        },
+        {
+          "code": "ADA 401",
+          "name": "Nexus:Creative Explorations Lab",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Onur Tümtürk",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Serra Çağatay",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.92"
+        }
+      ]
+    }
+  },
+  {
     "AMER": {
       "courses": [
         {
@@ -419,6 +540,18 @@
             }
           ],
           "gpa": "3.15"
+        },
+        {
+          "code": "CHEM 493",
+          "name": "Capstone Project",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ferdi Karadaş",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.60"
         },
         {
           "code": "CHEM 507",
@@ -1151,6 +1284,100 @@
           "gpa": "2.36"
         },
         {
+          "code": "CS 121",
+          "name": "Introduction to Computer Applications and Programming",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Rabia Üşenmez",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Rabia Üşenmez",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Ayışığı Başak Sevdik Çallı",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Sibel Uğurlubilek",
+              "schedule": []
+            },
+            {
+              "number": "6",
+              "instructor": "Sibel Uğurlubilek",
+              "schedule": []
+            },
+            {
+              "number": "7",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "8",
+              "instructor": "Sibel Uğurlubilek",
+              "schedule": []
+            },
+            {
+              "number": "9",
+              "instructor": "Sibel Uğurlubilek",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.55"
+        },
+        {
+          "code": "CS 125",
+          "name": "Introduction to Data Analysis for Social Sciences",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ayışığı Başak Sevdik Çallı",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Rabia Üşenmez",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Ayışığı Başak Sevdik Çallı",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "6",
+              "instructor": "Ayışığı Başak Sevdik Çallı",
+              "schedule": []
+            },
+            {
+              "number": "7",
+              "instructor": "Rabia Üşenmez",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.34"
+        },
+        {
           "code": "CS 154",
           "name": "Introduction to Web Design",
           "sections": [
@@ -1277,7 +1504,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Salih Özgür Öğüz & Yusuf Sahillioğlu",
               "schedule": []
             }
           ],
@@ -1374,7 +1601,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Özgür Ulusoy",
               "schedule": []
             }
           ],
@@ -1386,7 +1613,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Salih Özgür Öğüz & Yusuf Sahillioğlu",
               "schedule": []
             }
           ],
@@ -1485,7 +1712,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Nail Akar",
+              "instructor": "Staff",
               "schedule": []
             }
           ]
@@ -1590,7 +1817,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Özgür Ulusoy",
               "schedule": []
             }
           ],
@@ -1602,7 +1829,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Özgür Ulusoy",
               "schedule": []
             }
           ],
@@ -1720,7 +1947,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Sinem Sav",
+              "instructor": "Can Alkan",
               "schedule": []
             }
           ],
@@ -1744,7 +1971,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Sinem Sav",
+              "instructor": "Sinem Sav & Doruk Öner",
               "schedule": []
             }
           ],
@@ -1756,7 +1983,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Can Alkan",
               "schedule": []
             }
           ],
@@ -1768,7 +1995,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Doruk Öner",
+              "instructor": "Sinem Sav & Doruk Öner",
               "schedule": []
             }
           ],
@@ -1780,7 +2007,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Can Alkan",
               "schedule": []
             }
           ],
@@ -3051,7 +3278,7 @@
           "sections": [
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Oktan Nalbantoğlu",
               "schedule": []
             }
           ],
@@ -3548,26 +3775,346 @@
     "MBG": {
       "courses": [
         {
+          "code": "MBG 102",
+          "name": "Biology II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Nikhil Gupta",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.73"
+        },
+        {
           "code": "MBG 110",
           "name": "Introduction to Modern Biology",
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Ergül Dilan Çelebi",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Ergül Dilan Çelebi",
               "schedule": []
             },
             {
               "number": "3",
-              "instructor": "Staff",
+              "instructor": "Volkan Yazar",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Volkan Yazar",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Tayfun Özçelik",
+              "schedule": []
+            },
+            {
+              "number": "6",
+              "instructor": "Tayfun Özçelik",
+              "schedule": []
+            },
+            {
+              "number": "7",
+              "instructor": "Pınar Önal",
               "schedule": []
             }
           ],
           "gpa": "2.80"
+        },
+        {
+          "code": "MBG 222",
+          "name": "Fundamentals of Molecular Genetics ",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Pınar Önal",
+              "schedule": []
+            }
+          ],
+          "gpa": "1.74"
+        },
+        {
+          "code": "MBG 223",
+          "name": "Molecular Genetics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Pınar Önal",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.81"
+        },
+        {
+          "code": "MBG 230",
+          "name": "Experimental Approaches in Molecular and Cellular Biology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Işık Yuluğ",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.73"
+        },
+        {
+          "code": "MBG 291",
+          "name": "Summer Practice I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ergül Dilan Çelebi",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "MBG 302",
+          "name": "Molecular Biology of the Cell II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Onur Çizmecioğlu",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.80"
+        },
+        {
+          "code": "MBG 312",
+          "name": "Biochemistry II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.96"
+        },
+        {
+          "code": "MBG 316",
+          "name": "Physiology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Turgay Dalkara",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.95"
+        },
+        {
+          "code": "MBG 338",
+          "name": "Microbiology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ergül Dilan Çelebi",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.88"
+        },
+        {
+          "code": "MBG 391",
+          "name": "Summer Practice II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ergül Dilan Çelebi",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "MBG 418",
+          "name": "Genomics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "İlyas Chachoua",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.29"
+        },
+        {
+          "code": "MBG 470",
+          "name": "Immunology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Işık Yuluğ",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.31"
+        },
+        {
+          "code": "MBG 472",
+          "name": "Introduction to Stem Cells",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Özlen Konu Karakayalı",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.30"
+        },
+        {
+          "code": "MBG 487",
+          "name": "Special Techniques in Molecular Genetics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Işık Yuluğ",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.37"
+        },
+        {
+          "code": "MBG 491",
+          "name": "Senior Project I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Nikhil Gupta",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.93"
+        },
+        {
+          "code": "MBG 492",
+          "name": "Senior Project with Thesis",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Nikhil Gupta",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.86"
+        },
+        {
+          "code": "MBG 505",
+          "name": "Advanced Molecular Genetics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "İlyas Chachoua",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.84"
+        },
+        {
+          "code": "MBG 510",
+          "name": "Special Topics in Molecular Biology II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Fulya Türker",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.89"
+        },
+        {
+          "code": "MBG 513",
+          "name": "Bioinformatics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Özlen Konu Karakayalı",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.89"
+        },
+        {
+          "code": "MBG 599",
+          "name": "Master's Thesis",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Fulya Türker",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "MBG 602",
+          "name": "Molecular and Cellular Immunology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Işık Yuluğ",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.41"
+        },
+        {
+          "code": "MBG 603",
+          "name": "Molecular Bases of Cancer",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Onur Çizmecioğlu",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.56"
+        },
+        {
+          "code": "MBG 617",
+          "name": "Experimental Molecular Biology and Genetics II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Fulya Türker",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.99"
+        },
+        {
+          "code": "MBG 624",
+          "name": "Seminars in Molecular Genetics II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Fulya Türker",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "MBG 699",
+          "name": "Ph.D. Dissertation",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Fulya Türker",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
         }
       ]
     }
@@ -3877,6 +4424,18 @@
           "gpa": "3.04"
         },
         {
+          "code": "ME 565",
+          "name": "Dynamics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Evren Samur",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.50"
+        },
+        {
           "code": "ME 580",
           "name": "Introduction to MEMS and Micro Systems",
           "sections": [
@@ -3955,6 +4514,872 @@
             {
               "number": "1",
               "instructor": "İlker Temizer",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        }
+      ]
+    }
+  },
+  {
+    "MSC": {
+      "courses": [
+        {
+          "code": "MSC 100",
+          "name": "Freshman Concert",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Onur Türkmen",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "MSC 103",
+          "name": "Symphony Orchestra I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Işın Metin",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.65"
+        },
+        {
+          "code": "MSC 104",
+          "name": "Symphony Orchestra II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Işın Metin",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.40"
+        },
+        {
+          "code": "MSC 106",
+          "name": "Ear Training for Non-Majors II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Nino Skhvitaridze Gagua",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.09"
+        },
+        {
+          "code": "MSC 110",
+          "name": "The Culture and Basics of Music Making",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Aylin Yılmaz Çelov",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Aylin Yılmaz Çelov",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Aylin Yılmaz Çelov",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Aylin Yılmaz Çelov",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.06"
+        },
+        {
+          "code": "MSC 112",
+          "name": "Composition II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Onur Yıldırım",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Tahsin Tolga Yayalar",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Onur Türkmen",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Onur Türkmen",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Ülkemin Akbaş",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.49"
+        },
+        {
+          "code": "MSC 114",
+          "name": "Instrumentation ",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Onur Yıldırım",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.81"
+        },
+        {
+          "code": "MSC 122",
+          "name": "Fundamentals of Musicianship II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ülkemin Akbaş",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "MSC 132",
+          "name": "Instrument II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Tijana Silinger",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Leonid Volkov",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Gamze Kırtıl",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Kağan Korad",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Kağan Korad",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.72"
+        },
+        {
+          "code": "MSC 152",
+          "name": "Singing Voice II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Greta Adalheid Feeney",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Greta Adalheid Feeney",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Greta Adalheid Feeney",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Greta Adalheid Feeney",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.37"
+        },
+        {
+          "code": "MSC 153",
+          "name": "Bilkent Chorale I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Muhammed Yusuf Şahin",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.71"
+        },
+        {
+          "code": "MSC 154",
+          "name": "Bilkent Chorale II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Muhammed Yusuf Şahin",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.91"
+        },
+        {
+          "code": "MSC 156",
+          "name": "Diction for Singers German/ French",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Greta Adalheid Feeney",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.86"
+        },
+        {
+          "code": "MSC 172",
+          "name": "Theory II: Harmony and Voice Leading",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Yiğit Aydın",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.67"
+        },
+        {
+          "code": "MSC 174",
+          "name": "Opera and Instrumental Music in the Baroque Period",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Onur Türkmen",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.99"
+        },
+        {
+          "code": "MSC 182",
+          "name": "Ear Training II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ülkemin Akbaş",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.33"
+        },
+        {
+          "code": "MSC 200",
+          "name": "Career and Professional Development for Musicians",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Işın Metin & Kağan Korad & Tahsin Tolga Yayalar & Aylin Yılmaz Çelov & Onur Yıldırım",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "MSC 203",
+          "name": "Symphony Orchestra III",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Işın Metin",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.83"
+        },
+        {
+          "code": "MSC 204",
+          "name": "Symphony Orchestra IV",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Işın Metin",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.59"
+        },
+        {
+          "code": "MSC 212",
+          "name": "Composition IV",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ülkemin Akbaş",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.61"
+        },
+        {
+          "code": "MSC 231",
+          "name": "Instrument III",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Süreyya Defne",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.08"
+        },
+        {
+          "code": "MSC 232",
+          "name": "Instrument IV",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Selen Özyıldırım",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "İmge Tilif Yalçınkaya",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Kağan Korad",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.09"
+        },
+        {
+          "code": "MSC 250",
+          "name": "Singing for Theatre II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Cem Berkan Değirmen",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.99"
+        },
+        {
+          "code": "MSC 253",
+          "name": "Bilkent Chorale III",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Muhammed Yusuf Şahin",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.19"
+        },
+        {
+          "code": "MSC 254",
+          "name": "Bilkent Chorale IV",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Muhammed Yusuf Şahin",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.95"
+        },
+        {
+          "code": "MSC 256",
+          "name": "Vocal Literature German/French",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Asude Nil Nihan Turnagöl",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.04"
+        },
+        {
+          "code": "MSC 257",
+          "name": "Opera Studio I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Greta Adalheid Feeney",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MSC 272",
+          "name": "Theory IV: Classical Form",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Yiğit Aydın",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.97"
+        },
+        {
+          "code": "MSC 274",
+          "name": "19th Century Music and Modernity",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Onur Türkmen",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.48"
+        },
+        {
+          "code": "MSC 300",
+          "name": "Junior Concert",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Onur Türkmen",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "MSC 303",
+          "name": "Symphony Orchestra V",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Işın Metin",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.29"
+        },
+        {
+          "code": "MSC 304",
+          "name": "Symphony Orchestra VI",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Işın Metin",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.78"
+        },
+        {
+          "code": "MSC 311",
+          "name": "Composition V",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Tahsin Tolga Yayalar",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.44"
+        },
+        {
+          "code": "MSC 312",
+          "name": "Composition VI",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Onur Yıldırım",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Ülkemin Akbaş",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.80"
+        },
+        {
+          "code": "MSC 316",
+          "name": "Score Reading II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Işın Metin",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.41"
+        },
+        {
+          "code": "MSC 322",
+          "name": "Post - Tonal Theory",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Tahsin Tolga Yayalar",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.14"
+        },
+        {
+          "code": "MSC 326",
+          "name": "Conducting I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Işın Metin",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.07"
+        },
+        {
+          "code": "MSC 331",
+          "name": "Instrument V",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Verda Çavuşoğlu",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.29"
+        },
+        {
+          "code": "MSC 332",
+          "name": "Instrument VI",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Davut Aliyev",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Zerin Rasul",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Zerin Rasul",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Kağan Korad",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.93"
+        },
+        {
+          "code": "MSC 352",
+          "name": "Singing Voice VI",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Greta Adalheid Feeney",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Greta Adalheid Feeney",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Greta Adalheid Feeney",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.40"
+        },
+        {
+          "code": "MSC 353",
+          "name": "Bilkent Chorale V",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Muhammed Yusuf Şahin",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.00"
+        },
+        {
+          "code": "MSC 354",
+          "name": "Bilkent Chorale VI",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Muhammed Yusuf Şahin",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.91"
+        },
+        {
+          "code": "MSC 356",
+          "name": "Pedagogy II: Technique Applications",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Greta Adalheid Feeney",
+              "schedule": []
+            }
+          ],
+          "gpa": "4.00"
+        },
+        {
+          "code": "MSC 399",
+          "name": "Summer Practice",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "MSC 403",
+          "name": "Symphony Orchestra VII",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Işın Metin",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.62"
+        },
+        {
+          "code": "MSC 404",
+          "name": "Symphony Orchestra VIII",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Işın Metin",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.69"
+        },
+        {
+          "code": "MSC 411",
+          "name": "Composition VII",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Onur Türkmen",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.01"
+        },
+        {
+          "code": "MSC 412",
+          "name": "Composition VIII: Graduation Project",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Onur Türkmen",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Tahsin Tolga Yayalar",
+              "schedule": []
+            }
+          ],
+          "gpa": "1.75"
+        },
+        {
+          "code": "MSC 427",
+          "name": "Conducting IV",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Işın Metin",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.67"
+        },
+        {
+          "code": "MSC 432",
+          "name": "Instrument VIII: Graduation Concert",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Gülnara Aziz",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Davut Aliyev",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Onurcan Çağatay",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "İmge Tilif Yalçınkaya",
+              "schedule": []
+            }
+          ],
+          "gpa": "1.83"
+        },
+        {
+          "code": "MSC 452",
+          "name": "Singing VIII: Graduation Concert",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Greta Adalheid Feeney",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Greta Adalheid Feeney",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.85"
+        },
+        {
+          "code": "MSC 453",
+          "name": "Bilkent Chorale VII ",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Muhammed Yusuf Şahin",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.67"
+        },
+        {
+          "code": "MSC 454",
+          "name": "Bilkent Chorale VIII",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Muhammed Yusuf Şahin",
+              "schedule": []
+            }
+          ],
+          "gpa": "4.00"
+        },
+        {
+          "code": "MSC 500",
+          "name": "Department Seminar",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "İmge Tilif Yalçınkaya",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Zerin Rasul",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Tahsin Tolga Yayalar",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Burak Onur Erdem",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "MSC 521",
+          "name": "Master's Lecture Recital",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "İmge Tilif Yalçınkaya",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Zerin Rasul",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Burak Onur Erdem",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.90"
+        },
+        {
+          "code": "MSC 525",
+          "name": "Bilkent Ensembles",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Zerin Rasul",
+              "schedule": []
+            }
+          ],
+          "gpa": "4.00"
+        },
+        {
+          "code": "MSC 541",
+          "name": "Master's Final Concert",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Burak Onur Erdem",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.83"
+        },
+        {
+          "code": "MSC 599",
+          "name": "Master's Thesis",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Onur Türkmen",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Onur Yıldırım",
               "schedule": []
             }
           ],
@@ -4618,12 +6043,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Fatma Aksoy",
+              "instructor": "Staff",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Fatma Aksoy",
+              "instructor": "Staff",
               "schedule": []
             }
           ],
@@ -4635,12 +6060,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Büşra Kurt Uçar",
+              "instructor": "Staff",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Büşra Kurt Uçar",
+              "instructor": "Staff",
               "schedule": []
             }
           ],
@@ -4652,12 +6077,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Bahtınur Gündoğdu",
+              "instructor": "Staff",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Bahtınur Gündoğdu",
+              "instructor": "Staff",
               "schedule": []
             }
           ],
@@ -4669,12 +6094,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Mauro Cazzolla",
+              "instructor": "Staff",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Mauro Cazzolla",
+              "instructor": "Staff",
               "schedule": []
             }
           ],
@@ -4686,12 +6111,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Zachary Murphy King",
+              "instructor": "Staff",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Zachary Murphy King",
+              "instructor": "Staff",
               "schedule": []
             }
           ],
@@ -4703,12 +6128,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Fatma Aksoy",
+              "instructor": "Staff",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Fatma Aksoy",
+              "instructor": "Staff",
               "schedule": []
             }
           ],
@@ -4720,12 +6145,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Büşra Kurt Uçar & Barışcan Yılmaz",
+              "instructor": "Staff",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Büşra Kurt Uçar & Barışcan Yılmaz",
+              "instructor": "Staff",
               "schedule": []
             }
           ],
@@ -4737,12 +6162,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Safiye Bal Kuzucu",
+              "instructor": "Staff",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Safiye Bal Kuzucu",
+              "instructor": "Staff",
               "schedule": []
             }
           ],
@@ -4754,7 +6179,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Zeynep Şengel & Safiye Bal Kuzucu",
+              "instructor": "Staff",
               "schedule": []
             }
           ],
@@ -4778,7 +6203,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Fatma Aksoy",
+              "instructor": "Staff",
               "schedule": []
             }
           ],
@@ -4802,7 +6227,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Duygu Duman",
               "schedule": []
             }
           ],
@@ -4831,7 +6256,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Duygu Duman",
+              "instructor": "Staff",
               "schedule": []
             }
           ],
@@ -4843,7 +6268,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Zeynep Şengel",
+              "instructor": "Staff",
               "schedule": []
             }
           ],
@@ -4855,7 +6280,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Büşra Kurt Uçar",
+              "instructor": "Staff",
               "schedule": []
             }
           ],
@@ -4867,7 +6292,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Zeynep Şengel & Safiye Bal Kuzucu",
+              "instructor": "Staff",
               "schedule": []
             }
           ],
@@ -4879,12 +6304,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Esmaeil Kalantari",
+              "instructor": "Staff",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Esmaeil Kalantari",
+              "instructor": "Staff",
               "schedule": []
             }
           ],

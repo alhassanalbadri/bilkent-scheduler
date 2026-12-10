@@ -29,7 +29,7 @@
             },
             {
               "number": "3",
-              "instructor": "Staff",
+              "instructor": "Berfin Yıldız",
               "schedule": []
             },
             {
@@ -71,27 +71,22 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Segah Sak",
+              "instructor": "Cem Dedekargınoğlu",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Segah Sak",
+              "instructor": "Cem Dedekargınoğlu",
               "schedule": []
             },
             {
               "number": "3",
-              "instructor": "Cem Dedekargınoğlu",
+              "instructor": "Emine Çiğdem Asrav",
               "schedule": []
             },
             {
               "number": "4",
-              "instructor": "Cem Dedekargınoğlu",
-              "schedule": []
-            },
-            {
-              "number": "5",
-              "instructor": "Emine Çiğdem Asrav",
+              "instructor": "Staff",
               "schedule": []
             }
           ]
@@ -308,6 +303,164 @@
             {
               "number": "2",
               "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "ARCH": {
+      "courses": [
+        {
+          "code": "ARCH 202",
+          "name": "Architectural Design Studio II",
+          "sections": [
+            {
+              "number": "5",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ARCH 231",
+          "name": "Statics and Strength of Materials",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Valentina Beatini",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Valentina Beatini",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ARCH 252",
+          "name": "Construction and Materials",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ARCH 302",
+          "name": "Architectural Design Studio IV",
+          "sections": [
+            {
+              "number": "5",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ARCH 332",
+          "name": "Structural Design II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Aysu Berk Haznedaroğlu",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Aysu Berk Haznedaroğlu",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ARCH 342",
+          "name": "Environmental Technologies and Artificial Intelligence Based Analysis",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Özge Selen Duran",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ARCH 402",
+          "name": "Architectural Design Studio VI",
+          "sections": [
+            {
+              "number": "5",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ARCH 411",
+          "name": "Conservation of Historical Environments",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ayşe Henry",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ARCH 418",
+          "name": "Professional Practice",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Özge Selen Duran",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ARCH 465",
+          "name": "Contemporary Architecture and Theory",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Giorgio Gasco",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ARCH 515",
+          "name": "Topics in Architectural Technology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Carolina Belen Espinoza Sanhueza",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ARCH 550",
+          "name": "Current Issues in Architectural Design",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Giorgio Gasco",
               "schedule": []
             }
           ]
@@ -611,6 +764,111 @@
     }
   },
   {
+    "CI": {
+      "courses": [
+        {
+          "code": "CI 507",
+          "name": "Educational Research",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Alipaşa Ayas",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "CI 509",
+          "name": "Thesis Seminar I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "CI 518",
+          "name": "Science of Learning",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Elanur Yılmaz Na",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "CI 532",
+          "name": "Written Academic Discourse ",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Mehmet Sak",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "CI 599",
+          "name": "Master's Thesis",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "CI 604",
+          "name": "Educational Statistics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Sezai Kocabaş",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "CI 608",
+          "name": "Current Trends and Issues in Educational Technology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Armağan Ateşkan",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "CI 690",
+          "name": "Dissertation Seminar",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "CI 699",
+          "name": "Ph.D. Dissertation",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
     "COMD": {
       "courses": [
         {
@@ -667,6 +925,17 @@
             {
               "number": "2",
               "instructor": "Burak Özçetin",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "COMD 205",
+          "name": "Digital Photography",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
               "schedule": []
             }
           ]
@@ -802,11 +1071,6 @@
               "number": "1",
               "instructor": "Boran Aksoy",
               "schedule": []
-            },
-            {
-              "number": "2",
-              "instructor": "Staff",
-              "schedule": []
             }
           ]
         },
@@ -853,7 +1117,7 @@
             },
             {
               "number": "2",
-              "instructor": "Deniz Erbil",
+              "instructor": "Staff",
               "schedule": []
             },
             {
@@ -863,17 +1127,17 @@
             },
             {
               "number": "4",
-              "instructor": "Staff",
+              "instructor": "Çavlan Başarır",
               "schedule": []
             },
             {
               "number": "5",
-              "instructor": "Staff",
+              "instructor": "Deniz Erbil",
               "schedule": []
             },
             {
               "number": "6",
-              "instructor": "Staff",
+              "instructor": "Çavlan Başarır",
               "schedule": []
             },
             {
@@ -919,6 +1183,11 @@
           "sections": [
             {
               "number": "1",
+              "instructor": "Ufuk Önen",
+              "schedule": []
+            },
+            {
+              "number": "2",
               "instructor": "Ufuk Önen",
               "schedule": []
             }
@@ -1306,7 +1575,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Serdar Bilici",
               "schedule": []
             }
           ]
@@ -1616,7 +1885,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Nail Akar",
               "schedule": []
             }
           ]
@@ -1901,12 +2170,249 @@
     "CTIS": {
       "courses": [
         {
+          "code": "CTIS 151",
+          "name": "Introduction to Programming",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "CTIS 152",
+          "name": "Algorithms and Data Structures",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "6",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "CTIS 163",
+          "name": "Discrete Mathematics ",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "CTIS 165",
+          "name": "Fundamentals of Information Systems",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "CTIS 166",
+          "name": "Information Technologies",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
           "code": "CTIS 186",
           "name": "Business Computer Applications",
           "sections": [
             {
               "number": "1",
               "instructor": "Jamel Ben Chafra",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "CTIS 221",
+          "name": "Object Oriented Programming",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "CTIS 222",
+          "name": "Object Oriented Analysis and Design",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "CTIS 256",
+          "name": "Introduction to Backend Development",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "CTIS 259",
+          "name": "Database Management Systems and Applications",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "CTIS 261",
+          "name": "Fundamentals of Computer Networks",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "CTIS 264",
+          "name": "Computer Algorithms",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "CTIS 266",
+          "name": "Applied Linear Algebra for Artificial Intelligence",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
               "schedule": []
             }
           ]
@@ -1932,6 +2438,1493 @@
               "schedule": []
             }
           ]
+        },
+        {
+          "code": "CTIS 310",
+          "name": "Semester Internship",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "6",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "7",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "8",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "9",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "10",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "11",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "CTIS 359",
+          "name": "Principles of Software Engineering",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "CTIS 365",
+          "name": "Applied Data Analysis",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "CTIS 456",
+          "name": "Senior Project II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "6",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "7",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "8",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "9",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "10",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "11",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "12",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "13",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "14",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "15",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "16",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "17",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "18",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "19",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "20",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "CTIS 487",
+          "name": "Mobile Application Development",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "CTIS 496",
+          "name": "Computer and Network Security",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "ECON": {
+      "courses": [
+        {
+          "code": "ECON 101",
+          "name": "Introduction to Microeconomics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Arda Gitmez",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Arda Gitmez",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Arda Gitmez",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Arda Gitmez",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Arda Gitmez",
+              "schedule": []
+            },
+            {
+              "number": "6",
+              "instructor": "Arda Gitmez",
+              "schedule": []
+            },
+            {
+              "number": "7",
+              "instructor": "Arda Gitmez",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ECON 102",
+          "name": "Introduction to Macroeconomics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ali Hakan Kara",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Ali Hakan Kara",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Ali Hakan Kara",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Ali Hakan Kara",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Ali Hakan Kara",
+              "schedule": []
+            },
+            {
+              "number": "6",
+              "instructor": "Ali Hakan Kara",
+              "schedule": []
+            },
+            {
+              "number": "7",
+              "instructor": "Fatma Taşkın",
+              "schedule": []
+            },
+            {
+              "number": "8",
+              "instructor": "Fatma Taşkın",
+              "schedule": []
+            },
+            {
+              "number": "9",
+              "instructor": "Fatma Taşkın",
+              "schedule": []
+            },
+            {
+              "number": "10",
+              "instructor": "Fatma Taşkın",
+              "schedule": []
+            },
+            {
+              "number": "11",
+              "instructor": "Fatma Taşkın",
+              "schedule": []
+            },
+            {
+              "number": "12",
+              "instructor": "Fatma Taşkın",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ECON 103",
+          "name": "Principles of Economics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Güneş Karamullaoğlu",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "6",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ECON 107",
+          "name": "Principles of Microeconomics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Hakan Berument",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Çağla Ökten",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Taner Yiğit",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ECON 108",
+          "name": "Principles of Macroeconomics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Bilin Neyaptı",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Türkan Mine Kara",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ECON 203",
+          "name": "Microeconomics: Competitive Markets",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Changwoo Park",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ECON 204",
+          "name": "Microeconomics: Strategic Interactions",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Kemal Yıldız & Changwoo Park",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ECON 205",
+          "name": "Macroeconomics: Business Cycles",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Burçin Kısacıkoğlu",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Burçin Kısacıkoğlu",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Burçin Kısacıkoğlu",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Burçin Kısacıkoğlu",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ECON 206",
+          "name": "Macroeconomics: Growth",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Özlem Kına",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ECON 207",
+          "name": "Economic Theory for Engineers",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ECON 221",
+          "name": "Probability and Statistical Distributions",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "6",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ECON 222",
+          "name": "Statistical Estimation and Inference",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "6",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "7",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "8",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "9",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "10",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ECON 225",
+          "name": "Mathematics for Economists",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Tarık Kara",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Tarık Kara",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ECON 301",
+          "name": "Econometrics ",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Taner Yiğit",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ECON 363",
+          "name": "Development of Economic Thought",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Türkan Mine Kara",
+              "schedule": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "EDEB": {
+      "courses": [
+        {
+          "code": "EDEB 201",
+          "name": "Introduction to Turkish Fiction",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Seda Uyanık Tanrıverdi",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Mehmet Kalpaklı",
+              "schedule": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "EDU": {
+      "courses": [
+        {
+          "code": "EDU 102",
+          "name": "Educational Foundation II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Sezai Kocabaş",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EDU 114",
+          "name": "Fundamentals of Science and Its Applications",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Elanur Yılmaz Na",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EDU 303",
+          "name": "Ethics, Morals and Values in Education (in Turkish)",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Sezai Kocabaş",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EDU 304",
+          "name": "Turkish Education System and School Administration",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EDU 306",
+          "name": "Special Education and Inclusion",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EDU 308",
+          "name": "School Experience II ",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Armağan Ateşkan",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EDU 311",
+          "name": "Teaching Life and Social Studies",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Elanur Yılmaz Na",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EDU 316",
+          "name": "Teaching Religious Culture and Ethics (in Turkish)",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "EEE": {
+      "courses": [
+        {
+          "code": "EEE 102",
+          "name": "Digital Logic Design",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ergin Atalar",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Ergin Atalar",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Süleyman Serdar Kozat",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 202",
+          "name": "Circuit Theory",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ömer Morgül",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Ömer Morgül",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Levent Onural",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 211",
+          "name": "Analog Electronics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Melih Baştopçu",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 212",
+          "name": "Microcontrollers and Embedded Systems",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Aykut Koç",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Recep Can Yavaş",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Aykut Koç",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 299",
+          "name": "Summer Training I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Tolga Çukur",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 313",
+          "name": "Electronic Circuit Design",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Abdullah Atalar",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Abdullah Atalar",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 321",
+          "name": "Signals and Systems",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Haldun Özaktaş",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Haldun Özaktaş",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 342",
+          "name": "Feedback Control Systems",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Hitay Özbay",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Hitay Özbay",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 351",
+          "name": "Engineering Electromagnetics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 361",
+          "name": "Linear Algebra in Data Analysis and Machine Learning",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Orhan Arıkan",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 391",
+          "name": "Basics of Signals and Systems",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Billur Barshan",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 392",
+          "name": "Individual Research Study",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 399",
+          "name": "Summer Training II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Tolga Çukur",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 415",
+          "name": "Analog CMOS Integrated Circuits",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Erdinç Tatar",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 424",
+          "name": "Digital Signal Processing",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Süleyman Serdar Kozat",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 429",
+          "name": "Photonics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Orhan Aytür",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 431",
+          "name": "Digital Communications",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Tolga Mete Duman",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 432",
+          "name": "Advanced Digital Communications",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Özlem Tuğfe Demir",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 443",
+          "name": "Neural Networks",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Tolga Çukur",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 447",
+          "name": "Introduction to Robotics ",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Billur Barshan",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 448",
+          "name": "Reinforcement Learning and Dynamic Programming",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Muhammed Ömer Sayın",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 452",
+          "name": "Antenna Engineering",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Vakur Ertürk",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 473",
+          "name": "Medical Imaging",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Emine Ülkü Sarıtaş",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 485",
+          "name": "Statistical Learning and Data Analytics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Cem Tekin",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 491",
+          "name": "Electrical and Electronics Engineering Design I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "İsmail Enis Ungan",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 492",
+          "name": "Senior Project",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 494",
+          "name": "Industrial Design Project II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Mehmet Alper Kutay",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Mehmet Alper Kutay",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 495",
+          "name": "Electrical and Electronics Engineering Design II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Mehmet Alper Kutay",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 497",
+          "name": "Digital Signal Processing Laboratory",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Burak Soner",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 515",
+          "name": "Analog CMOS Integrated Circuits",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Erdinç Tatar",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 521",
+          "name": "Introduction to Radar Signal Processing",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Orhan Arıkan",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 525",
+          "name": "Advanced Signal Processing",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Levent Onural",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 529",
+          "name": "Photonics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Orhan Aytür",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 530",
+          "name": "Advanced Digital Communications",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Özlem Tuğfe Demir",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 539",
+          "name": "Detection and Estimation Theory",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Sinan Gezici",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 543",
+          "name": "Neural Networks",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Tolga Çukur",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 547",
+          "name": "Introduction to Robotics ",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Billur Barshan",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 548",
+          "name": "Reinforcement Learning and Dynamic Programming",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Muhammed Ömer Sayın",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 552",
+          "name": "Antenna Engineering",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Vakur Ertürk",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 560",
+          "name": "Nanoengineering and Nanodevices",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ekmel Özbay",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 573",
+          "name": "Medical Imaging",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Emine Ülkü Sarıtaş",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 585",
+          "name": "Statistical Learning and Data Analytics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Cem Tekin",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 591",
+          "name": "Graduate Seminar I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Özlem Tuğfe Demir",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 592",
+          "name": "Graduate Seminar II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Özlem Tuğfe Demir",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 603",
+          "name": "Advanced Electromagnetic Theory I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Vakur Ertürk",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "EEE 634",
+          "name": "Information Theory",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Tolga Mete Duman",
+              "schedule": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "ELIT": {
+      "courses": [
+        {
+          "code": "ELIT 164",
+          "name": "Concepts in Literary Studies",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Sarah Gray Lesley",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Sarah Gray Lesley",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ELIT 230",
+          "name": "Fiction and Narrative",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Mehmet Yıldız",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ELIT 246",
+          "name": "Drama and Performance",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Madeleine Erica Read",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ELIT 256",
+          "name": "Civil War, Restoration, Revolution",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Jonathan Coleman Williams",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ELIT 366",
+          "name": "Victorian Literature",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ceylan Köşker",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Ceylan Köşker",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ELIT 378",
+          "name": "Literature and the Global City",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Timothy Sean Wright",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ELIT 386",
+          "name": "Transformations: Novels between Genres, Genders, and Species",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Timothy Sean Wright",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ELIT 392",
+          "name": "Literary Theory",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Attila Viragh",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Attila Viragh",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ELIT 410",
+          "name": "Ecocriticism and the Victorians",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ayşe Çelikkol",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ELIT 478",
+          "name": "Post-War Literature",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Apala Das",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ELIT 490",
+          "name": "Senior Project ",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "William Norman Coker & Ayşe Çelikkol & Ceylan Köşker & Timothy Sean Wright & Jonathan Coleman Williams & Attila Viragh & Apala Das & Mehmet Yıldız & Madeleine Erica Read & Sarah Gray Lesley",
+              "schedule": []
+            }
+          ]
         }
       ]
     }
@@ -1939,6 +3932,67 @@
   {
     "FA": {
       "courses": [
+        {
+          "code": "FA 102",
+          "name": "Basic Design II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ekin Bayrak",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Burcu Egel",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "6",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "7",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "8",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "9",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "10",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "11",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
         {
           "code": "FA 103",
           "name": "Drawing I",
@@ -1972,12 +4026,54 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Can İzzet Birand",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Orhan Kavas",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "FA 131",
+          "name": "Technical Drawing",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Damla Soyer",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Damla Soyer",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "FA 132",
+          "name": "Design Graphics ",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Alper Küçük",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Burcu Egel",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Alper Küçük",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Burcu Egel",
               "schedule": []
             }
           ]
@@ -1988,7 +4084,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Müge Mengü Hale",
               "schedule": []
             },
             {
@@ -1998,7 +4094,7 @@
             },
             {
               "number": "3",
-              "instructor": "Staff",
+              "instructor": "Yasemin Gümüş Ağca",
               "schedule": []
             },
             {
@@ -2008,17 +4104,17 @@
             },
             {
               "number": "5",
-              "instructor": "Staff",
+              "instructor": "Ekin Bayrak",
               "schedule": []
             },
             {
               "number": "6",
-              "instructor": "Staff",
+              "instructor": "Müge Mengü Hale",
               "schedule": []
             },
             {
               "number": "7",
-              "instructor": "Staff",
+              "instructor": "Yasemin Gümüş Ağca",
               "schedule": []
             },
             {
@@ -2029,6 +4125,16 @@
             {
               "number": "9",
               "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "10",
+              "instructor": "Efe Alpay",
+              "schedule": []
+            },
+            {
+              "number": "11",
+              "instructor": "Efe Alpay",
               "schedule": []
             }
           ]
@@ -2088,11 +4194,6 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
-              "schedule": []
-            },
-            {
-              "number": "2",
               "instructor": "Staff",
               "schedule": []
             }
@@ -2163,12 +4264,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Elvan Serin",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Elvan Serin",
+              "instructor": "Staff",
               "schedule": []
             }
           ]
@@ -2191,6 +4292,17 @@
             {
               "number": "1",
               "instructor": "Elvan Serin",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "FA 332",
+          "name": "Art,Technology and Science",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
               "schedule": []
             }
           ]
@@ -2321,6 +4433,1036 @@
             {
               "number": "17",
               "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "GRA": {
+      "courses": [
+        {
+          "code": "GRA 132",
+          "name": "Lettering and Introduction to Typography",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Mehmet Atıl Kurttekin",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Mehmet Atıl Kurttekin",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "GRA 202",
+          "name": "Graphic Design II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Marek Brzozowski",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Çağatay Alpay",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "GRA 205",
+          "name": "Rendering for Graphic Design I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Birsu Semra Çeltek",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "GRA 209",
+          "name": "Graphic Design for Non-Majors",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Birsu Semra Çeltek",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Birsu Semra Çeltek",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "GRA 212",
+          "name": "Typography II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Can İzzet Birand",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Çağatay Alpay",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "GRA 215",
+          "name": "Computer Graphics for Film and Television I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Oğuz Akın",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "GRA 217",
+          "name": "Motion Graphics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Oğuz Akın",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "GRA 219",
+          "name": "Advanced Photography",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Serdar Bilici",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "GRA 225",
+          "name": "Introduction to Visual Techniques with Al Assistance",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Oğuz Akın",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "GRA 290",
+          "name": "Summer Practice I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Çavlan Başarır",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "GRA 302",
+          "name": "Graphic Design IV",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Çavlan Başarır",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Mehmet Atıl Kurttekin",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "GRA 316",
+          "name": "Interface Design: Studio Practice with Al Assistance",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Can İzzet Birand",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Erhan Tunalı",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "GRA 317",
+          "name": "Motion Design Studio",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Çağatay Alpay",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Oğuz Akın",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "GRA 324",
+          "name": "Photographic Practice",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Orhan Kavas",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "GRA 341",
+          "name": "History of Graphic Art",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Birsu Semra Çeltek",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "GRA 390",
+          "name": "Summer Practice II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Mehmet Atıl Kurttekin",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "GRA 402",
+          "name": "Graphic Design VI",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Erhan Tunalı",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Efe Alpay",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "GRA 421",
+          "name": "Illustration I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Marek Brzozowski",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Marek Brzozowski",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "GRA 423",
+          "name": "Professional Practice",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Çavlan Başarır",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Serra Çağatay",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "GRA 424",
+          "name": "Creative Thinking in Design: Worldbuilding",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Serra Çağatay",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "GRA 599",
+          "name": "Master's Thesis",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Marek Brzozowski",
+              "schedule": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "HART": {
+      "courses": [
+        {
+          "code": "HART 117",
+          "name": "Ways of Seeing: Approaches to Art and Architectural History",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ayşe Batman",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Benjamin Titus Irvine",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HART 120",
+          "name": "Human Evolution and World Prehistory",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Thomas Zimmermann",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HART 126",
+          "name": "Fieldwork Methodologies in Archaeology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Sevingül Bilgin Kopçuk",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HART 219",
+          "name": "Anatolia I-Hunters,Farmers,Merchants in Prehistoric Anatolia",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Thomas Zimmermann",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HART 221",
+          "name": "Great Discoveries from the Ancient World ",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Emma Louise Baysal",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HART 225",
+          "name": "Cultural Anthropology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Benjamin Titus Irvine",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HART 232",
+          "name": "Ancient Greek II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HART 240",
+          "name": "Latin II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Nebahat İlgi Gerçek",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HART 307",
+          "name": "Monumental Painting",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Roland Ralph Redfern Smith",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HART 325",
+          "name": "Anatolia II- The World of Hittites",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Rüzgar Massa",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HART 354",
+          "name": "Akkadian II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Nebahat İlgi Gerçek",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HART 373",
+          "name": "Hittite II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Nebahat İlgi Gerçek",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HART 400",
+          "name": "Senior Project",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Thomas Zimmermann",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HART 426",
+          "name": "Ancient Technologies and Materials",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Benjamin Titus Irvine",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HART 434",
+          "name": "Landscape Archaeology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Rüzgar Massa",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HART 440",
+          "name": "Readings in Anatolian Art and Archaeology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Roland Ralph Redfern Smith",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HART 501",
+          "name": "Issues in Archaeological Theory",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Rüzgar Massa",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HART 514",
+          "name": "Readings in Classical Archaeology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Roland Ralph Redfern Smith",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HART 523",
+          "name": "Medieval Art and Archaeology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Anais Lamesa",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HART 540",
+          "name": "Readings in Anatolian Art and Archaeology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HART 547",
+          "name": "Akkadian II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Nebahat İlgi Gerçek",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HART 552",
+          "name": "Ancient Greek II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Nathan Paul Leidholm",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HART 564",
+          "name": "Latin II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Nebahat İlgi Gerçek",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HART 590",
+          "name": "Seminar",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Emma Louise Baysal",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HART 599",
+          "name": "Master's Thesis",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Emma Louise Baysal",
+              "schedule": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "HCIV": {
+      "courses": [
+        {
+          "code": "HCIV 101",
+          "name": "History of Civilization I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HCIV 102",
+          "name": "History of Civilization II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "6",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "7",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "8",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "9",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "10",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "11",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "12",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "HIST": {
+      "courses": [
+        {
+          "code": "HIST 200",
+          "name": "History of Turkey ",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "6",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "7",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "8",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "9",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "10",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "11",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "12",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "13",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "14",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "15",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "16",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "17",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "18",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "19",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HIST 205",
+          "name": "An Introduction to the History of the Ottoman Empire",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HIST 209",
+          "name": "History of Turkey",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HIST 402",
+          "name": "Ottoman Turkish and Paleography II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HIST 412",
+          "name": "Ottoman History: 1600-1914",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Berke Torunoğlu",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HIST 414",
+          "name": "Byzantine History II: 1025-1453",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Luca Zavagno",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HIST 418",
+          "name": "Modern Europe (1453-1914)",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Filip Malesevic",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HIST 432",
+          "name": "History of the United States from the Reconstruction",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Kenneth Weisbrode",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HIST 490",
+          "name": "Field Related Seminar",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HIST 502",
+          "name": "Ottoman Paleography II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HIST 508",
+          "name": "Methodology in History II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Owen Robert Miller",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HIST 509",
+          "name": "Latin Palaeography for Medieval and Early Modern European History",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "David Thornton",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HIST 524",
+          "name": "US in the Vietnam Era: A Cultural History",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Owen Robert Miller",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HIST 526",
+          "name": "Advanced Ottoman Diplomatics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HIST 549",
+          "name": "Rebellions and Revolutions in Early Modern History",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Mehmet Ali Çelik",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HIST 579",
+          "name": "Modernization of the Ottoman Empire:1800-1923",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Berke Torunoğlu",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HIST 599",
+          "name": "Master's Thesis",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HIST 622",
+          "name": "Politics of Turkish Historiography: Texts and Contexts",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "İlker Aytürk",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HIST 654",
+          "name": "Reformation Studies",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Filip Malesevic",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HIST 692",
+          "name": "Pre-Thesis Seminar",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HIST 693",
+          "name": "Pre-Thesis Seminar",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HIST 699",
+          "name": "Ph.D. Dissertation",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HIST 713",
+          "name": "History of European Integration",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Kenneth Weisbrode",
               "schedule": []
             }
           ]
@@ -2615,6 +5757,347 @@
             {
               "number": "1",
               "instructor": "Scott Allen Kennedy",
+              "schedule": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "IAED": {
+      "courses": [
+        {
+          "code": "IAED 202",
+          "name": "Interior Design Studio II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Alper Küçük",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Meltem Al",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "6",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IAED 221",
+          "name": "Human Factors",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Burçak Altay",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Burçak Altay",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IAED 244",
+          "name": "Lighting Design and Artificial Intelligence Integration",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Merve Öner",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Carolina Belen Espinoza Sanhueza",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IAED 252",
+          "name": "Construction and Materials II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Merve Öner",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IAED 290",
+          "name": "Summer Practice I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ekin Bayrak",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IAED 302",
+          "name": "Interior Design Studio IV",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Semra Horuz",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Damla Soyer",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "6",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IAED 322",
+          "name": "People and Environment",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IAED 342",
+          "name": "Sustainable Design for Interiors",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Yasemin Afacan",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Nuri Cihan Kayaçetin",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Nuri Cihan Kayaçetin",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IAED 390",
+          "name": "Summer Practice II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ekin Bayrak",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IAED 396",
+          "name": "Architectural Photography ",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Orhan Kavas",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IAED 402",
+          "name": "Interior Design Studio VI",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Murat Özdamar",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Cem Dedekargınoğlu",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "6",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IAED 418",
+          "name": "Interior Design: Professional Practice and Ethics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Murat Özdamar",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Murat Özdamar",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IAED 463",
+          "name": "History of Interior Design and Furniture",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Pınar Sezginalp",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IAED 481",
+          "name": "Product Detailing Studio",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IAED 502",
+          "name": "Graduate Studio II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Burçak Altay",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IAED 543",
+          "name": "Environmental Analysis I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Meltem Al",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IAED 585",
+          "name": "Design Requirements",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Nuri Cihan Kayaçetin",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IAED 599",
+          "name": "Master's Thesis",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Burçak Altay",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IAED 690",
+          "name": "Seminar in Advanced Research Topics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Burçak Altay",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IAED 699",
+          "name": "Ph.D. Dissertation",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Burçak Altay",
               "schedule": []
             }
           ]
@@ -2967,6 +6450,28 @@
           ]
         },
         {
+          "code": "IE 490",
+          "name": "Introduction to Research in IE and OR I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ayşenur Karagöz",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IE 491",
+          "name": "Introduction to Research in IE and OR II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ayşenur Karagöz",
+              "schedule": []
+            }
+          ]
+        },
+        {
           "code": "IE 496",
           "name": "Seminar in Production Systems",
           "sections": [
@@ -3091,6 +6596,388 @@
     }
   },
   {
+    "IR": {
+      "courses": [
+        {
+          "code": "IR 101",
+          "name": "Introduction to World Politics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Hatice Pınar Bilgin",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Hatice Pınar Bilgin",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Hatice Pınar Bilgin",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Hatice Pınar Bilgin",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Hatice Pınar Bilgin",
+              "schedule": []
+            },
+            {
+              "number": "6",
+              "instructor": "Hatice Pınar Bilgin",
+              "schedule": []
+            },
+            {
+              "number": "7",
+              "instructor": "Hatice Pınar Bilgin",
+              "schedule": []
+            },
+            {
+              "number": "8",
+              "instructor": "Hatice Pınar Bilgin",
+              "schedule": []
+            },
+            {
+              "number": "9",
+              "instructor": "Eliza Gheorghe",
+              "schedule": []
+            },
+            {
+              "number": "10",
+              "instructor": "Eliza Gheorghe",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IR 205",
+          "name": "Diplomatic History ",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Samuel John Hirst",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Ömer Faruk Topal",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IR 214",
+          "name": "Global Environmental Issues",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Tore Fougner",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IR 227",
+          "name": "Research Methods in International Relations ",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ekrem Taha Başer",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Ömer Zarplı",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IR 236",
+          "name": "20th Century World Politics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Can Öztaş",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Can Öztaş",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IR 303",
+          "name": "International Law ",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Tuğba  Bayar",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Tuğba  Bayar",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IR 305",
+          "name": "International Organizations",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Tuğba  Bayar",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Çağlayan Başer",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IR 319",
+          "name": "Diplomatic Correspondence",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Can Öztaş",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IR 322",
+          "name": "International and European Protection of Human Rights",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Tuğba  Bayar",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IR 333",
+          "name": "Foreign Policy Analysis",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Özgür Özdamar",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Çağla Demir",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IR 335",
+          "name": "International Relations Theory",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Tore Fougner",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Tudor Andrei Onea",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IR 338",
+          "name": "International Political Economy",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Chae Eun Cho",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Chae Eun Cho",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IR 354",
+          "name": "Introduction to Middle East Politics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Dain Yoo",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IR 358",
+          "name": "International Security",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ersel Aydınlı",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Ersel Aydınlı",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IR 413",
+          "name": "Game Theory and International Politics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ekrem Taha Başer",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IR 439",
+          "name": "Turkish Foreign Policy ",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Can Öztaş",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IR 493",
+          "name": "European Union",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IR 625",
+          "name": "Advanced Diplomatic History",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Samuel John Hirst",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IR 626",
+          "name": "International Political Economy",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Seçkin Köstem",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IR 4116",
+          "name": "International Logistics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IR 4127",
+          "name": "Citizenship and Identity in the European Union",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IR 4132",
+          "name": "Grand Strategy",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Tudor Andrei Onea",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IR 4135",
+          "name": "China in Global Politics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Çağla Demir",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IR 5012",
+          "name": "Gender in Global Politics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Çağlayan Başer",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IR 5104",
+          "name": "Issues in Turkish Foreign Policy ",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ersel Aydınlı",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "IR 5512",
+          "name": "Quantitative Methods in Political Research",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ömer Zarplı",
+              "schedule": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
     "LAUD": {
       "courses": [
         {
@@ -3165,7 +7052,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Hatice Karaca",
               "schedule": []
             }
           ]
@@ -3176,7 +7063,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Onur Tümtürk",
               "schedule": []
             }
           ]
@@ -3198,7 +7085,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Hatice Karaca",
               "schedule": []
             }
           ]
@@ -3209,7 +7096,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Bülent Batuman",
               "schedule": []
             }
           ]
@@ -3217,6 +7104,571 @@
         {
           "code": "LAUD 418",
           "name": "Professional Practice and Ethics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Oktan Nalbantoğlu",
+              "schedule": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "LAW": {
+      "courses": [
+        {
+          "code": "LAW 104",
+          "name": "Turkish Constitutional Law (in Turkish)",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 105",
+          "name": "Civil Law: Introductory Provisions and Natural Persons (in Turkish)",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 106",
+          "name": "Legal Persons and Family Law (in Turkish)",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 201",
+          "name": "Law of Obligations I (in Turkish)",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 202",
+          "name": "Law of Obligations II (in Turkish)",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 204",
+          "name": "Criminal Law II (in Turkish)",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 206",
+          "name": "Administrative Judiciary (in Turkish)",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 210",
+          "name": "Basic Concepts of Law (in Turkish)",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 211",
+          "name": "Basic Concepts of Law",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 302",
+          "name": "Civil Procedure II (in Turkish)",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 306",
+          "name": "Law of Property II (in Turkish)",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 308",
+          "name": "Company Law (in Turkish)",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 313",
+          "name": "Business Law (in Turkish)",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 315",
+          "name": "Administrative Law (in Turkish)",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 358",
+          "name": "Criminal Law Special Provisions (in Turkish)",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 366",
+          "name": "Legal Sociology(in Turkish)",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 375",
+          "name": "Turkish Constitutional History (in Turkish)",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 396",
+          "name": "Equality Law (in Turkish)",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 400",
+          "name": "Legal Research Teams",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 402",
+          "name": "Insurance Law (in Turkish)",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 405",
+          "name": "International Human Rights Law",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 406",
+          "name": "International Commercial Arbitration",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 407",
+          "name": "Tax Law (in Turkish)",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 408",
+          "name": "Competition Law (in Turkish)",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 409",
+          "name": "Intellectual Property Law (in Turkish)",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 410",
+          "name": "Enforcement and Bankruptcy Law (in Turkish)",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 412",
+          "name": "Labor Law (in Turkish)",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 423",
+          "name": "Law of Capital Markets (in Turkish)",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 448",
+          "name": "Moot Court II ",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 465",
+          "name": "Settlement of Energy Investment Disputes (in Turkish)",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 482",
+          "name": "European and International Migration Law (in Turkish)",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 514",
+          "name": "Data Protection Law (in Turkish)",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Elif Küzeci Erol",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 518",
+          "name": "Emerging Challenges in International Criminal Law",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Elif Gökşen Köstem",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 519",
+          "name": "Legal Theory and Social Policy",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Çağrı Gürkanlı",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 590",
+          "name": "Pre-Thesis Seminar",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Elif Gökşen Köstem",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 599",
+          "name": "Master's Thesis",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Elif Gökşen Köstem",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 637",
+          "name": "Corporate Finance Law (in Turkish)",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Çağlar Manavgat",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 689",
+          "name": "Pre-Thesis Seminar",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Elif Gökşen Köstem",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 699",
+          "name": "Ph.D. Dissertation",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Elif Gökşen Köstem",
+              "schedule": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "MAN": {
+      "courses": [
+        {
+          "code": "MAN 525",
+          "name": "Financial Economics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Barış İnce",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MAN 592",
+          "name": "Management and Organization Studies ",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Rasim Serdar Kurdoğlu",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MAN 605",
+          "name": "Qualitative Research",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ahmet Ekici",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MAN 631",
+          "name": "Marketing Theory ",
           "sections": [
             {
               "number": "1",
@@ -3237,17 +7689,17 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Ahmet Güloğlu",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Hamza Yeşilyurt",
               "schedule": []
             },
             {
               "number": "3",
-              "instructor": "Staff",
+              "instructor": "Muhammet Yasir Kızmaz",
               "schedule": []
             },
             {
@@ -3257,12 +7709,12 @@
             },
             {
               "number": "5",
-              "instructor": "Staff",
+              "instructor": "Hamza Yeşilyurt",
               "schedule": []
             },
             {
               "number": "6",
-              "instructor": "Staff",
+              "instructor": "Alexander Goncharov",
               "schedule": []
             }
           ]
@@ -3273,7 +7725,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Okan Tekman",
               "schedule": []
             },
             {
@@ -3288,32 +7740,32 @@
             },
             {
               "number": "4",
-              "instructor": "Staff",
+              "instructor": "Okan Tekman",
               "schedule": []
             },
             {
               "number": "5",
-              "instructor": "Staff",
+              "instructor": "Naci Saldı",
               "schedule": []
             },
             {
               "number": "6",
-              "instructor": "Staff",
+              "instructor": "Hakkı Turgay Kaptanoğlu",
               "schedule": []
             },
             {
               "number": "7",
-              "instructor": "Staff",
+              "instructor": "Konstantinos Maronikolakis",
               "schedule": []
             },
             {
               "number": "8",
-              "instructor": "Staff",
+              "instructor": "Konstantinos Maronikolakis",
               "schedule": []
             },
             {
               "number": "9",
-              "instructor": "Staff",
+              "instructor": "Deniz Yılmaz",
               "schedule": []
             },
             {
@@ -3323,7 +7775,74 @@
             },
             {
               "number": "11",
+              "instructor": "Ali Sinan Sertöz",
+              "schedule": []
+            },
+            {
+              "number": "12",
+              "instructor": "Christopher Reed Mayo",
+              "schedule": []
+            },
+            {
+              "number": "13",
               "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "14",
+              "instructor": "Christopher Reed Mayo",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MATH 103",
+          "name": "Thinking Mathematically I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Güliz Bolat",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Arzu Sibel İkinci",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Arzu Sibel İkinci",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Arzu Sibel İkinci",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MATH 104",
+          "name": "Thinking Mathematically II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Güliz Bolat",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Güliz Bolat",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Güliz Bolat",
               "schedule": []
             }
           ]
@@ -3344,6 +7863,42 @@
             },
             {
               "number": "3",
+              "instructor": "Müfit Sezer",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Yaghoub Heydarzade",
+              "schedule": []
+            },
+            {
+              "number": "6",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MATH 106",
+          "name": "Introduction to Calculus II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "3",
               "instructor": "Staff",
               "schedule": []
             },
@@ -3356,10 +7911,16 @@
               "number": "5",
               "instructor": "Staff",
               "schedule": []
-            },
+            }
+          ]
+        },
+        {
+          "code": "MATH 124",
+          "name": "Abstract Mathematics II",
+          "sections": [
             {
-              "number": "6",
-              "instructor": "Staff",
+              "number": "1",
+              "instructor": "Cihan Bahran",
               "schedule": []
             }
           ]
@@ -3370,32 +7931,43 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Enis Kaya",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Nil Şahin",
               "schedule": []
             },
             {
               "number": "3",
-              "instructor": "Staff",
+              "instructor": "Nil Şahin",
               "schedule": []
             },
             {
               "number": "4",
-              "instructor": "Staff",
+              "instructor": "Nil Şahin",
               "schedule": []
             },
             {
               "number": "5",
-              "instructor": "Staff",
+              "instructor": "Nil Şahin",
               "schedule": []
             },
             {
               "number": "6",
-              "instructor": "Staff",
+              "instructor": "Aleksander Degtyarev",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MATH 214",
+          "name": "Introduction to Real Analysis II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Özgün Ünlü",
               "schedule": []
             }
           ]
@@ -3406,7 +7978,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Müfit Sezer",
               "schedule": []
             }
           ]
@@ -3417,27 +7989,43 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Laurence Barker",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Engin Başakoğlu",
               "schedule": []
             },
             {
               "number": "3",
-              "instructor": "Staff",
+              "instructor": "Cihan Bahran",
               "schedule": []
             },
             {
               "number": "4",
-              "instructor": "Staff",
+              "instructor": "Engin Başakoğlu",
               "schedule": []
             },
             {
               "number": "5",
-              "instructor": "Staff",
+              "instructor": "Laurence Barker",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MATH 227",
+          "name": "Introduction to Linear Algebra",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Rose Eleanor Lopez",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Rose Eleanor Lopez",
               "schedule": []
             }
           ]
@@ -3453,7 +8041,7 @@
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Mehmet Fatihcan Atay",
               "schedule": []
             },
             {
@@ -3474,12 +8062,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Yaghoub Heydarzade",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Bülent Ünal",
               "schedule": []
             }
           ]
@@ -3490,7 +8078,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Vakur Ertürk",
               "schedule": []
             }
           ]
@@ -3501,17 +8089,17 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "A. Bülent Özgüler",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Özlem Tuğfe Demir",
               "schedule": []
             },
             {
               "number": "3",
-              "instructor": "Staff",
+              "instructor": "A. Bülent Özgüler",
               "schedule": []
             }
           ]
@@ -3522,7 +8110,18 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Azer Kerimov",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MATH 253",
+          "name": "Introduction to Number Theory",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ahmet Güloğlu",
               "schedule": []
             }
           ]
@@ -3533,12 +8132,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Cem Tekin",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Muhammed Ömer Sayın",
               "schedule": []
             }
           ]
@@ -3554,12 +8153,330 @@
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Gökhan Yıldırım",
               "schedule": []
             },
             {
               "number": "3",
               "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MATH 262",
+          "name": "Statistical Methodology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "İnci Apaydın",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MATH 264",
+          "name": "Statistics for Social Sciences",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "İnci Apaydın",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "İnci Apaydın",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "İnci Apaydın",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "İnci Apaydın",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MATH 310",
+          "name": "Topology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Bülent Ünal",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MATH 319",
+          "name": "Interpolation and Approximation",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Alexander Goncharov",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MATH 323",
+          "name": "Algebra I: Groups",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Muhammet Yasir Kızmaz",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MATH 328",
+          "name": "Algebra III: Field and Galois Theory",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Syed Waqar Ali Shah",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MATH 330",
+          "name": "Principles of Applied Mathematics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Mehmet Fatihcan Atay",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MATH 473",
+          "name": "Introduction to Financial Mathematics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Gökhan Yıldırım",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MATH 491",
+          "name": "Senior Project I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Syed Waqar Ali Shah",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MATH 492",
+          "name": "Senior Project II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Syed Waqar Ali Shah",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MATH 504",
+          "name": "Complex Analysis II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ali Sinan Sertöz",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MATH 509",
+          "name": "Topics in Operator Theory",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Hakkı Turgay Kaptanoğlu",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MATH 524",
+          "name": "Algebra II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Deniz Yılmaz",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MATH 564",
+          "name": "Mathematical Foundations of Statistical Learning Theory",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Naci Saldı",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MATH 597",
+          "name": "Graduate Seminars in Mathematics I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Azer Kerimov",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MATH 598",
+          "name": "Graduate Seminars in Mathematics II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Azer Kerimov",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MATH 599",
+          "name": "Master's Thesis",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Azer Kerimov",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MATH 612",
+          "name": "Fibre Bundles I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Aleksander Degtyarev",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MATH 699",
+          "name": "Ph.D. Dissertation",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Azer Kerimov",
+              "schedule": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "MBA": {
+      "courses": [
+        {
+          "code": "MBA 522",
+          "name": "Corporate Finance",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Kürşat Aydoğan",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MBA 532",
+          "name": "Marketing Management",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ahmet Ekici",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MBA 561",
+          "name": "Managing People and Organizations",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Zahide Karakitapoğlu Aygün",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MBA 591",
+          "name": "Business Strategy",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Örsan Örge",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MBA 592",
+          "name": "Business Practice Project",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MBA 602",
+          "name": "MBA Project",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Fehmi Tanrısever",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MBA 604",
+          "name": "Auditing: Principles, Practices, and Digital Transformation",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MBA 643",
+          "name": "Business Analytics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Fehmi Tanrısever",
               "schedule": []
             }
           ]
@@ -4693,7 +9610,7 @@
           "name": "Symphony Orchestra VI",
           "sections": [
             {
-              "number": "1",
+              "number": "2",
               "instructor": "Işın Metin",
               "schedule": []
             }
@@ -5074,6 +9991,436 @@
     }
   },
   {
+    "MSN": {
+      "courses": [
+        {
+          "code": "MSN 551",
+          "name": "Introduction to Micro and Nanofabrication",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Hilmi Volkan Demir",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Hilmi Volkan Demir",
+              "schedule": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "NSC": {
+      "courses": [
+        {
+          "code": "NSC 510",
+          "name": "Systems Neuroscience",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Burcu Ayşen  Ürgen",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "NSC 513",
+          "name": "Behavioral Neuroscience ",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Grant Navid Doering",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "NSC 518",
+          "name": "Basic Mechanism of Nervous System Disorders",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Turgay Dalkara",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "NSC 519",
+          "name": "Comparative Cognitive Neuroscience",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ronny Rosner",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "NSC 539",
+          "name": "Visual Neuroscience",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ronny Rosner",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "NSC 591",
+          "name": "Pro-thesis Seminar I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Elif Oymagil Sezginer",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "NSC 599",
+          "name": "Neuroscience Master's Thesis",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Burcu Ayşen  Ürgen",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "NSC 613",
+          "name": "Selected Topics in Neuroscience II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Grant Navid Doering",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "NSC 691",
+          "name": "Pro-thesis Seminar II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Elif Oymagil Sezginer",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "NSC 699",
+          "name": "Neuroscience Ph.D. Dissertation",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Burcu Ayşen  Ürgen",
+              "schedule": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "PHIL": {
+      "courses": [
+        {
+          "code": "PHIL 101",
+          "name": "Introduction to Logic",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PHIL 102",
+          "name": "Ancient Philosophy",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PHIL 104",
+          "name": "Introduction to Philosophy II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PHIL 202",
+          "name": "Ethics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PHIL 204",
+          "name": "Empiricists",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PHIL 243",
+          "name": "Social and Political Philosophy I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PHIL 244",
+          "name": "Social and Political Philosophy II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PHIL 299",
+          "name": "Summer Training I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Daniel Mark Wolt",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PHIL 301",
+          "name": "Political Philosophy",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PHIL 302",
+          "name": "Social and Legal Philosophy",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Simon Drummond Wigley",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PHIL 304",
+          "name": "History and Philosophy of Science",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PHIL 306",
+          "name": "Philosophy of Language",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PHIL 308",
+          "name": "Philosophy of Mind",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PHIL 399",
+          "name": "Summer Training II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Daniel Mark Wolt",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PHIL 402",
+          "name": "Aesthetics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "John Woods",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PHIL 403",
+          "name": "Senior Thesis I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Yehezkel  Berkovski",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PHIL 404",
+          "name": "Senior Thesis II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Yehezkel  Berkovski",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PHIL 417",
+          "name": "Philosophy of Artificial Intelligence",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Istvan Albert Aranyosi",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PHIL 502",
+          "name": "Research Preparation in Philosophy II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "John Woods",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PHIL 527",
+          "name": "Philosophy of Artificial Intelligence",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Istvan Albert Aranyosi",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PHIL 532",
+          "name": "Aesthetics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "John Woods",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PHIL 534",
+          "name": "Social and Legal Philosophy",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Simon Drummond Wigley",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PHIL 591",
+          "name": "Thesis Seminar I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Simon Drummond Wigley",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PHIL 599",
+          "name": "M.A.Dissertation",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Simon Drummond Wigley",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PHIL 691",
+          "name": "Thesis Seminar II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Simon Drummond Wigley",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PHIL 699",
+          "name": "Ph.D. Dissertation",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Simon Drummond Wigley",
+              "schedule": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
     "PHYS": {
       "courses": [
         {
@@ -5174,17 +10521,6 @@
           ]
         },
         {
-          "code": "PHYS 124",
-          "name": "Freshman Project",
-          "sections": [
-            {
-              "number": "1",
-              "instructor": "Staff",
-              "schedule": []
-            }
-          ]
-        },
-        {
           "code": "PHYS 212",
           "name": "Modern Physics",
           "sections": [
@@ -5268,6 +10604,290 @@
             {
               "number": "1",
               "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PHYS 542",
+          "name": "Electromagnetic Theory II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PHYS 544",
+          "name": "Advanced Quantum Mechanics II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "PSYC": {
+      "courses": [
+        {
+          "code": "PSYC 100",
+          "name": "Introduction to Psychology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Kaan Kerman",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Kaan Kerman",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Selin Salman Engin",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Selin Salman Engin",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "6",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "7",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "8",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "9",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "10",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PSYC 101",
+          "name": "Introduction to Psychology/Cognitive and Biological",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Kaan Kerman",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PSYC 102",
+          "name": "Introduction to Social Psychology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ezgi Sakman",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Ezgi Sakman",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Emine Ulaşan Özgüle",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Emine Ulaşan Özgüle",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Emine Ulaşan Özgüle",
+              "schedule": []
+            },
+            {
+              "number": "6",
+              "instructor": "Emine Ulaşan Özgüle",
+              "schedule": []
+            },
+            {
+              "number": "7",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PSYC 103",
+          "name": "Introduction to Psychology/Social and Developmental",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Selin Salman Engin",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Selin Salman Engin",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PSYC 200",
+          "name": "Cognitive Psychology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ausaf Ahmed Farooqui",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PSYC 203",
+          "name": "Statistical Methods in Psychological Science I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Nilsu Atılgan",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PSYC 204",
+          "name": "Research Methods in Psychological Science I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Demet Özer",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PSYC 205",
+          "name": "Statistical Methods in Psychological Science II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Zahide Pamir Karatok",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Zahide Pamir Karatok",
+              "schedule": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "TEFL": {
+      "courses": [
+        {
+          "code": "TEFL 504",
+          "name": "Conversation Analysis in Applied Linguistics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ufuk Balaman",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "TEFL 508",
+          "name": "Psychology in Language Education",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Mehmet Sak",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "TEFL 513",
+          "name": "Human Language Processing",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Duygu Fatma Şafak",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "TEFL 520",
+          "name": "The Psycholinguistics of Second Language Learning",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Duygu Fatma Şafak",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "TEFL 550",
+          "name": "Thesis Seminar",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "TEFL 554",
+          "name": "Thesis Writing",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "TEFL 603",
+          "name": "Instructional Supervision",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Duygu Fatma Şafak",
               "schedule": []
             }
           ]
@@ -5574,6 +11194,52 @@
           ]
         },
         {
+          "code": "THR 110",
+          "name": "Introduction to Theatre History",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "6",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "7",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "8",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
           "code": "THR 112",
           "name": "Phonetics II",
           "sections": [
@@ -5646,6 +11312,28 @@
             {
               "number": "1",
               "instructor": "Emine Banu Paksoy",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "THR 333",
+          "name": "On Camera Acting",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "THR 339",
+          "name": "Playwriting",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
               "schedule": []
             }
           ]
@@ -5932,6 +11620,34 @@
             },
             {
               "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "TURK": {
+      "courses": [
+        {
+          "code": "TURK 101",
+          "name": "Creative Thinking and Essay Writing",
+          "sections": [
+            {
+              "number": "100",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "TURK 102",
+          "name": "Critical Reading and Writing",
+          "sections": [
+            {
+              "number": "100",
               "instructor": "Staff",
               "schedule": []
             }

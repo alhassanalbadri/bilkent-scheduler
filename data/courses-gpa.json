@@ -857,18 +857,6 @@
           "gpa": "3.78"
         },
         {
-          "code": "CI 532",
-          "name": "Written Academic Discourse ",
-          "sections": [
-            {
-              "number": "1",
-              "instructor": "Mehmet Sak",
-              "schedule": []
-            }
-          ],
-          "gpa": "3.73"
-        },
-        {
           "code": "CI 599",
           "name": "Master's Thesis",
           "sections": [
@@ -2262,7 +2250,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Sinem Sav & Doruk Öner",
+              "instructor": "Ercüment Çiçek & Doruk Öner",
               "schedule": []
             }
           ],
@@ -2286,7 +2274,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Sinem Sav & Doruk Öner",
+              "instructor": "Ercüment Çiçek & Doruk Öner",
               "schedule": []
             }
           ],
@@ -2480,6 +2468,23 @@
             }
           ],
           "gpa": "2.47"
+        },
+        {
+          "code": "CTIS 255",
+          "name": "Frontend Web Technologies",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.35"
         },
         {
           "code": "CTIS 256",
@@ -2949,16 +2954,6 @@
               "number": "4",
               "instructor": "Staff",
               "schedule": []
-            },
-            {
-              "number": "5",
-              "instructor": "Staff",
-              "schedule": []
-            },
-            {
-              "number": "6",
-              "instructor": "Staff",
-              "schedule": []
             }
           ],
           "gpa": "2.25"
@@ -3101,7 +3096,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Hakan Berument",
               "schedule": []
             },
             {
@@ -3241,6 +3236,18 @@
           "gpa": "1.73"
         },
         {
+          "code": "ECON 322",
+          "name": "Monetary Economics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ali Hakan Kara",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.39"
+        },
+        {
           "code": "ECON 363",
           "name": "Development of Economic Thought",
           "sections": [
@@ -3251,6 +3258,184 @@
             }
           ],
           "gpa": "2.25"
+        },
+        {
+          "code": "ECON 420",
+          "name": "Policy and Equity",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Özlem Kına",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ECON 439",
+          "name": "Game Theory ",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Tarık Kara",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.56"
+        },
+        {
+          "code": "ECON 440",
+          "name": "Topics in Game Theory",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.51"
+        },
+        {
+          "code": "ECON 444",
+          "name": "Bargaining Theory and Experiments",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Emin Karagözoğlu",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.49"
+        },
+        {
+          "code": "ECON 453",
+          "name": "Economic Dynamics and Control",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Hüseyin Çağrı Sağlam",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.04"
+        },
+        {
+          "code": "ECON 455",
+          "name": "Institutions and Development",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Bilin Neyaptı",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.57"
+        },
+        {
+          "code": "ECON 458",
+          "name": "Labor Economics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Çağla Ökten",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.89"
+        },
+        {
+          "code": "ECON 477",
+          "name": "Economics of Disruptive Technologies",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.17"
+        },
+        {
+          "code": "ECON 492",
+          "name": "Turkish and World Economy After 1950",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.73"
+        },
+        {
+          "code": "ECON 504",
+          "name": "Microeconomic Theory II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Arda Gitmez",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.41"
+        },
+        {
+          "code": "ECON 506",
+          "name": "Macroeconomic Theory II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Burçin Kısacıkoğlu",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.52"
+        },
+        {
+          "code": "ECON 510",
+          "name": "Probability and Statistics II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Shaheen Naseer",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.77"
+        },
+        {
+          "code": "ECON 516",
+          "name": "Mathematics for Economists II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.08"
+        },
+        {
+          "code": "ECON 520",
+          "name": "Choice and Matching",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Kemal Yıldız & Changwoo Park",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "ECON 564",
+          "name": "Topics in Macroeconomic Theory II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Hüseyin Çağrı Sağlam",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.66"
         }
       ]
     }
@@ -4016,7 +4201,7 @@
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Mehmet Yıldız",
               "schedule": []
             }
           ],
@@ -4033,12 +4218,7 @@
             },
             {
               "number": "2",
-              "instructor": "Staff",
-              "schedule": []
-            },
-            {
-              "number": "3",
-              "instructor": "Staff",
+              "instructor": "Madeleine Erica Read",
               "schedule": []
             }
           ],
@@ -4055,11 +4235,23 @@
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Jonathan Coleman Williams",
               "schedule": []
             }
           ],
           "gpa": "2.80"
+        },
+        {
+          "code": "ELIT 290",
+          "name": "Summer Training I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Jonathan Coleman Williams",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
         },
         {
           "code": "ELIT 366",
@@ -4103,6 +4295,18 @@
           "gpa": "3.38"
         },
         {
+          "code": "ELIT 390",
+          "name": "Summer Training II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Jonathan Coleman Williams",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
           "code": "ELIT 392",
           "name": "Literary Theory",
           "sections": [
@@ -4142,7 +4346,7 @@
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Apala Das",
               "schedule": []
             }
           ],
@@ -4159,6 +4363,84 @@
             }
           ],
           "gpa": "3.34"
+        }
+      ]
+    }
+  },
+  {
+    "ENG": {
+      "courses": [
+        {
+          "code": "ENG 101",
+          "name": "English and Composition I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.74"
+        },
+        {
+          "code": "ENG 102",
+          "name": "English and Composition II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.00"
+        },
+        {
+          "code": "ENG 118",
+          "name": "Advanced English Grammar II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.58"
+        },
+        {
+          "code": "ENG 206",
+          "name": "Business Communication",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.51"
+        },
+        {
+          "code": "ENG 312",
+          "name": "Introduction to Creative Writing",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.30"
+        },
+        {
+          "code": "ENG 401",
+          "name": "Technical Report Writing and Presentation",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.43"
         }
       ]
     }
@@ -4694,6 +4976,43 @@
             }
           ],
           "gpa": "3.14"
+        },
+        {
+          "code": "GE 400",
+          "name": "Transdisciplinary Senior Project",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Tolga Bölükbaşı & Bengü Cilalı",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Bengü Yurtseven & Eliza Gheorghe",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Türkan Mine Kara & Bengü Cilalı",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Bengü Yurtseven & Meral Uğur Çınar",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Katherine Halley Willcox Özsarı & Dain Yoo",
+              "schedule": []
+            },
+            {
+              "number": "6",
+              "instructor": "Türkan Mine Kara & Katherine Halley Willcox Özsarı",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.76"
         }
       ]
     }
@@ -7235,6 +7554,18 @@
           "gpa": "2.82"
         },
         {
+          "code": "IR 399",
+          "name": "Summer Training",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
           "code": "IR 413",
           "name": "Game Theory and International Politics",
           "sections": [
@@ -7271,6 +7602,30 @@
           "gpa": "2.56"
         },
         {
+          "code": "IR 509",
+          "name": "Pre-thesis Seminar",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ekrem Taha Başer",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "IR 599",
+          "name": "Master's Thesis",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ekrem Taha Başer",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
           "code": "IR 625",
           "name": "Advanced Diplomatic History",
           "sections": [
@@ -7293,6 +7648,30 @@
             }
           ],
           "gpa": "3.77"
+        },
+        {
+          "code": "IR 690",
+          "name": "Pre-Thesis Seminar",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ekrem Taha Başer",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "IR 699",
+          "name": "Ph.D. Dissertation",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ekrem Taha Başer",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
         },
         {
           "code": "IR 4116",
@@ -7341,6 +7720,17 @@
             }
           ],
           "gpa": "2.54"
+        },
+        {
+          "code": "IR 4137",
+          "name": "Policy Studio: Al, Diplomacy & Decision-Making",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
         },
         {
           "code": "IR 5012",
@@ -8081,8 +8471,995 @@
     }
   },
   {
+    "LNG": {
+      "courses": [
+        {
+          "code": "LNG 111",
+          "name": "Spanish I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Yağmur Cevger Zorlu",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Yağmur Cevger Zorlu",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Yağmur Cevger Zorlu",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Özlem Doğan",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Özlem Doğan",
+              "schedule": []
+            },
+            {
+              "number": "6",
+              "instructor": "Hüseyin Güngör Şahin",
+              "schedule": []
+            },
+            {
+              "number": "7",
+              "instructor": "Hüseyin Güngör Şahin",
+              "schedule": []
+            },
+            {
+              "number": "8",
+              "instructor": "Hüseyin Güngör Şahin",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.95"
+        },
+        {
+          "code": "LNG 112",
+          "name": "Spanish II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Yağmur Cevger Zorlu",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Hüseyin Güngör Şahin",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Özlem Doğan",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.04"
+        },
+        {
+          "code": "LNG 113",
+          "name": "Spanish III",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Yağmur Cevger Zorlu",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.19"
+        },
+        {
+          "code": "LNG 115",
+          "name": "Intermediate Spanish II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Özlem Doğan",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.37"
+        },
+        {
+          "code": "LNG 121",
+          "name": "French I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Betül Bostan",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Betül Bostan",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Betül Bostan",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.65"
+        },
+        {
+          "code": "LNG 122",
+          "name": "French II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Betül Bostan",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.59"
+        },
+        {
+          "code": "LNG 123",
+          "name": "French III",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Betül Bostan",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.04"
+        },
+        {
+          "code": "LNG 131",
+          "name": "German I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Merve Yıldırım",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Tuba Demirhan",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Merve Yıldırım",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Tuba Demirhan",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Merve Yıldırım",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.51"
+        },
+        {
+          "code": "LNG 132",
+          "name": "German II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Tuba Demirhan",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Merve Yıldırım",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Tuba Demirhan",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.45"
+        },
+        {
+          "code": "LNG 133",
+          "name": "German III",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Tuba Demirhan",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Merve Yıldırım",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.81"
+        },
+        {
+          "code": "LNG 134",
+          "name": "Intermediate German I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.08"
+        },
+        {
+          "code": "LNG 141",
+          "name": "Italian I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Nilay Kanarya",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Nilay Kanarya",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Nilay Kanarya",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.80"
+        },
+        {
+          "code": "LNG 142",
+          "name": "Italian II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Nilay Kanarya",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.99"
+        },
+        {
+          "code": "LNG 161",
+          "name": "Russian I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Gülnara Tanrıkulu",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Gülnara Tanrıkulu",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Gülnara Tanrıkulu",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.93"
+        },
+        {
+          "code": "LNG 162",
+          "name": "Russian II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Gülnara Tanrıkulu",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.83"
+        },
+        {
+          "code": "LNG 163",
+          "name": "Russian III",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Gülnara Tanrıkulu",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.86"
+        },
+        {
+          "code": "LNG 171",
+          "name": "Turkish I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Özlem Aksu Kurtoğlu",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Özlem Aksu Kurtoğlu",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.80"
+        },
+        {
+          "code": "LNG 172",
+          "name": "Turkish II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Özlem Aksu Kurtoğlu",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Özlem Aksu Kurtoğlu",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.69"
+        },
+        {
+          "code": "LNG 173",
+          "name": "Turkish III",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Nurbanu Aydın",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.92"
+        },
+        {
+          "code": "LNG 174",
+          "name": "Intermediate Turkish I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Nurbanu Aydın",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.84"
+        },
+        {
+          "code": "LNG 179",
+          "name": "Advanced Turkish II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Nurbanu Aydın",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Nurbanu Aydın",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.28"
+        },
+        {
+          "code": "LNG 191",
+          "name": "Arabic I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Mahmut Kalkan",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.46"
+        },
+        {
+          "code": "LNG 192",
+          "name": "Arabic II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Mahmut Kalkan",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.85"
+        },
+        {
+          "code": "LNG 221",
+          "name": "Chinese I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Müberra İri",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.94"
+        },
+        {
+          "code": "LNG 222",
+          "name": "Chinese II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Müberra İri",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.23"
+        },
+        {
+          "code": "LNG 231",
+          "name": "Korean I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Derya Çelik Işık",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.13"
+        },
+        {
+          "code": "LNG 232",
+          "name": "Korean II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Derya Çelik Işık",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.33"
+        },
+        {
+          "code": "LNG 241",
+          "name": "Japanese I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Masumi Hiratsuka",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Masumi Hiratsuka",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Masumi Hiratsuka",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.14"
+        },
+        {
+          "code": "LNG 242",
+          "name": "Japanese II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Masumi Hiratsuka",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.23"
+        },
+        {
+          "code": "LNG 243",
+          "name": "Japanese III",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Masumi Hiratsuka",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.45"
+        }
+      ]
+    }
+  },
+  {
     "MAN": {
       "courses": [
+        {
+          "code": "MAN 101",
+          "name": "Introduction to Business I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Lale Tomruk Gümüşlüoğlu",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Lale Tomruk Gümüşlüoğlu",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.36"
+        },
+        {
+          "code": "MAN 102",
+          "name": "Introduction to Business II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ceren Aydoğmuş",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Ceren Aydoğmuş",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Ceren Aydoğmuş",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Tolga Baycan",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Tolga Baycan",
+              "schedule": []
+            },
+            {
+              "number": "6",
+              "instructor": "Tolga Baycan",
+              "schedule": []
+            },
+            {
+              "number": "7",
+              "instructor": "Tolga Baycan",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.11"
+        },
+        {
+          "code": "MAN 211",
+          "name": "Principles of Accounting I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Gözde Esen",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Gözde Esen",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.36"
+        },
+        {
+          "code": "MAN 213",
+          "name": "Principles of Financial Accounting",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ali Rıza Zafer Sayar",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Ali Rıza Zafer Sayar",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Gözde Esen",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.14"
+        },
+        {
+          "code": "MAN 216",
+          "name": "Elements of Finance",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Barış İnce",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Tolga  Demir",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.58"
+        },
+        {
+          "code": "MAN 256",
+          "name": "Introduction to Management Science",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Yasemin Limon",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Yasemin Limon",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Emre Berk",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.50"
+        },
+        {
+          "code": "MAN 262",
+          "name": "Organizational Behavior",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Zahide Karakitapoğlu Aygün",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Oğuz Gençay",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Oğuz Gençay",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.52"
+        },
+        {
+          "code": "MAN 312",
+          "name": "Managerial Accounting",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Banu Sultanoğlu",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Banu Sultanoğlu",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Banu Sultanoğlu",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.22"
+        },
+        {
+          "code": "MAN 321",
+          "name": "Corporate Finance",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Zeynep Önder",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Zeynep Önder",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Ahmet Şensoy",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.25"
+        },
+        {
+          "code": "MAN 333",
+          "name": "Marketing Principles",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.66"
+        },
+        {
+          "code": "MAN 335",
+          "name": "Fundamentals of Marketing",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Onur Osmanoğlu",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Hanife Armut",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.66"
+        },
+        {
+          "code": "MAN 341",
+          "name": "Production Management",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Feray Tunçalp",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Emre Berk",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.50"
+        },
+        {
+          "code": "MAN 361",
+          "name": "Organization Theory",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Rasim Serdar Kurdoğlu",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.51"
+        },
+        {
+          "code": "MAN 364",
+          "name": "Digital Innovation",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Kutay Yurtsever",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.96"
+        },
+        {
+          "code": "MAN 399",
+          "name": "Summer Practice",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "MAN 403",
+          "name": "International Business",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Betül Altunsu",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Betül Altunsu",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.56"
+        },
+        {
+          "code": "MAN 406",
+          "name": "Business Strategy",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.30"
+        },
+        {
+          "code": "MAN 409",
+          "name": "Sustainability and Social Impact in Business",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.79"
+        },
+        {
+          "code": "MAN 421",
+          "name": "Capital Markets and Institutions",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ayşe Başak Tanyeri Günsür",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.93"
+        },
+        {
+          "code": "MAN 422",
+          "name": "International Finance",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Süheyla Özyıldırım",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.81"
+        },
+        {
+          "code": "MAN 424",
+          "name": "Risk Management",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ahmet Şensoy",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.62"
+        },
+        {
+          "code": "MAN 427",
+          "name": "Behavioral Finance",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Özgür Kıbrıs",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.60"
+        },
+        {
+          "code": "MAN 431",
+          "name": "Marketing Research",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Hanife Armut",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.73"
+        },
+        {
+          "code": "MAN 432",
+          "name": "Consumer Behavior",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Saurabh Pandharinath Shinde",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.95"
+        },
+        {
+          "code": "MAN 434",
+          "name": "Integrated Marketing Communications ",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Onur Osmanoğlu",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.54"
+        },
+        {
+          "code": "MAN 440",
+          "name": "Revenue Management",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Feray Tunçalp",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MAN 444",
+          "name": "Special Topics in Finance",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Oğuzhan Özbaş",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.00"
+        },
+        {
+          "code": "MAN 449",
+          "name": "Brand Management",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Saurabh Pandharinath Shinde",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MAN 495",
+          "name": "Business Capstone Project",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Gözde Esen",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Tuğçe Özgen Genç",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Ayşe Başak Tanyeri Günsür",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.53"
+        },
         {
           "code": "MAN 525",
           "name": "Financial Economics",
@@ -8096,6 +9473,18 @@
           "gpa": "2.89"
         },
         {
+          "code": "MAN 590",
+          "name": "Pro-Thesis Seminar",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Fehmi Tanrısever",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
           "code": "MAN 592",
           "name": "Management and Organization Studies ",
           "sections": [
@@ -8106,6 +9495,30 @@
             }
           ],
           "gpa": "3.32"
+        },
+        {
+          "code": "MAN 593",
+          "name": "Research Paper I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Fehmi Tanrısever",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "MAN 599",
+          "name": "Master's Thesis Project",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Fehmi Tanrısever",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
         },
         {
           "code": "MAN 605",
@@ -8128,6 +9541,30 @@
               "schedule": []
             }
           ]
+        },
+        {
+          "code": "MAN 690",
+          "name": "Pre-Thesis Seminar",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Fehmi Tanrısever",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "MAN 699",
+          "name": "Ph.D. Dissertation",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Fehmi Tanrısever",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
         }
       ]
     }
@@ -8198,7 +9635,7 @@
             },
             {
               "number": "5",
-              "instructor": "Naci Saldı",
+              "instructor": "Konstantinos Maronikolakis",
               "schedule": []
             },
             {
@@ -8208,12 +9645,12 @@
             },
             {
               "number": "7",
-              "instructor": "Konstantinos Maronikolakis",
+              "instructor": "Okan Tekman",
               "schedule": []
             },
             {
               "number": "8",
-              "instructor": "Konstantinos Maronikolakis",
+              "instructor": "Naci Saldı",
               "schedule": []
             },
             {
@@ -8223,7 +9660,7 @@
             },
             {
               "number": "10",
-              "instructor": "Staff",
+              "instructor": "Christopher Reed Mayo",
               "schedule": []
             },
             {
@@ -8243,7 +9680,7 @@
             },
             {
               "number": "14",
-              "instructor": "Christopher Reed Mayo",
+              "instructor": "Konstantinos Maronikolakis",
               "schedule": []
             }
           ],
@@ -10598,6 +12035,18 @@
     "MSN": {
       "courses": [
         {
+          "code": "MSN 518",
+          "name": "Nanoscience and Nanotechnology II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Aykut Erbaş",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.65"
+        },
+        {
           "code": "MSN 551",
           "name": "Introduction to Micro and Nanofabrication",
           "sections": [
@@ -10860,7 +12309,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Simon Drummond Wigley",
+              "instructor": "Staff",
               "schedule": []
             }
           ],
@@ -11088,6 +12537,11 @@
               "number": "5",
               "instructor": "Staff",
               "schedule": []
+            },
+            {
+              "number": "6",
+              "instructor": "Staff",
+              "schedule": []
             }
           ],
           "gpa": "2.45"
@@ -11155,9 +12609,41 @@
               "number": "12",
               "instructor": "Staff",
               "schedule": []
+            },
+            {
+              "number": "13",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "14",
+              "instructor": "Staff",
+              "schedule": []
             }
           ],
           "gpa": "2.30"
+        },
+        {
+          "code": "PHYS 180",
+          "name": "Conceptual Physics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.25"
         },
         {
           "code": "PHYS 212",
@@ -11256,6 +12742,30 @@
           "gpa": "3.27"
         },
         {
+          "code": "PHYS 491",
+          "name": "Senior Project I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.45"
+        },
+        {
+          "code": "PHYS 492",
+          "name": "Senior Project II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.42"
+        },
+        {
           "code": "PHYS 542",
           "name": "Electromagnetic Theory II",
           "sections": [
@@ -11278,6 +12788,456 @@
             }
           ],
           "gpa": "2.83"
+        },
+        {
+          "code": "PHYS 591",
+          "name": "Graduate Seminar I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "PHYS 592",
+          "name": "Graduate Seminar II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        }
+      ]
+    }
+  },
+  {
+    "POLS": {
+      "courses": [
+        {
+          "code": "POLS 101",
+          "name": "Politics I: What is it?",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Berrak Burçak Della Fave",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Berrak Burçak Della Fave",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.39"
+        },
+        {
+          "code": "POLS 104",
+          "name": "Politics II: How Does It Work?",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Başak İnce",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Başak İnce",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Başak İnce",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Başak İnce",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.61"
+        },
+        {
+          "code": "POLS 201",
+          "name": "Fundamentals of Social Research",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Esra Çuhadar",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Nedim Karakayalı",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.49"
+        },
+        {
+          "code": "POLS 303",
+          "name": "Comparative Politics of Advanced Industrialized Countries",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ioannis Grigoriadis",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.62"
+        },
+        {
+          "code": "POLS 304",
+          "name": "Comparative Politics of Developing Countries",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Aida Just",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Aida Just",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.59"
+        },
+        {
+          "code": "POLS 305",
+          "name": "Turkish Political Development",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Berrak Burçak Della Fave",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.79"
+        },
+        {
+          "code": "POLS 306",
+          "name": "Contemporary Turkish Politics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Zeki Sarıgil",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Kerem Yıldırım",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.57"
+        },
+        {
+          "code": "POLS 309",
+          "name": "Turkish Political Thought I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Berrak Burçak Della Fave",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.94"
+        },
+        {
+          "code": "POLS 338",
+          "name": "Cosmopolis: From the Roman to the Ottoman and British Empires",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "James Alexander",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.67"
+        },
+        {
+          "code": "POLS 344",
+          "name": "Turkish Nationalism :Politics and Ideology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "İlker Aytürk",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.10"
+        },
+        {
+          "code": "POLS 352",
+          "name": "Politics of Science and Technology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Şeref Anıl Kahvecioğlu",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "POLS 358",
+          "name": "Politics of Memory",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Gökhan Şensönmez",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "POLS 399",
+          "name": "Summer Training",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "İlker Aytürk",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "POLS 420",
+          "name": "Theory and Modern Society",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Nedim Karakayalı",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.90"
+        },
+        {
+          "code": "POLS 437",
+          "name": "Politics and Literature",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Daniel Just",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.90"
+        },
+        {
+          "code": "POLS 463",
+          "name": "Politics of Security",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Hatice Pınar Bilgin",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.82"
+        },
+        {
+          "code": "POLS 465",
+          "name": "Governance and Public Policy ",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ertuğrul Polat",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Onur Özgöde",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.60"
+        },
+        {
+          "code": "POLS 467",
+          "name": "Conflict, Violence, and Peace",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Esra Çuhadar",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.90"
+        },
+        {
+          "code": "POLS 480",
+          "name": "European Politics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ioannis Grigoriadis",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.68"
+        },
+        {
+          "code": "POLS 510",
+          "name": "Policy Analysis",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Tolga Bölükbaşı",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "POLS 551",
+          "name": "Pre-Thesis Seminar I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Kerem Yıldırım",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "POLS 599",
+          "name": "Master's Thesis",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Kerem Yıldırım",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "POLS 601",
+          "name": "Seminar in Turkish Politics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Zeki Sarıgil",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.59"
+        },
+        {
+          "code": "POLS 606",
+          "name": "Seminar in Political Theory",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "James Alexander",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.42"
+        },
+        {
+          "code": "POLS 637",
+          "name": "State and Power ",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Onur Özgöde",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.55"
+        },
+        {
+          "code": "POLS 651",
+          "name": "Pre-Thesis Seminar I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Kerem Yıldırım",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "POLS 699",
+          "name": "Ph.D. Dissertation",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Kerem Yıldırım",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "POLS 4637",
+          "name": "State and  Power",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Onur Özgöde",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.19"
+        },
+        {
+          "code": "POLS 5437",
+          "name": "Politics and Literature",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Daniel Just",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.35"
+        },
+        {
+          "code": "POLS 5463",
+          "name": "Politics of Security",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Hatice Pınar Bilgin",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.86"
+        },
+        {
+          "code": "POLS 5467",
+          "name": "Conflict, Violence, and Peace",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Esra Çuhadar",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.70"
+        },
+        {
+          "code": "POLS 5513",
+          "name": "Qualitative Methodology in Political Research",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Kerem Yıldırım",
+              "schedule": []
+            }
+          ]
         }
       ]
     }
@@ -11465,6 +13425,438 @@
             }
           ],
           "gpa": "2.78"
+        },
+        {
+          "code": "PSYC 206",
+          "name": "Research Methods in Psychological Science II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Nilsu Atılgan",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.29"
+        },
+        {
+          "code": "PSYC 220",
+          "name": "Brain and Behavior",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Michelle Marie Adams",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Michelle Marie Adams",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.49"
+        },
+        {
+          "code": "PSYC 230",
+          "name": "Social Psychology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ezgi Sakman",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.72"
+        },
+        {
+          "code": "PSYC 240",
+          "name": "Developmental Psychology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Seçil Gönültaş Şahin",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Seçil Gönültaş Şahin",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.64"
+        },
+        {
+          "code": "PSYC 310",
+          "name": "Perception, Attention, and Action",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Hüseyin Boyacı",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.73"
+        },
+        {
+          "code": "PSYC 340",
+          "name": "Learning and Memory",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Demet Özer",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.55"
+        },
+        {
+          "code": "PSYC 350",
+          "name": "Advanced Cognitive and Social Development",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Hande Ilgaz",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.69"
+        },
+        {
+          "code": "PSYC 360",
+          "name": "Individual Differences and Personality",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ezgi Sakman",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.61"
+        },
+        {
+          "code": "PSYC 391",
+          "name": "Directed Research in Psychology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Zahide Pamir Karatok",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.98"
+        },
+        {
+          "code": "PSYC 399",
+          "name": "Summer Training",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Emine Ulaşan Özgüle",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "PSYC 410",
+          "name": "Neuropsychology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ausaf Ahmed Farooqui",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.88"
+        },
+        {
+          "code": "PSYC 421",
+          "name": "Selected Topics in Social Psychology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PSYC 430",
+          "name": "Clinical Psychology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.94"
+        },
+        {
+          "code": "PSYC 431",
+          "name": "Psychological Testing and Measurement",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.82"
+        },
+        {
+          "code": "PSYC 433",
+          "name": "Abnormal Psychology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.61"
+        },
+        {
+          "code": "PSYC 434",
+          "name": "Child and Adolescent Psychopathology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.29"
+        },
+        {
+          "code": "PSYC 437",
+          "name": "Program Evaluation",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.12"
+        },
+        {
+          "code": "PSYC 439",
+          "name": "Visual Neuroscience",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ronny Rosner",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.96"
+        },
+        {
+          "code": "PSYC 443",
+          "name": "Animal Behavior",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Kaan Kerman",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.68"
+        },
+        {
+          "code": "PSYC 449",
+          "name": "Clinical Interview Skills and Techniques",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.61"
+        },
+        {
+          "code": "PSYC 498",
+          "name": "Senior Project I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Kaan Kerman & Demet Özer & Nilsu Atılgan",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.80"
+        },
+        {
+          "code": "PSYC 499",
+          "name": "Senior Project II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Kaan Kerman & Demet Özer & Nilsu Atılgan",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.90"
+        },
+        {
+          "code": "PSYC 501",
+          "name": "Advanced Cognitive Psychology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Tuğba Uzer Yıldız",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.77"
+        },
+        {
+          "code": "PSYC 591",
+          "name": "Pro-Thesis Seminar I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Seçil Gönültaş Şahin",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "PSYC 599",
+          "name": "Master's Thesis",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Seçil Gönültaş Şahin",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "PSYC 610",
+          "name": "Neuropsychology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ausaf Ahmed Farooqui",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.89"
+        },
+        {
+          "code": "PSYC 612",
+          "name": "Advanced Quantitative Data Analysis ",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Murat Kezer",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.75"
+        },
+        {
+          "code": "PSYC 673",
+          "name": "Advanced Training in Psychological Research II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Seçil Gönültaş Şahin",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.27"
+        },
+        {
+          "code": "PSYC 691",
+          "name": "Pro-Thesis Seminar II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Seçil Gönültaş Şahin",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "PSYC 699",
+          "name": "Ph.D. Dissertation",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Seçil Gönültaş Şahin",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        }
+      ]
+    }
+  },
+  {
+    "SOC": {
+      "courses": [
+        {
+          "code": "SOC 101",
+          "name": "Introduction to Sociology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Caner Hazar",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Caner Hazar",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Caner Hazar",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Caner Hazar",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Gökhan Şensönmez",
+              "schedule": []
+            },
+            {
+              "number": "6",
+              "instructor": "Gökhan Şensönmez",
+              "schedule": []
+            },
+            {
+              "number": "7",
+              "instructor": "Gökhan Şensönmez",
+              "schedule": []
+            },
+            {
+              "number": "8",
+              "instructor": "Daniel Just",
+              "schedule": []
+            }
+          ],
+          "gpa": "2.40"
         }
       ]
     }
@@ -11515,6 +13907,18 @@
               "schedule": []
             }
           ]
+        },
+        {
+          "code": "TEFL 532",
+          "name": "Research Methods in Applied Linguistics II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Mehmet Sak",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.51"
         },
         {
           "code": "TEFL 550",
@@ -12277,7 +14681,7 @@
         },
         {
           "code": "TRIN 474",
-          "name": "Interpreting for Public Services",
+          "name": "Community Interpreting II",
           "sections": [
             {
               "number": "1",

@@ -190,7 +190,7 @@
         },
         {
           "code": "AMER 358",
-          "name": "American Intellectual History II",
+          "name": "American Cultural and Intellectual History II",
           "sections": [
             {
               "number": "1",
@@ -2517,8 +2517,30 @@
           ]
         },
         {
+          "code": "CTIS 363",
+          "name": "Ethical and Social Issues in Information Systems ",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
           "code": "CTIS 365",
           "name": "Applied Data Analysis",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "CTIS 417",
+          "name": "Software Design Patterns",
           "sections": [
             {
               "number": "1",
@@ -2634,8 +2656,85 @@
           ]
         },
         {
+          "code": "CTIS 465",
+          "name": "Microservice Development",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "CTIS 471",
+          "name": "Introduction to Applied Machine Learning",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "CTIS 474",
+          "name": "Information Systems Auditing",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "CTIS 485",
+          "name": "Information Storage and Management",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "CTIS 486",
+          "name": "Linux System Administration",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
           "code": "CTIS 487",
           "name": "Mobile Application Development",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "CTIS 489",
+          "name": "Interactive Computer Graphics Programming ",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "CTIS 491",
+          "name": "Software Validation Verification and Testing",
           "sections": [
             {
               "number": "1",
@@ -3508,7 +3607,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Vakur Ertürk",
               "schedule": []
             },
             {
@@ -3656,7 +3755,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Vakur Ertürk",
+              "instructor": "Staff",
               "schedule": []
             }
           ]
@@ -3848,7 +3947,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Vakur Ertürk",
+              "instructor": "Staff",
               "schedule": []
             }
           ]
@@ -4809,7 +4908,7 @@
             },
             {
               "number": "2",
-              "instructor": "Çağatay Alpay",
+              "instructor": "Erhan Tunalı",
               "schedule": []
             }
           ]
@@ -5065,6 +5164,17 @@
           ]
         },
         {
+          "code": "HART 208",
+          "name": "Roman Art and Archaeology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Peter Louis M. Talloen",
+              "schedule": []
+            }
+          ]
+        },
+        {
           "code": "HART 219",
           "name": "Anatolia I-Hunters,Farmers,Merchants in Prehistoric Anatolia",
           "sections": [
@@ -5082,6 +5192,11 @@
             {
               "number": "1",
               "instructor": "Emma Louise Baysal",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Sevingül Bilgin Kopçuk",
               "schedule": []
             }
           ]
@@ -5153,17 +5268,6 @@
           ]
         },
         {
-          "code": "HART 373",
-          "name": "Hittite II",
-          "sections": [
-            {
-              "number": "1",
-              "instructor": "Nebahat İlgi Gerçek",
-              "schedule": []
-            }
-          ]
-        },
-        {
           "code": "HART 400",
           "name": "Senior Project",
           "sections": [
@@ -5192,6 +5296,17 @@
             {
               "number": "1",
               "instructor": "Rüzgar Massa",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "HART 436",
+          "name": "Archaeological Method and Theory",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Emma Louise Baysal",
               "schedule": []
             }
           ]
@@ -5246,7 +5361,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Roland Ralph Redfern Smith",
               "schedule": []
             }
           ]
@@ -7486,22 +7601,22 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Ece Göztepe Çelebi",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Ece Göztepe Çelebi",
               "schedule": []
             },
             {
               "number": "3",
-              "instructor": "Staff",
+              "instructor": "Zülfiye Yılmaz Yamaç",
               "schedule": []
             },
             {
               "number": "4",
-              "instructor": "Staff",
+              "instructor": "Serkan  Yolcu",
               "schedule": []
             }
           ]
@@ -7512,7 +7627,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Osman Berat Gürzumar",
               "schedule": []
             }
           ]
@@ -7523,12 +7638,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Alican Çalışkan",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Kaan Can Yıldırım",
               "schedule": []
             }
           ]
@@ -7539,7 +7654,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Vedat Buz",
               "schedule": []
             }
           ]
@@ -7550,12 +7665,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Vedat Buz",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Başak Baysal",
               "schedule": []
             }
           ]
@@ -7566,17 +7681,17 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Haluk Toroslu",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Haluk Toroslu",
               "schedule": []
             },
             {
               "number": "3",
-              "instructor": "Staff",
+              "instructor": "Elif Gökşen Köstem",
               "schedule": []
             }
           ]
@@ -7587,12 +7702,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Elvin Evrim Dalkılıç",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Elvin Evrim Dalkılıç",
               "schedule": []
             }
           ]
@@ -7603,17 +7718,17 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Şemsi Barış Özçelik",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Hüseyin Can Aksoy",
               "schedule": []
             },
             {
               "number": "3",
-              "instructor": "Staff",
+              "instructor": "Nazlı Nilay Dayanç Kuzeyli",
               "schedule": []
             }
           ]
@@ -7624,7 +7739,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Çağrı Gürkanlı",
               "schedule": []
             }
           ]
@@ -7635,7 +7750,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Çağrı Mardin",
               "schedule": []
             },
             {
@@ -7651,12 +7766,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Şemsi Barış Özçelik",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Hüseyin Can Aksoy",
               "schedule": []
             }
           ]
@@ -7667,12 +7782,23 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Abdurrahman Kayıklık",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Çağlar Manavgat",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 310",
+          "name": "Legal Design (in Turkish)",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Pınar Çağlayan Aksoy & Alara Efsun Yazıcıoğlu",
               "schedule": []
             }
           ]
@@ -7683,7 +7809,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Bilgin Tiryakioğlu",
               "schedule": []
             },
             {
@@ -7710,12 +7836,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Haluk Toroslu",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Haluk Toroslu",
               "schedule": []
             }
           ]
@@ -7726,7 +7852,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Çağrı Gürkanlı",
               "schedule": []
             }
           ]
@@ -7737,7 +7863,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Serkan  Yolcu",
               "schedule": []
             }
           ]
@@ -7748,7 +7874,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Zülfiye Yılmaz Yamaç",
               "schedule": []
             }
           ]
@@ -7781,7 +7907,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Betül Durmuş Koca",
               "schedule": []
             }
           ]
@@ -7803,7 +7929,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Alara Efsun Yazıcıoğlu",
               "schedule": []
             }
           ]
@@ -7814,7 +7940,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Osman Berat Gürzumar",
               "schedule": []
             }
           ]
@@ -7863,7 +7989,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Çağlar Manavgat",
               "schedule": []
             }
           ]
@@ -7885,7 +8011,18 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Bilgin Tiryakioğlu",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "LAW 479",
+          "name": "Climate Law",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Abdurrahman Kayıklık",
               "schedule": []
             }
           ]
@@ -7896,7 +8033,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Gülüm Özçelik",
               "schedule": []
             }
           ]
@@ -8052,12 +8189,12 @@
             },
             {
               "number": "2",
-              "instructor": "Hüseyin Güngör Şahin",
+              "instructor": "Özlem Doğan",
               "schedule": []
             },
             {
               "number": "3",
-              "instructor": "Özlem Doğan",
+              "instructor": "Hüseyin Güngör Şahin",
               "schedule": []
             }
           ]
@@ -8175,11 +8312,6 @@
             {
               "number": "2",
               "instructor": "Merve Yıldırım",
-              "schedule": []
-            },
-            {
-              "number": "3",
-              "instructor": "Tuba Demirhan",
               "schedule": []
             }
           ]
@@ -8372,7 +8504,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Mahmut Kalkan",
+              "instructor": "Staff",
               "schedule": []
             }
           ]
@@ -8383,7 +8515,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Mahmut Kalkan",
+              "instructor": "Staff",
               "schedule": []
             }
           ]
@@ -8905,6 +9037,17 @@
           ]
         },
         {
+          "code": "MAN 494",
+          "name": "Introduction to Independent Research",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ceren Aydoğmuş",
+              "schedule": []
+            }
+          ]
+        },
+        {
           "code": "MAN 495",
           "name": "Business Capstone Project",
           "sections": [
@@ -8926,12 +9069,34 @@
           ]
         },
         {
+          "code": "MAN 520",
+          "name": "General Equilibrium and Contract Theory",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Süheyla Özyıldırım & Oğuzhan Özbaş",
+              "schedule": []
+            }
+          ]
+        },
+        {
           "code": "MAN 525",
           "name": "Financial Economics",
           "sections": [
             {
               "number": "1",
               "instructor": "Barış İnce",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MAN 542",
+          "name": "Advanced Topics in Operations Management",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Fehmi Tanrısever & Sichen Guo",
               "schedule": []
             }
           ]
@@ -9077,7 +9242,7 @@
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Konstantinos Maronikolakis",
               "schedule": []
             },
             {
@@ -9137,7 +9302,7 @@
             },
             {
               "number": "14",
-              "instructor": "Konstantinos Maronikolakis",
+              "instructor": "Staff",
               "schedule": []
             }
           ]
@@ -9604,7 +9769,7 @@
         },
         {
           "code": "MATH 473",
-          "name": "Introduction to Financial Mathematics",
+          "name": " Introduction to Mathematical Financе",
           "sections": [
             {
               "number": "1",
@@ -9664,6 +9829,28 @@
             {
               "number": "1",
               "instructor": "Deniz Yılmaz",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MATH 548",
+          "name": "Advanced Partial Differential Equations",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Türker Özsarı",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MATH 551",
+          "name": "Modular Forms and Modular Curves",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Enis Kaya",
               "schedule": []
             }
           ]
@@ -10301,12 +10488,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Mehmet Kepenekci",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Mehmet Kepenekci",
               "schedule": []
             }
           ]
@@ -10372,12 +10559,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Barbaros Çetin",
+              "instructor": "Barbaros Çetin & Mazhar Müjdat Tohumcu",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Barbaros Çetin",
+              "instructor": "Barbaros Çetin & Mazhar Müjdat Tohumcu",
               "schedule": []
             }
           ]
@@ -10388,7 +10575,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Mazhar Müjdat Tohumcu",
               "schedule": []
             }
           ]
@@ -10449,6 +10636,17 @@
           ]
         },
         {
+          "code": "ME 573",
+          "name": "Flexible Robotics",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Evren Samur",
+              "schedule": []
+            }
+          ]
+        },
+        {
           "code": "ME 580",
           "name": "Introduction to MEMS and Micro Systems",
           "sections": [
@@ -10465,7 +10663,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Mazhar Müjdat Tohumcu",
               "schedule": []
             }
           ]
@@ -11341,12 +11539,67 @@
     "MSN": {
       "courses": [
         {
+          "code": "MSN 501",
+          "name": "Atomic Structure, Mechanical and Thermal Properties of Materials",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Engin Durgun",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MSN 511",
+          "name": "Surface Science and Spectroscopy",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Won Mi Ahn",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MSN 513",
+          "name": "Micro and Nanostructured Sensors and Biosensing Applications",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Fatih İnci",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MSN 514",
+          "name": "Computational Methods for Material Science and Complex Systems",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Seymur Jahangirov",
+              "schedule": []
+            }
+          ]
+        },
+        {
           "code": "MSN 518",
           "name": "Nanoscience and Nanotechnology II",
           "sections": [
             {
               "number": "1",
               "instructor": "Aykut Erbaş",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MSN 541",
+          "name": "Nanobiotechnology",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Gürkan Yeşilöz",
               "schedule": []
             }
           ]
@@ -11362,6 +11615,72 @@
             },
             {
               "number": "2",
+              "instructor": "Hilmi Volkan Demir",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MSN 555",
+          "name": "Laser Physics: from Principles to Applications for Materials Science",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "İbrahim Sarpkaya",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MSN 556",
+          "name": "Optical Fibers",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Mustafa  Ordu",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MSN 598",
+          "name": "Seminar I",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Engin Durgun",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MSN 599",
+          "name": "Master's Thesis",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Hilmi Volkan Demir",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MSN 698",
+          "name": "Seminar II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Engin Durgun",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "MSN 699",
+          "name": "Ph.D. Thesis",
+          "sections": [
+            {
+              "number": "1",
               "instructor": "Hilmi Volkan Demir",
               "schedule": []
             }
@@ -12038,6 +12357,17 @@
         {
           "code": "PHYS 544",
           "name": "Advanced Quantum Mechanics II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "PHYS 584",
+          "name": "Quantum Field Theory II",
           "sections": [
             {
               "number": "1",

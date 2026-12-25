@@ -101,11 +101,6 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Onur Tümtürk",
-              "schedule": []
-            },
-            {
-              "number": "2",
               "instructor": "Serra Çağatay",
               "schedule": []
             }
@@ -366,12 +361,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Alp Giray Köse",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Alp Giray Köse",
               "schedule": []
             }
           ],
@@ -417,7 +412,7 @@
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Ayça Ayaz Erdağ",
               "schedule": []
             }
           ],
@@ -482,6 +477,17 @@
             }
           ],
           "gpa": "3.41"
+        },
+        {
+          "code": "ARCH 518",
+          "name": "Tectonics Studio",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Valentina Beatini",
+              "schedule": []
+            }
+          ]
         },
         {
           "code": "ARCH 550",
@@ -955,7 +961,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Seda Öz",
+              "instructor": "Staff",
               "schedule": []
             },
             {
@@ -989,7 +995,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Andreas Treske",
               "schedule": []
             }
           ],
@@ -1096,7 +1102,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Colleen Bevin Kennedy-Karpat",
+              "instructor": "Seda Öz",
               "schedule": []
             }
           ],
@@ -1144,12 +1150,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
-              "schedule": []
-            },
-            {
-              "number": "2",
-              "instructor": "Staff",
+              "instructor": "Andreas Treske",
               "schedule": []
             }
           ],
@@ -2304,22 +2305,22 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Serpil Tın",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Neşe Şahin Özçelik",
               "schedule": []
             },
             {
               "number": "3",
-              "instructor": "Staff",
+              "instructor": "Serpil Tın",
               "schedule": []
             },
             {
               "number": "4",
-              "instructor": "Staff",
+              "instructor": "Neşe Şahin Özçelik",
               "schedule": []
             }
           ],
@@ -2331,32 +2332,32 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Serpil Tın",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Serpil Tın",
               "schedule": []
             },
             {
               "number": "3",
-              "instructor": "Staff",
+              "instructor": "Serpil Tın",
               "schedule": []
             },
             {
               "number": "4",
-              "instructor": "Staff",
+              "instructor": "Serpil Tın",
               "schedule": []
             },
             {
               "number": "5",
-              "instructor": "Staff",
+              "instructor": "Serpil Tın",
               "schedule": []
             },
             {
               "number": "6",
-              "instructor": "Staff",
+              "instructor": "Serpil Tın",
               "schedule": []
             }
           ],
@@ -2368,12 +2369,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Hamdi Murat Yıldırım",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Hamdi Murat Yıldırım",
               "schedule": []
             }
           ],
@@ -2385,12 +2386,17 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Oumout Chousein Oglou",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Oumout Chousein Oglou",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Oumout Chousein Oglou",
               "schedule": []
             }
           ],
@@ -2402,17 +2408,17 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Nimet Ceren Serim",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Nimet Ceren Serim",
               "schedule": []
             },
             {
               "number": "3",
-              "instructor": "Staff",
+              "instructor": "Nimet Ceren Serim",
               "schedule": []
             }
           ],
@@ -2436,12 +2442,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Leyla Sezer",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Leyla Sezer",
               "schedule": []
             }
           ],
@@ -2453,17 +2459,17 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Cüneyt Sevgi",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Cüneyt Sevgi",
               "schedule": []
             },
             {
               "number": "3",
-              "instructor": "Staff",
+              "instructor": "Cüneyt Sevgi",
               "schedule": []
             }
           ],
@@ -2475,12 +2481,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Neşe Şahin Özçelik",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Neşe Şahin Özçelik",
               "schedule": []
             }
           ],
@@ -2492,17 +2498,17 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Serkan Genç",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Serkan Genç",
               "schedule": []
             },
             {
               "number": "3",
-              "instructor": "Staff",
+              "instructor": "Serkan Genç",
               "schedule": []
             }
           ],
@@ -2514,12 +2520,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Nimet Ceren Serim",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Nimet Ceren Serim",
               "schedule": []
             }
           ],
@@ -2531,12 +2537,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Seyid Amjad Ali",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Seyid Amjad Ali",
               "schedule": []
             }
           ],
@@ -2548,17 +2554,17 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Erkan Uçar",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Erkan Uçar",
               "schedule": []
             },
             {
               "number": "3",
-              "instructor": "Staff",
+              "instructor": "Erkan Uçar",
               "schedule": []
             }
           ],
@@ -2570,7 +2576,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Hamdi Murat Yıldırım",
               "schedule": []
             }
           ]
@@ -2667,7 +2673,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Oumout Chousein Oglou",
               "schedule": []
             }
           ],
@@ -2679,7 +2685,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Serhat Sağdıçoğlu",
               "schedule": []
             }
           ],
@@ -2691,7 +2697,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Seyid Amjad Ali",
               "schedule": []
             }
           ],
@@ -2703,7 +2709,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Cüneyt Sevgi",
               "schedule": []
             }
           ],
@@ -2715,102 +2721,102 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Leyla Sezer",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Hamdi Murat Yıldırım",
               "schedule": []
             },
             {
               "number": "3",
-              "instructor": "Staff",
+              "instructor": "Seyid Amjad Ali",
               "schedule": []
             },
             {
               "number": "4",
-              "instructor": "Staff",
+              "instructor": "Serpil Tın",
               "schedule": []
             },
             {
               "number": "5",
-              "instructor": "Staff",
+              "instructor": "Erkan Uçar",
               "schedule": []
             },
             {
               "number": "6",
-              "instructor": "Staff",
+              "instructor": "Serkan Genç",
               "schedule": []
             },
             {
               "number": "7",
-              "instructor": "Staff",
+              "instructor": "Cüneyt Sevgi",
               "schedule": []
             },
             {
               "number": "8",
-              "instructor": "Staff",
+              "instructor": "Oumout Chousein Oglou",
               "schedule": []
             },
             {
               "number": "9",
-              "instructor": "Staff",
+              "instructor": "Hamdi Murat Yıldırım",
               "schedule": []
             },
             {
               "number": "10",
-              "instructor": "Staff",
+              "instructor": "Seyid Amjad Ali",
               "schedule": []
             },
             {
               "number": "11",
-              "instructor": "Staff",
+              "instructor": "Leyla Sezer",
               "schedule": []
             },
             {
               "number": "12",
-              "instructor": "Staff",
+              "instructor": "Cüneyt Sevgi",
               "schedule": []
             },
             {
               "number": "13",
-              "instructor": "Staff",
+              "instructor": "Cüneyt Sevgi",
               "schedule": []
             },
             {
               "number": "14",
-              "instructor": "Staff",
+              "instructor": "Nimet Ceren Serim",
               "schedule": []
             },
             {
               "number": "15",
-              "instructor": "Staff",
+              "instructor": "Oumout Chousein Oglou",
               "schedule": []
             },
             {
               "number": "16",
-              "instructor": "Staff",
+              "instructor": "Serkan Genç",
               "schedule": []
             },
             {
               "number": "17",
-              "instructor": "Staff",
+              "instructor": "Nimet Ceren Serim",
               "schedule": []
             },
             {
               "number": "18",
-              "instructor": "Staff",
+              "instructor": "Oumout Chousein Oglou",
               "schedule": []
             },
             {
               "number": "19",
-              "instructor": "Staff",
+              "instructor": "Neşe Şahin Özçelik",
               "schedule": []
             },
             {
               "number": "20",
-              "instructor": "Staff",
+              "instructor": "Neşe Şahin Özçelik",
               "schedule": []
             }
           ],
@@ -2822,7 +2828,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Çağıl Alsaç",
               "schedule": []
             }
           ],
@@ -2834,7 +2840,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Burak Akdemir",
               "schedule": []
             }
           ],
@@ -2858,7 +2864,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Seyid Amjad Ali",
               "schedule": []
             }
           ],
@@ -2882,7 +2888,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Leyla Sezer",
               "schedule": []
             }
           ],
@@ -2894,7 +2900,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Serkan Genç",
               "schedule": []
             }
           ],
@@ -2918,7 +2924,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Hamdi Murat Yıldırım",
               "schedule": []
             }
           ],
@@ -3356,6 +3362,17 @@
           "gpa": "2.39"
         },
         {
+          "code": "ECON 332",
+          "name": "International Macroeconomics and Finance",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
           "code": "ECON 363",
           "name": "Development of Economic Thought",
           "sections": [
@@ -3366,6 +3383,18 @@
             }
           ],
           "gpa": "2.25"
+        },
+        {
+          "code": "ECON 399",
+          "name": "Summer Training ",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
         },
         {
           "code": "ECON 420",
@@ -3544,6 +3573,78 @@
             }
           ],
           "gpa": "3.66"
+        },
+        {
+          "code": "ECON 592",
+          "name": "Masters Pre-Thesis Seminar II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Burçin Kısacıkoğlu",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "ECON 596",
+          "name": "Research Paper II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Burçin Kısacıkoğlu",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "ECON 599",
+          "name": "Master's Thesis",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Burçin Kısacıkoğlu",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "ECON 692",
+          "name": "Ph.D. Pre-Thesis Seminar II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Burçin Kısacıkoğlu",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
+        },
+        {
+          "code": "ECON 696",
+          "name": "Research Methods in Economics II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Burçin Kısacıkoğlu",
+              "schedule": []
+            }
+          ],
+          "gpa": "3.33"
+        },
+        {
+          "code": "ECON 699",
+          "name": "Ph.D. Dissertation",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ],
+          "gpa": "0.00"
         }
       ]
     }
@@ -8327,6 +8428,17 @@
           "gpa": "2.54"
         },
         {
+          "code": "LAW 373",
+          "name": "International Tax Law",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Alara Efsun Yazıcıoğlu",
+              "schedule": []
+            }
+          ]
+        },
+        {
           "code": "LAW 375",
           "name": "Turkish Constitutional History (in Turkish)",
           "sections": [
@@ -8363,7 +8475,7 @@
         },
         {
           "code": "LAW 402",
-          "name": "Insurance Law (in Turkish)",
+          "name": "Insurance Law",
           "sections": [
             {
               "number": "1",
@@ -8422,7 +8534,7 @@
         },
         {
           "code": "LAW 409",
-          "name": "Intellectual Property Law (in Turkish)",
+          "name": "Intellectual Property Law",
           "sections": [
             {
               "number": "1",
@@ -8626,42 +8738,42 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Yağmur Cevger Zorlu",
+              "instructor": "Staff",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Yağmur Cevger Zorlu",
+              "instructor": "Staff",
               "schedule": []
             },
             {
               "number": "3",
-              "instructor": "Yağmur Cevger Zorlu",
+              "instructor": "Staff",
               "schedule": []
             },
             {
               "number": "4",
-              "instructor": "Özlem Doğan",
+              "instructor": "Staff",
               "schedule": []
             },
             {
               "number": "5",
-              "instructor": "Özlem Doğan",
+              "instructor": "Staff",
               "schedule": []
             },
             {
               "number": "6",
-              "instructor": "Hüseyin Güngör Şahin",
+              "instructor": "Staff",
               "schedule": []
             },
             {
               "number": "7",
-              "instructor": "Hüseyin Güngör Şahin",
+              "instructor": "Staff",
               "schedule": []
             },
             {
               "number": "8",
-              "instructor": "Hüseyin Güngör Şahin",
+              "instructor": "Staff",
               "schedule": []
             }
           ],
@@ -8673,17 +8785,17 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Yağmur Cevger Zorlu",
+              "instructor": "Staff",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Özlem Doğan",
+              "instructor": "Staff",
               "schedule": []
             },
             {
               "number": "3",
-              "instructor": "Hüseyin Güngör Şahin",
+              "instructor": "Staff",
               "schedule": []
             }
           ],
@@ -8695,7 +8807,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Yağmur Cevger Zorlu",
+              "instructor": "Staff",
               "schedule": []
             }
           ],
@@ -8707,7 +8819,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Özlem Doğan",
+              "instructor": "Staff",
               "schedule": []
             }
           ],
@@ -8770,27 +8882,27 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Merve Yıldırım",
+              "instructor": "Staff",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Tuba Demirhan",
+              "instructor": "Staff",
               "schedule": []
             },
             {
               "number": "3",
-              "instructor": "Merve Yıldırım",
+              "instructor": "Staff",
               "schedule": []
             },
             {
               "number": "4",
-              "instructor": "Tuba Demirhan",
+              "instructor": "Staff",
               "schedule": []
             },
             {
               "number": "5",
-              "instructor": "Merve Yıldırım",
+              "instructor": "Staff",
               "schedule": []
             }
           ],
@@ -8802,12 +8914,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Tuba Demirhan",
+              "instructor": "Staff",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Merve Yıldırım",
+              "instructor": "Staff",
               "schedule": []
             }
           ],
@@ -8819,12 +8931,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Tuba Demirhan",
+              "instructor": "Staff",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Merve Yıldırım",
+              "instructor": "Staff",
               "schedule": []
             }
           ],
@@ -9800,7 +9912,7 @@
             },
             {
               "number": "3",
-              "instructor": "Staff",
+              "instructor": "Fırtına Küçük",
               "schedule": []
             },
             {
@@ -9850,12 +9962,12 @@
             },
             {
               "number": "13",
-              "instructor": "Staff",
+              "instructor": "Fırtına Küçük",
               "schedule": []
             },
             {
               "number": "14",
-              "instructor": "Staff",
+              "instructor": "Fırtına Küçük",
               "schedule": []
             }
           ],
@@ -9963,12 +10075,12 @@
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Kamer Rodoplu",
               "schedule": []
             },
             {
               "number": "3",
-              "instructor": "Staff",
+              "instructor": "Kamer Rodoplu",
               "schedule": []
             },
             {
@@ -10112,7 +10224,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Nurdan Kar",
               "schedule": []
             },
             {
@@ -10122,12 +10234,12 @@
             },
             {
               "number": "3",
-              "instructor": "Staff",
+              "instructor": "Nurdan Kar",
               "schedule": []
             },
             {
               "number": "4",
-              "instructor": "Staff",
+              "instructor": "Nurdan Kar",
               "schedule": []
             }
           ],
@@ -10231,7 +10343,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Tuğba Kapucu",
               "schedule": []
             },
             {
@@ -10241,7 +10353,7 @@
             },
             {
               "number": "3",
-              "instructor": "Staff",
+              "instructor": "Tuğba Kapucu",
               "schedule": []
             }
           ],
@@ -14028,11 +14140,6 @@
               "number": "1",
               "instructor": "Staff",
               "schedule": []
-            },
-            {
-              "number": "2",
-              "instructor": "Staff",
-              "schedule": []
             }
           ],
           "gpa": "3.61"
@@ -15015,6 +15122,38 @@
           "gpa": "0.00"
         },
         {
+          "code": "TRIN 420",
+          "name": "Technology-Mediated Translation",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "TRIN 430",
+          "name": "Accessibility and Translation",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Staff",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Staff",
+              "schedule": []
+            }
+          ]
+        },
+        {
           "code": "TRIN 473",
           "name": "Advanced Turkish Communication",
           "sections": [
@@ -15042,30 +15181,6 @@
             }
           ],
           "gpa": "3.49"
-        },
-        {
-          "code": "TRIN 477",
-          "name": "Advanced Terminology Studies",
-          "sections": [
-            {
-              "number": "1",
-              "instructor": "Staff",
-              "schedule": []
-            }
-          ],
-          "gpa": "3.28"
-        },
-        {
-          "code": "TRIN 480",
-          "name": "Audiovisual Translation ",
-          "sections": [
-            {
-              "number": "1",
-              "instructor": "Staff",
-              "schedule": []
-            }
-          ],
-          "gpa": "3.37"
         },
         {
           "code": "TRIN 488",

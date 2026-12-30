@@ -1332,6 +1332,34 @@
           ]
         },
         {
+          "code": "ARCH 462",
+          "name": "Medieval Architecture in the Eastern Mediterranean",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Ayşe Henry",
+              "schedule": [
+                {
+                  "slot": 18,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 25,
+                  "classroom": ""
+                },
+                {
+                  "slot": 50,
+                  "classroom": ""
+                },
+                {
+                  "slot": 57,
+                  "classroom": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
           "code": "ARCH 465",
           "name": "Contemporary Architecture and Theory",
           "sections": [
@@ -3140,7 +3168,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Deniz Erbil",
+              "instructor": "Staff",
               "schedule": [
                 {
                   "slot": 2,
@@ -3184,7 +3212,7 @@
             },
             {
               "number": "3",
-              "instructor": "Deniz Erbil",
+              "instructor": "Staff",
               "schedule": [
                 {
                   "slot": 16,
@@ -3338,7 +3366,7 @@
             },
             {
               "number": "10",
-              "instructor": "Staff",
+              "instructor": "Deniz Erbil",
               "schedule": [
                 {
                   "slot": 0,
@@ -3382,7 +3410,7 @@
             },
             {
               "number": "12",
-              "instructor": "Staff",
+              "instructor": "Deniz Erbil",
               "schedule": [
                 {
                   "slot": 14,
@@ -4485,7 +4513,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Nur Sağlam",
               "schedule": [
                 {
                   "slot": 3,
@@ -4617,7 +4645,7 @@
             },
             {
               "number": "7",
-              "instructor": "Staff",
+              "instructor": "Nur Sağlam",
               "schedule": [
                 {
                   "slot": 17,
@@ -4755,7 +4783,7 @@
             },
             {
               "number": "4",
-              "instructor": "Staff",
+              "instructor": "Ayşe Semra Mumcu",
               "schedule": [
                 {
                   "slot": 0,
@@ -4777,7 +4805,7 @@
             },
             {
               "number": "5",
-              "instructor": "Staff",
+              "instructor": "Ayşe Semra Mumcu",
               "schedule": [
                 {
                   "slot": 14,
@@ -5031,7 +5059,7 @@
             },
             {
               "number": "3",
-              "instructor": "Staff",
+              "instructor": "Alper Sarıkan",
               "schedule": [
                 {
                   "slot": 3,
@@ -5069,7 +5097,7 @@
             },
             {
               "number": "4",
-              "instructor": "Staff",
+              "instructor": "Alper Sarıkan",
               "schedule": [
                 {
                   "slot": 1,
@@ -5780,7 +5808,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Haluk Altunel",
               "schedule": [
                 {
                   "slot": 2,
@@ -5802,7 +5830,7 @@
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Haluk Altunel",
               "schedule": [
                 {
                   "slot": 16,
@@ -6220,12 +6248,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Mert Bıçakçı",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Hüseyin Açacak",
               "schedule": []
             }
           ]
@@ -7748,57 +7776,22 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Serkan Genç",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Neşe Şahin Özçelik",
               "schedule": []
             },
             {
               "number": "3",
-              "instructor": "Staff",
+              "instructor": "Nimet Ceren Serim",
               "schedule": []
             },
             {
               "number": "4",
-              "instructor": "Staff",
-              "schedule": []
-            },
-            {
-              "number": "5",
-              "instructor": "Staff",
-              "schedule": []
-            },
-            {
-              "number": "6",
-              "instructor": "Staff",
-              "schedule": []
-            },
-            {
-              "number": "7",
-              "instructor": "Staff",
-              "schedule": []
-            },
-            {
-              "number": "8",
-              "instructor": "Staff",
-              "schedule": []
-            },
-            {
-              "number": "9",
-              "instructor": "Staff",
-              "schedule": []
-            },
-            {
-              "number": "10",
-              "instructor": "Staff",
-              "schedule": []
-            },
-            {
-              "number": "11",
-              "instructor": "Staff",
+              "instructor": "Leyla Sezer",
               "schedule": []
             }
           ]
@@ -14265,6 +14258,50 @@
                   "classroom": ""
                 }
               ]
+            },
+            {
+              "number": "2",
+              "instructor": "Ardan Özmenoğlu",
+              "schedule": [
+                {
+                  "slot": 37,
+                  "classroom": ""
+                },
+                {
+                  "slot": 44,
+                  "classroom": ""
+                },
+                {
+                  "slot": 51,
+                  "classroom": ""
+                },
+                {
+                  "slot": 58,
+                  "classroom": "(S)"
+                }
+              ]
+            },
+            {
+              "number": "3",
+              "instructor": "Ardan Özmenoğlu",
+              "schedule": [
+                {
+                  "slot": 38,
+                  "classroom": ""
+                },
+                {
+                  "slot": 45,
+                  "classroom": ""
+                },
+                {
+                  "slot": 52,
+                  "classroom": ""
+                },
+                {
+                  "slot": 59,
+                  "classroom": "(S)"
+                }
+              ]
             }
           ]
         },
@@ -14885,6 +14922,26 @@
           ]
         },
         {
+          "code": "GE 304",
+          "name": "Technology Society and Professional Development Seminar",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Mehmet Alper Kutay",
+              "schedule": [
+                {
+                  "slot": 63,
+                  "classroom": ""
+                },
+                {
+                  "slot": 70,
+                  "classroom": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
           "code": "GE 400",
           "name": "Transdisciplinary Senior Project",
           "sections": [
@@ -15065,6 +15122,34 @@
                 {
                   "slot": 58,
                   "classroom": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "GE 402",
+          "name": "Innovative Design and Entrepreneurship II",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Yiğit Karpat & Mehmet Alper Kutay",
+              "schedule": [
+                {
+                  "slot": 16,
+                  "classroom": ""
+                },
+                {
+                  "slot": 23,
+                  "classroom": ""
+                },
+                {
+                  "slot": 53,
+                  "classroom": "EA-302"
+                },
+                {
+                  "slot": 60,
+                  "classroom": "EA-302"
                 }
               ]
             }
@@ -16833,6 +16918,28 @@
                   "classroom": ""
                 }
               ]
+            },
+            {
+              "number": "5",
+              "instructor": "Staff",
+              "schedule": [
+                {
+                  "slot": 16,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 23,
+                  "classroom": ""
+                },
+                {
+                  "slot": 53,
+                  "classroom": ""
+                },
+                {
+                  "slot": 60,
+                  "classroom": ""
+                }
+              ]
             }
           ]
         },
@@ -17100,6 +17207,160 @@
                 },
                 {
                   "slot": 59,
+                  "classroom": ""
+                }
+              ]
+            },
+            {
+              "number": "13",
+              "instructor": "Staff",
+              "schedule": [
+                {
+                  "slot": 16,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 23,
+                  "classroom": ""
+                },
+                {
+                  "slot": 53,
+                  "classroom": ""
+                },
+                {
+                  "slot": 60,
+                  "classroom": ""
+                }
+              ]
+            },
+            {
+              "number": "14",
+              "instructor": "Staff",
+              "schedule": [
+                {
+                  "slot": 16,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 23,
+                  "classroom": ""
+                },
+                {
+                  "slot": 53,
+                  "classroom": ""
+                },
+                {
+                  "slot": 60,
+                  "classroom": ""
+                }
+              ]
+            },
+            {
+              "number": "15",
+              "instructor": "Staff",
+              "schedule": [
+                {
+                  "slot": 16,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 23,
+                  "classroom": ""
+                },
+                {
+                  "slot": 53,
+                  "classroom": ""
+                },
+                {
+                  "slot": 60,
+                  "classroom": ""
+                }
+              ]
+            },
+            {
+              "number": "16",
+              "instructor": "Staff",
+              "schedule": [
+                {
+                  "slot": 16,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 23,
+                  "classroom": ""
+                },
+                {
+                  "slot": 53,
+                  "classroom": ""
+                },
+                {
+                  "slot": 60,
+                  "classroom": ""
+                }
+              ]
+            },
+            {
+              "number": "17",
+              "instructor": "Staff",
+              "schedule": [
+                {
+                  "slot": 16,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 23,
+                  "classroom": ""
+                },
+                {
+                  "slot": 53,
+                  "classroom": ""
+                },
+                {
+                  "slot": 60,
+                  "classroom": ""
+                }
+              ]
+            },
+            {
+              "number": "18",
+              "instructor": "Staff",
+              "schedule": [
+                {
+                  "slot": 17,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 24,
+                  "classroom": ""
+                },
+                {
+                  "slot": 49,
+                  "classroom": ""
+                },
+                {
+                  "slot": 56,
+                  "classroom": ""
+                }
+              ]
+            },
+            {
+              "number": "19",
+              "instructor": "Staff",
+              "schedule": [
+                {
+                  "slot": 17,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 24,
+                  "classroom": ""
+                },
+                {
+                  "slot": 49,
+                  "classroom": ""
+                },
+                {
+                  "slot": 56,
                   "classroom": ""
                 }
               ]
@@ -17470,7 +17731,7 @@
             },
             {
               "number": "17",
-              "instructor": "Staff",
+              "instructor": "Kudret Emiroğlu",
               "schedule": [
                 {
                   "slot": 17,
@@ -17592,7 +17853,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Beril Ünver Gazne",
               "schedule": [
                 {
                   "slot": 2,
@@ -17614,7 +17875,7 @@
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Beril Ünver Gazne",
               "schedule": [
                 {
                   "slot": 4,
@@ -17642,7 +17903,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Öykü Özer",
               "schedule": [
                 {
                   "slot": 18,
@@ -17782,7 +18043,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Berke Torunoğlu",
               "schedule": []
             }
           ]
@@ -17793,7 +18054,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Özer Ergenç",
               "schedule": [
                 {
                   "slot": 3,
@@ -17905,7 +18166,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Özer Ergenç",
               "schedule": [
                 {
                   "slot": 17,
@@ -17989,7 +18250,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Berke Torunoğlu",
               "schedule": []
             }
           ]
@@ -18056,7 +18317,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Berke Torunoğlu",
               "schedule": []
             }
           ]
@@ -18078,7 +18339,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Berke Torunoğlu",
               "schedule": []
             }
           ]
@@ -27690,7 +27951,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Mustafa Kerem Yüksel",
               "schedule": [
                 {
                   "slot": 4,
@@ -27878,7 +28139,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Yağmur Yılmaz",
               "schedule": [
                 {
                   "slot": 0,
@@ -27900,7 +28161,7 @@
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Mustafa Kerem Yüksel",
               "schedule": [
                 {
                   "slot": 14,
@@ -27944,7 +28205,7 @@
             },
             {
               "number": "4",
-              "instructor": "Staff",
+              "instructor": "Mustafa Kerem Yüksel",
               "schedule": [
                 {
                   "slot": 15,
@@ -27988,7 +28249,7 @@
             },
             {
               "number": "6",
-              "instructor": "Staff",
+              "instructor": "Mustafa Kerem Yüksel",
               "schedule": [
                 {
                   "slot": 16,
@@ -28016,7 +28277,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Yağmur Yılmaz",
               "schedule": [
                 {
                   "slot": 1,
@@ -28082,7 +28343,7 @@
             },
             {
               "number": "4",
-              "instructor": "Staff",
+              "instructor": "Yağmur Yılmaz",
               "schedule": [
                 {
                   "slot": 2,
@@ -28104,7 +28365,7 @@
             },
             {
               "number": "5",
-              "instructor": "Staff",
+              "instructor": "Yağmur Yılmaz",
               "schedule": [
                 {
                   "slot": 3,
@@ -29751,7 +30012,7 @@
             },
             {
               "number": "2",
-              "instructor": "Ergül Dilan Çelebi",
+              "instructor": "Tayfun Özçelik",
               "schedule": [
                 {
                   "slot": 3,
@@ -29839,7 +30100,7 @@
             },
             {
               "number": "6",
-              "instructor": "Tayfun Özçelik",
+              "instructor": "Ergül Dilan Çelebi",
               "schedule": [
                 {
                   "slot": 16,
@@ -33398,7 +33659,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Alireza Fatollahi",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Nazım Keven",
               "schedule": []
             }
           ]
@@ -33409,7 +33675,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Mary Katrina Krizan",
               "schedule": []
             }
           ]
@@ -33420,7 +33686,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Tufan Kıymaz",
               "schedule": []
             }
           ]
@@ -33431,7 +33697,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Yehezkel  Berkovski",
               "schedule": []
             }
           ]
@@ -33442,7 +33708,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Alireza Fatollahi",
               "schedule": []
             }
           ]
@@ -33453,7 +33719,27 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Elif Hande Özer & Yehezkel Symonds",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Elif Hande Özer & Yehezkel Symonds",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Mary Katrina Krizan",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Jeremy Richard Spring & Daniel Everett Ferguson",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Jeremy Richard Spring & Daniel Everett Ferguson",
               "schedule": []
             }
           ]
@@ -33464,7 +33750,72 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Yan Trefor Overfield Shaw & Wen Yeong Frederick Choo",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Yan Trefor Overfield Shaw & Wen Yeong Frederick Choo",
+              "schedule": []
+            },
+            {
+              "number": "3",
+              "instructor": "Yan Trefor Overfield Shaw & Wen Yeong Frederick Choo",
+              "schedule": []
+            },
+            {
+              "number": "4",
+              "instructor": "Yan Trefor Overfield Shaw & Wen Yeong Frederick Choo",
+              "schedule": []
+            },
+            {
+              "number": "5",
+              "instructor": "Laura Elizabeth Salgın & Esther Hui Fen Goh",
+              "schedule": []
+            },
+            {
+              "number": "6",
+              "instructor": "Laura Elizabeth Salgın & Esther Hui Fen Goh",
+              "schedule": []
+            },
+            {
+              "number": "7",
+              "instructor": "Laura Elizabeth Salgın & Esther Hui Fen Goh",
+              "schedule": []
+            },
+            {
+              "number": "8",
+              "instructor": "Arash Abazari",
+              "schedule": []
+            },
+            {
+              "number": "9",
+              "instructor": "Laura Elizabeth Salgın & Esther Hui Fen Goh",
+              "schedule": []
+            },
+            {
+              "number": "10",
+              "instructor": "John Woods",
+              "schedule": []
+            },
+            {
+              "number": "11",
+              "instructor": "Tufan Kıymaz & Mark Daniel Biram",
+              "schedule": []
+            },
+            {
+              "number": "12",
+              "instructor": "Tufan Kıymaz",
+              "schedule": []
+            },
+            {
+              "number": "13",
+              "instructor": "Mark Daniel Biram & Mert Ateşsal",
+              "schedule": []
+            },
+            {
+              "number": "14",
+              "instructor": "Mark Daniel Biram & Mert Ateşsal",
               "schedule": []
             }
           ]
@@ -33486,7 +33837,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Simon Drummond Wigley",
               "schedule": []
             }
           ]
@@ -33497,7 +33848,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Arash Abazari",
               "schedule": []
             }
           ]
@@ -33508,7 +33859,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Cansu Yüksel Yıldız",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Cansu Yüksel Yıldız",
               "schedule": []
             }
           ]
@@ -33519,7 +33875,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Yehezkel  Berkovski",
               "schedule": []
             }
           ]
@@ -33530,7 +33886,12 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Nazım Keven",
+              "schedule": []
+            },
+            {
+              "number": "2",
+              "instructor": "Istvan Albert Aranyosi",
               "schedule": []
             }
           ]
@@ -33629,7 +33990,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Simon Drummond Wigley",
+              "instructor": "Arash Abazari",
               "schedule": []
             }
           ]
@@ -35404,6 +35765,34 @@
           ]
         },
         {
+          "code": "POLS 410",
+          "name": "Policy Analysis",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Tolga Bölükbaşı",
+              "schedule": [
+                {
+                  "slot": 4,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 11,
+                  "classroom": ""
+                },
+                {
+                  "slot": 36,
+                  "classroom": ""
+                },
+                {
+                  "slot": 43,
+                  "classroom": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
           "code": "POLS 420",
           "name": "Theory and Modern Society",
           "sections": [
@@ -35745,6 +36134,17 @@
             {
               "number": "1",
               "instructor": "Kerem Yıldırım",
+              "schedule": []
+            }
+          ]
+        },
+        {
+          "code": "POLS 4135",
+          "name": "Politics of Policy Design and Practice",
+          "sections": [
+            {
+              "number": "1",
+              "instructor": "Tolga Bölükbaşı",
               "schedule": []
             }
           ]
@@ -38042,7 +38442,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "Barış Ak",
               "schedule": [
                 {
                   "slot": 1,
@@ -38072,7 +38472,7 @@
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Barış Ak",
               "schedule": [
                 {
                   "slot": 2,
@@ -38102,7 +38502,7 @@
             },
             {
               "number": "3",
-              "instructor": "Staff",
+              "instructor": "Barış Ak",
               "schedule": [
                 {
                   "slot": 3,

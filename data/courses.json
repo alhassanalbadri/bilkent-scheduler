@@ -1800,19 +1800,19 @@
               "instructor": "Bilge Baytekin",
               "schedule": [
                 {
-                  "slot": 17,
+                  "slot": 4,
                   "classroom": "(S)"
                 },
                 {
-                  "slot": 24,
+                  "slot": 11,
                   "classroom": ""
                 },
                 {
-                  "slot": 49,
+                  "slot": 36,
                   "classroom": ""
                 },
                 {
-                  "slot": 56,
+                  "slot": 43,
                   "classroom": ""
                 }
               ]
@@ -5934,19 +5934,19 @@
               "schedule": [
                 {
                   "slot": 3,
-                  "classroom": "(S)"
+                  "classroom": "EE-412(S)"
                 },
                 {
                   "slot": 10,
-                  "classroom": ""
+                  "classroom": "EE-412"
                 },
                 {
                   "slot": 35,
-                  "classroom": ""
+                  "classroom": "EE-412"
                 },
                 {
                   "slot": 42,
-                  "classroom": ""
+                  "classroom": "EE-412"
                 }
               ]
             }
@@ -6581,12 +6581,28 @@
               "instructor": "Serpil Tın",
               "schedule": [
                 {
+                  "slot": 0,
+                  "classroom": "C-CTISL1"
+                },
+                {
+                  "slot": 7,
+                  "classroom": "C-CTISL1"
+                },
+                {
                   "slot": 15,
                   "classroom": "CE-106(S)"
                 },
                 {
                   "slot": 22,
                   "classroom": "CE-106"
+                },
+                {
+                  "slot": 37,
+                  "classroom": "C-CTISL1"
+                },
+                {
+                  "slot": 44,
+                  "classroom": "C-CTISL1"
                 },
                 {
                   "slot": 52,
@@ -6611,12 +6627,28 @@
                   "classroom": "CE-104"
                 },
                 {
+                  "slot": 14,
+                  "classroom": "C-CTISL4"
+                },
+                {
+                  "slot": 21,
+                  "classroom": "C-CTISL4"
+                },
+                {
                   "slot": 36,
                   "classroom": "CE-104"
                 },
                 {
                   "slot": 43,
                   "classroom": "CE-104"
+                },
+                {
+                  "slot": 51,
+                  "classroom": "C-CTISL4"
+                },
+                {
+                  "slot": 58,
+                  "classroom": "C-CTISL4"
                 }
               ]
             },
@@ -6625,16 +6657,32 @@
               "instructor": "Serpil Tın",
               "schedule": [
                 {
+                  "slot": 14,
+                  "classroom": "C-CTISL1"
+                },
+                {
                   "slot": 15,
                   "classroom": "CE-106(S)"
+                },
+                {
+                  "slot": 21,
+                  "classroom": "C-CTISL1"
                 },
                 {
                   "slot": 22,
                   "classroom": "CE-106"
                 },
                 {
+                  "slot": 51,
+                  "classroom": "C-CTISL1"
+                },
+                {
                   "slot": 52,
                   "classroom": "CE-106"
+                },
+                {
+                  "slot": 58,
+                  "classroom": "C-CTISL1"
                 },
                 {
                   "slot": 59,
@@ -6655,12 +6703,28 @@
                   "classroom": "CE-104"
                 },
                 {
+                  "slot": 14,
+                  "classroom": "C-CTISL1"
+                },
+                {
+                  "slot": 21,
+                  "classroom": "C-CTISL1"
+                },
+                {
                   "slot": 36,
                   "classroom": "CE-104"
                 },
                 {
                   "slot": 43,
                   "classroom": "CE-104"
+                },
+                {
+                  "slot": 51,
+                  "classroom": "C-CTISL1"
+                },
+                {
+                  "slot": 58,
+                  "classroom": "C-CTISL1"
                 }
               ]
             }
@@ -6675,12 +6739,28 @@
               "instructor": "Serpil Tın",
               "schedule": [
                 {
+                  "slot": 4,
+                  "classroom": "C-CTISL1"
+                },
+                {
+                  "slot": 11,
+                  "classroom": "C-CTISL1"
+                },
+                {
                   "slot": 14,
                   "classroom": "CE-106(S)"
                 },
                 {
                   "slot": 21,
                   "classroom": "CE-106"
+                },
+                {
+                  "slot": 36,
+                  "classroom": "C-CTISL1"
+                },
+                {
+                  "slot": 43,
+                  "classroom": "C-CTISL1"
                 },
                 {
                   "slot": 51,
@@ -6705,12 +6785,28 @@
                   "classroom": "CE-106"
                 },
                 {
+                  "slot": 18,
+                  "classroom": "C-CTISL1"
+                },
+                {
+                  "slot": 25,
+                  "classroom": "C-CTISL1"
+                },
+                {
                   "slot": 35,
                   "classroom": "CE-106"
                 },
                 {
                   "slot": 42,
                   "classroom": "CE-106"
+                },
+                {
+                  "slot": 50,
+                  "classroom": "C-CTISL1"
+                },
+                {
+                  "slot": 57,
+                  "classroom": "C-CTISL1"
                 }
               ]
             },
@@ -6719,12 +6815,28 @@
               "instructor": "Serpil Tın",
               "schedule": [
                 {
+                  "slot": 4,
+                  "classroom": "C-CTISL2"
+                },
+                {
+                  "slot": 11,
+                  "classroom": "C-CTISL2"
+                },
+                {
                   "slot": 17,
                   "classroom": "CE-106(S)"
                 },
                 {
                   "slot": 24,
                   "classroom": "CE-106"
+                },
+                {
+                  "slot": 36,
+                  "classroom": "C-CTISL2"
+                },
+                {
+                  "slot": 43,
+                  "classroom": "C-CTISL2"
                 },
                 {
                   "slot": 49,
@@ -6745,12 +6857,28 @@
                   "classroom": "CE-106(S)"
                 },
                 {
+                  "slot": 18,
+                  "classroom": "C-CTISL2"
+                },
+                {
                   "slot": 21,
                   "classroom": "CE-106"
                 },
                 {
+                  "slot": 25,
+                  "classroom": "C-CTISL2"
+                },
+                {
+                  "slot": 50,
+                  "classroom": "C-CTISL2"
+                },
+                {
                   "slot": 51,
                   "classroom": "CE-106"
+                },
+                {
+                  "slot": 57,
+                  "classroom": "C-CTISL2"
                 },
                 {
                   "slot": 58,
@@ -6771,12 +6899,28 @@
                   "classroom": "CE-106"
                 },
                 {
+                  "slot": 18,
+                  "classroom": "C-CTISL2"
+                },
+                {
+                  "slot": 25,
+                  "classroom": "C-CTISL2"
+                },
+                {
                   "slot": 35,
                   "classroom": "CE-106"
                 },
                 {
                   "slot": 42,
                   "classroom": "CE-106"
+                },
+                {
+                  "slot": 50,
+                  "classroom": "C-CTISL2"
+                },
+                {
+                  "slot": 57,
+                  "classroom": "C-CTISL2"
                 }
               ]
             },
@@ -6789,16 +6933,32 @@
                   "classroom": "CE-106(S)"
                 },
                 {
+                  "slot": 18,
+                  "classroom": "C-CTISL2"
+                },
+                {
                   "slot": 24,
                   "classroom": "CE-106"
+                },
+                {
+                  "slot": 25,
+                  "classroom": "C-CTISL2"
                 },
                 {
                   "slot": 49,
                   "classroom": "CE-106"
                 },
                 {
+                  "slot": 50,
+                  "classroom": "C-CTISL2"
+                },
+                {
                   "slot": 56,
                   "classroom": "CE-106"
+                },
+                {
+                  "slot": 57,
+                  "classroom": "C-CTISL2"
                 }
               ]
             }
@@ -6864,19 +7024,19 @@
               "schedule": [
                 {
                   "slot": 3,
-                  "classroom": "CE-104(S)"
+                  "classroom": "C-216(S)"
                 },
                 {
                   "slot": 10,
-                  "classroom": "CE-104"
+                  "classroom": "C-216"
                 },
                 {
                   "slot": 35,
-                  "classroom": "CE-104"
+                  "classroom": "C-216"
                 },
                 {
                   "slot": 42,
-                  "classroom": "CE-104"
+                  "classroom": "C-216"
                 }
               ]
             },
@@ -6886,19 +7046,19 @@
               "schedule": [
                 {
                   "slot": 17,
-                  "classroom": "CE-104(S)"
+                  "classroom": "C-216(S)"
                 },
                 {
                   "slot": 24,
-                  "classroom": "CE-104"
+                  "classroom": "C-216"
                 },
                 {
                   "slot": 49,
-                  "classroom": "CE-104"
+                  "classroom": "C-216"
                 },
                 {
                   "slot": 56,
-                  "classroom": "CE-104"
+                  "classroom": "C-216"
                 }
               ]
             },
@@ -6908,19 +7068,19 @@
               "schedule": [
                 {
                   "slot": 15,
-                  "classroom": "CE-107(S)"
+                  "classroom": "C-216(S)"
                 },
                 {
                   "slot": 22,
-                  "classroom": "CE-107"
+                  "classroom": "C-216"
                 },
                 {
                   "slot": 52,
-                  "classroom": "CE-107"
+                  "classroom": "C-216"
                 },
                 {
                   "slot": 59,
-                  "classroom": "CE-107"
+                  "classroom": "C-216"
                 }
               ]
             }
@@ -7035,12 +7195,28 @@
               "instructor": "Leyla Sezer",
               "schedule": [
                 {
+                  "slot": 4,
+                  "classroom": "C-CTISL7"
+                },
+                {
+                  "slot": 11,
+                  "classroom": "C-CTISL7"
+                },
+                {
                   "slot": 14,
                   "classroom": "CE-104(S)"
                 },
                 {
                   "slot": 21,
                   "classroom": "CE-104"
+                },
+                {
+                  "slot": 36,
+                  "classroom": "C-CTISL7"
+                },
+                {
+                  "slot": 43,
+                  "classroom": "C-CTISL7"
                 },
                 {
                   "slot": 51,
@@ -7065,12 +7241,28 @@
                   "classroom": "CE-104"
                 },
                 {
+                  "slot": 18,
+                  "classroom": "C-CTISL7"
+                },
+                {
+                  "slot": 25,
+                  "classroom": "C-CTISL7"
+                },
+                {
                   "slot": 37,
                   "classroom": "CE-104"
                 },
                 {
                   "slot": 44,
                   "classroom": "CE-104"
+                },
+                {
+                  "slot": 50,
+                  "classroom": "C-CTISL7"
+                },
+                {
+                  "slot": 57,
+                  "classroom": "C-CTISL7"
                 }
               ]
             }
@@ -7279,12 +7471,24 @@
               "instructor": "Nimet Ceren Serim",
               "schedule": [
                 {
+                  "slot": 10,
+                  "classroom": "C-CTISL1"
+                },
+                {
                   "slot": 15,
                   "classroom": "CE-104(S)"
                 },
                 {
                   "slot": 22,
                   "classroom": "CE-104"
+                },
+                {
+                  "slot": 35,
+                  "classroom": "C-CTISL1"
+                },
+                {
+                  "slot": 42,
+                  "classroom": "C-CTISL1"
                 },
                 {
                   "slot": 52,
@@ -7305,12 +7509,24 @@
                   "classroom": "CE-104(S)"
                 },
                 {
+                  "slot": 17,
+                  "classroom": "C-CTISL1"
+                },
+                {
                   "slot": 22,
                   "classroom": "CE-104"
                 },
                 {
+                  "slot": 49,
+                  "classroom": "C-CTISL1"
+                },
+                {
                   "slot": 52,
                   "classroom": "CE-104"
+                },
+                {
+                  "slot": 56,
+                  "classroom": "C-CTISL1"
                 },
                 {
                   "slot": 59,
@@ -7848,7 +8064,20 @@
             {
               "number": "1",
               "instructor": "Burak Akdemir",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 50,
+                  "classroom": "CE-Z04"
+                },
+                {
+                  "slot": 57,
+                  "classroom": "CE-Z04"
+                },
+                {
+                  "slot": 64,
+                  "classroom": "CE-Z04"
+                }
+              ]
             }
           ]
         },
@@ -10715,7 +10944,7 @@
                 },
                 {
                   "slot": 38,
-                  "classroom": "EE-LAB101"
+                  "classroom": "EE-211"
                 },
                 {
                   "slot": 43,
@@ -10723,15 +10952,15 @@
                 },
                 {
                   "slot": 45,
-                  "classroom": "EE-LAB101"
+                  "classroom": "EE-211"
                 },
                 {
                   "slot": 52,
-                  "classroom": "EE-LAB101"
+                  "classroom": "EE-211"
                 },
                 {
                   "slot": 59,
-                  "classroom": "EE-LAB101"
+                  "classroom": "EE-211"
                 }
               ]
             },
@@ -10741,11 +10970,11 @@
               "schedule": [
                 {
                   "slot": 3,
-                  "classroom": "EE-LAB101"
+                  "classroom": "EE-211"
                 },
                 {
                   "slot": 10,
-                  "classroom": "EE-LAB101"
+                  "classroom": "EE-211"
                 },
                 {
                   "slot": 14,
@@ -10753,7 +10982,7 @@
                 },
                 {
                   "slot": 17,
-                  "classroom": "EE-LAB101"
+                  "classroom": "EE-211"
                 },
                 {
                   "slot": 21,
@@ -10761,7 +10990,7 @@
                 },
                 {
                   "slot": 24,
-                  "classroom": "EE-LAB101"
+                  "classroom": "EE-211"
                 },
                 {
                   "slot": 51,
@@ -10787,15 +11016,15 @@
                 },
                 {
                   "slot": 35,
-                  "classroom": "EE-LAB101"
+                  "classroom": "EE-211"
                 },
                 {
                   "slot": 42,
-                  "classroom": "EE-LAB101"
+                  "classroom": "EE-211"
                 },
                 {
                   "slot": 49,
-                  "classroom": "EE-LAB101"
+                  "classroom": "EE-211"
                 },
                 {
                   "slot": 53,
@@ -10803,7 +11032,7 @@
                 },
                 {
                   "slot": 56,
-                  "classroom": "EE-LAB101"
+                  "classroom": "EE-211"
                 },
                 {
                   "slot": 60,
@@ -11088,11 +11317,11 @@
                 },
                 {
                   "slot": 39,
-                  "classroom": ""
+                  "classroom": "EE-211"
                 },
                 {
                   "slot": 46,
-                  "classroom": ""
+                  "classroom": "EE-211"
                 },
                 {
                   "slot": 51,
@@ -11122,7 +11351,7 @@
                 },
                 {
                   "slot": 53,
-                  "classroom": ""
+                  "classroom": "EE-211"
                 },
                 {
                   "slot": 56,
@@ -11130,7 +11359,7 @@
                 },
                 {
                   "slot": 60,
-                  "classroom": ""
+                  "classroom": "EE-211"
                 }
               ]
             }
@@ -11274,19 +11503,19 @@
               "schedule": [
                 {
                   "slot": 17,
-                  "classroom": "(S)"
+                  "classroom": "EE-317(S)"
                 },
                 {
                   "slot": 24,
-                  "classroom": ""
+                  "classroom": "EE-317"
                 },
                 {
                   "slot": 49,
-                  "classroom": ""
+                  "classroom": "EE-317"
                 },
                 {
                   "slot": 56,
-                  "classroom": ""
+                  "classroom": "EE-317"
                 }
               ]
             }
@@ -11492,19 +11721,19 @@
               "schedule": [
                 {
                   "slot": 3,
-                  "classroom": "(S)"
+                  "classroom": "EE-317(S)"
                 },
                 {
                   "slot": 10,
-                  "classroom": ""
+                  "classroom": "EE-317"
                 },
                 {
                   "slot": 35,
-                  "classroom": ""
+                  "classroom": "EE-317"
                 },
                 {
                   "slot": 42,
-                  "classroom": ""
+                  "classroom": "EE-317"
                 }
               ]
             }
@@ -11762,24 +11991,7 @@
             {
               "number": "1",
               "instructor": "Burak Soner",
-              "schedule": [
-                {
-                  "slot": 0,
-                  "classroom": ""
-                },
-                {
-                  "slot": 7,
-                  "classroom": ""
-                },
-                {
-                  "slot": 16,
-                  "classroom": ""
-                },
-                {
-                  "slot": 23,
-                  "classroom": ""
-                }
-              ]
+              "schedule": []
             }
           ]
         },
@@ -11989,19 +12201,19 @@
               "schedule": [
                 {
                   "slot": 3,
-                  "classroom": "(S)"
+                  "classroom": "EE-317(S)"
                 },
                 {
                   "slot": 10,
-                  "classroom": ""
+                  "classroom": "EE-317"
                 },
                 {
                   "slot": 35,
-                  "classroom": ""
+                  "classroom": "EE-317"
                 },
                 {
                   "slot": 42,
-                  "classroom": ""
+                  "classroom": "EE-317"
                 }
               ]
             }
@@ -14895,20 +15107,20 @@
               "instructor": "Mehmet Atıl Kurttekin",
               "schedule": [
                 {
-                  "slot": 39,
-                  "classroom": ""
-                },
-                {
-                  "slot": 46,
-                  "classroom": ""
-                },
-                {
-                  "slot": 53,
-                  "classroom": ""
-                },
-                {
-                  "slot": 60,
+                  "slot": 2,
                   "classroom": "(S)"
+                },
+                {
+                  "slot": 9,
+                  "classroom": ""
+                },
+                {
+                  "slot": 16,
+                  "classroom": ""
+                },
+                {
+                  "slot": 23,
+                  "classroom": ""
                 }
               ]
             }
@@ -16537,22 +16749,90 @@
             {
               "number": "1",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 0,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 7,
+                  "classroom": ""
+                },
+                {
+                  "slot": 37,
+                  "classroom": ""
+                },
+                {
+                  "slot": 44,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "2",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 0,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 7,
+                  "classroom": ""
+                },
+                {
+                  "slot": 37,
+                  "classroom": ""
+                },
+                {
+                  "slot": 44,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "3",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 2,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 9,
+                  "classroom": ""
+                },
+                {
+                  "slot": 39,
+                  "classroom": ""
+                },
+                {
+                  "slot": 46,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "4",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 15,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 22,
+                  "classroom": ""
+                },
+                {
+                  "slot": 52,
+                  "classroom": ""
+                },
+                {
+                  "slot": 59,
+                  "classroom": ""
+                }
+              ]
             }
           ]
         },
@@ -16563,62 +16843,266 @@
             {
               "number": "1",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 0,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 7,
+                  "classroom": ""
+                },
+                {
+                  "slot": 37,
+                  "classroom": ""
+                },
+                {
+                  "slot": 44,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "2",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 0,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 7,
+                  "classroom": ""
+                },
+                {
+                  "slot": 37,
+                  "classroom": ""
+                },
+                {
+                  "slot": 44,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "3",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 0,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 7,
+                  "classroom": ""
+                },
+                {
+                  "slot": 37,
+                  "classroom": ""
+                },
+                {
+                  "slot": 44,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "4",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 0,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 7,
+                  "classroom": ""
+                },
+                {
+                  "slot": 37,
+                  "classroom": ""
+                },
+                {
+                  "slot": 44,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "5",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 0,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 7,
+                  "classroom": ""
+                },
+                {
+                  "slot": 37,
+                  "classroom": ""
+                },
+                {
+                  "slot": 44,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "6",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 2,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 9,
+                  "classroom": ""
+                },
+                {
+                  "slot": 39,
+                  "classroom": ""
+                },
+                {
+                  "slot": 46,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "7",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 2,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 9,
+                  "classroom": ""
+                },
+                {
+                  "slot": 39,
+                  "classroom": ""
+                },
+                {
+                  "slot": 46,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "8",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 4,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 11,
+                  "classroom": ""
+                },
+                {
+                  "slot": 36,
+                  "classroom": ""
+                },
+                {
+                  "slot": 43,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "9",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 14,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 21,
+                  "classroom": ""
+                },
+                {
+                  "slot": 51,
+                  "classroom": ""
+                },
+                {
+                  "slot": 58,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "10",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 14,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 21,
+                  "classroom": ""
+                },
+                {
+                  "slot": 51,
+                  "classroom": ""
+                },
+                {
+                  "slot": 58,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "11",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 15,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 22,
+                  "classroom": ""
+                },
+                {
+                  "slot": 52,
+                  "classroom": ""
+                },
+                {
+                  "slot": 59,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "12",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 15,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 22,
+                  "classroom": ""
+                },
+                {
+                  "slot": 52,
+                  "classroom": ""
+                },
+                {
+                  "slot": 59,
+                  "classroom": ""
+                }
+              ]
             }
           ]
         }
@@ -16635,97 +17119,420 @@
             {
               "number": "1",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 0,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 7,
+                  "classroom": ""
+                },
+                {
+                  "slot": 37,
+                  "classroom": ""
+                },
+                {
+                  "slot": 44,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "2",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 0,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 7,
+                  "classroom": ""
+                },
+                {
+                  "slot": 37,
+                  "classroom": ""
+                },
+                {
+                  "slot": 44,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "3",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 1,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 8,
+                  "classroom": ""
+                },
+                {
+                  "slot": 38,
+                  "classroom": ""
+                },
+                {
+                  "slot": 45,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "4",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 2,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 9,
+                  "classroom": ""
+                },
+                {
+                  "slot": 39,
+                  "classroom": ""
+                },
+                {
+                  "slot": 46,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "5",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 2,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 9,
+                  "classroom": ""
+                },
+                {
+                  "slot": 39,
+                  "classroom": ""
+                },
+                {
+                  "slot": 46,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "6",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 2,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 9,
+                  "classroom": ""
+                },
+                {
+                  "slot": 39,
+                  "classroom": ""
+                },
+                {
+                  "slot": 46,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "7",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 3,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 10,
+                  "classroom": ""
+                },
+                {
+                  "slot": 35,
+                  "classroom": ""
+                },
+                {
+                  "slot": 42,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "8",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 4,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 11,
+                  "classroom": ""
+                },
+                {
+                  "slot": 36,
+                  "classroom": ""
+                },
+                {
+                  "slot": 43,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "9",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 14,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 21,
+                  "classroom": ""
+                },
+                {
+                  "slot": 51,
+                  "classroom": ""
+                },
+                {
+                  "slot": 58,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "10",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 14,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 21,
+                  "classroom": ""
+                },
+                {
+                  "slot": 51,
+                  "classroom": ""
+                },
+                {
+                  "slot": 58,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "11",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 14,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 21,
+                  "classroom": ""
+                },
+                {
+                  "slot": 51,
+                  "classroom": ""
+                },
+                {
+                  "slot": 58,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "12",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 15,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 22,
+                  "classroom": ""
+                },
+                {
+                  "slot": 52,
+                  "classroom": ""
+                },
+                {
+                  "slot": 59,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "13",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 15,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 22,
+                  "classroom": ""
+                },
+                {
+                  "slot": 52,
+                  "classroom": ""
+                },
+                {
+                  "slot": 59,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "14",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 16,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 23,
+                  "classroom": ""
+                },
+                {
+                  "slot": 53,
+                  "classroom": ""
+                },
+                {
+                  "slot": 60,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "15",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 16,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 23,
+                  "classroom": ""
+                },
+                {
+                  "slot": 53,
+                  "classroom": ""
+                },
+                {
+                  "slot": 60,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "16",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 16,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 23,
+                  "classroom": ""
+                },
+                {
+                  "slot": 53,
+                  "classroom": ""
+                },
+                {
+                  "slot": 60,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "17",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 17,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 24,
+                  "classroom": ""
+                },
+                {
+                  "slot": 49,
+                  "classroom": ""
+                },
+                {
+                  "slot": 56,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "18",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 18,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 25,
+                  "classroom": ""
+                },
+                {
+                  "slot": 50,
+                  "classroom": ""
+                },
+                {
+                  "slot": 57,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "19",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 18,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 25,
+                  "classroom": ""
+                },
+                {
+                  "slot": 50,
+                  "classroom": ""
+                },
+                {
+                  "slot": 57,
+                  "classroom": ""
+                }
+              ]
             }
           ]
         },
@@ -16736,12 +17543,46 @@
             {
               "number": "1",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 2,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 9,
+                  "classroom": ""
+                },
+                {
+                  "slot": 39,
+                  "classroom": ""
+                },
+                {
+                  "slot": 46,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "2",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 16,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 23,
+                  "classroom": ""
+                },
+                {
+                  "slot": 53,
+                  "classroom": ""
+                },
+                {
+                  "slot": 60,
+                  "classroom": ""
+                }
+              ]
             }
           ]
         },
@@ -16752,12 +17593,46 @@
             {
               "number": "1",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 2,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 9,
+                  "classroom": ""
+                },
+                {
+                  "slot": 39,
+                  "classroom": ""
+                },
+                {
+                  "slot": 46,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "2",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 4,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 11,
+                  "classroom": ""
+                },
+                {
+                  "slot": 36,
+                  "classroom": ""
+                },
+                {
+                  "slot": 43,
+                  "classroom": ""
+                }
+              ]
             }
           ]
         },
@@ -19502,16 +20377,8 @@
                   "classroom": ""
                 },
                 {
-                  "slot": 37,
-                  "classroom": "EE-01"
-                },
-                {
                   "slot": 42,
                   "classroom": ""
-                },
-                {
-                  "slot": 44,
-                  "classroom": "EE-01"
                 }
               ]
             },
@@ -19526,14 +20393,6 @@
                 {
                   "slot": 24,
                   "classroom": ""
-                },
-                {
-                  "slot": 37,
-                  "classroom": "EE-01"
-                },
-                {
-                  "slot": 44,
-                  "classroom": "EE-01"
                 },
                 {
                   "slot": 49,
@@ -19562,16 +20421,8 @@
                   "classroom": ""
                 },
                 {
-                  "slot": 37,
-                  "classroom": "EE-05"
-                },
-                {
                   "slot": 43,
                   "classroom": ""
-                },
-                {
-                  "slot": 44,
-                  "classroom": "EE-05"
                 }
               ]
             }
@@ -21586,7 +22437,20 @@
             {
               "number": "1",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 38,
+                  "classroom": ""
+                },
+                {
+                  "slot": 45,
+                  "classroom": ""
+                },
+                {
+                  "slot": 52,
+                  "classroom": ""
+                }
+              ]
             }
           ]
         },
@@ -23191,7 +24055,24 @@
             {
               "number": "1",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 38,
+                  "classroom": ""
+                },
+                {
+                  "slot": 45,
+                  "classroom": ""
+                },
+                {
+                  "slot": 66,
+                  "classroom": ""
+                },
+                {
+                  "slot": 73,
+                  "classroom": ""
+                }
+              ]
             }
           ]
         },
@@ -23230,7 +24111,40 @@
             {
               "number": "1",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 4,
+                  "classroom": ""
+                },
+                {
+                  "slot": 11,
+                  "classroom": ""
+                },
+                {
+                  "slot": 18,
+                  "classroom": ""
+                },
+                {
+                  "slot": 25,
+                  "classroom": ""
+                },
+                {
+                  "slot": 36,
+                  "classroom": ""
+                },
+                {
+                  "slot": 43,
+                  "classroom": ""
+                },
+                {
+                  "slot": 50,
+                  "classroom": ""
+                },
+                {
+                  "slot": 57,
+                  "classroom": ""
+                }
+              ]
             }
           ]
         },
@@ -25771,19 +26685,19 @@
               "instructor": "Staff",
               "schedule": [
                 {
-                  "slot": 18,
+                  "slot": 15,
                   "classroom": "(S)"
                 },
                 {
-                  "slot": 25,
+                  "slot": 22,
                   "classroom": ""
                 },
                 {
-                  "slot": 50,
+                  "slot": 52,
                   "classroom": ""
                 },
                 {
-                  "slot": 57,
+                  "slot": 59,
                   "classroom": ""
                 }
               ]
@@ -28153,19 +29067,19 @@
               "instructor": "Bülent Ünal",
               "schedule": [
                 {
-                  "slot": 17,
+                  "slot": 1,
                   "classroom": "(S)"
                 },
                 {
-                  "slot": 24,
+                  "slot": 8,
                   "classroom": ""
                 },
                 {
-                  "slot": 49,
+                  "slot": 38,
                   "classroom": ""
                 },
                 {
-                  "slot": 56,
+                  "slot": 45,
                   "classroom": ""
                 }
               ]
@@ -28209,19 +29123,19 @@
               "instructor": "Muhammet Yasir Kızmaz",
               "schedule": [
                 {
-                  "slot": 1,
+                  "slot": 17,
                   "classroom": "(S)"
                 },
                 {
-                  "slot": 8,
+                  "slot": 24,
                   "classroom": ""
                 },
                 {
-                  "slot": 38,
+                  "slot": 49,
                   "classroom": ""
                 },
                 {
-                  "slot": 45,
+                  "slot": 56,
                   "classroom": ""
                 }
               ]
@@ -34524,7 +35438,24 @@
             {
               "number": "1",
               "instructor": "Daniel Just",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 16,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 23,
+                  "classroom": ""
+                },
+                {
+                  "slot": 53,
+                  "classroom": ""
+                },
+                {
+                  "slot": 60,
+                  "classroom": ""
+                }
+              ]
             }
           ]
         },
@@ -35171,19 +36102,19 @@
               "instructor": "Staff",
               "schedule": [
                 {
-                  "slot": 4,
+                  "slot": 0,
                   "classroom": "(S)"
                 },
                 {
-                  "slot": 11,
+                  "slot": 7,
                   "classroom": ""
                 },
                 {
-                  "slot": 36,
+                  "slot": 37,
                   "classroom": ""
                 },
                 {
-                  "slot": 43,
+                  "slot": 44,
                   "classroom": ""
                 }
               ]
@@ -38106,27 +39037,27 @@
               "instructor": "Staff",
               "schedule": [
                 {
-                  "slot": 4,
+                  "slot": 0,
                   "classroom": ""
                 },
                 {
-                  "slot": 11,
+                  "slot": 7,
                   "classroom": ""
                 },
                 {
-                  "slot": 36,
+                  "slot": 37,
                   "classroom": ""
                 },
                 {
-                  "slot": 43,
+                  "slot": 44,
                   "classroom": ""
                 },
                 {
-                  "slot": 51,
+                  "slot": 52,
                   "classroom": ""
                 },
                 {
-                  "slot": 58,
+                  "slot": 59,
                   "classroom": ""
                 }
               ]
@@ -38136,27 +39067,27 @@
               "instructor": "Staff",
               "schedule": [
                 {
-                  "slot": 4,
+                  "slot": 0,
                   "classroom": ""
                 },
                 {
-                  "slot": 11,
+                  "slot": 7,
                   "classroom": ""
                 },
                 {
-                  "slot": 36,
+                  "slot": 37,
                   "classroom": ""
                 },
                 {
-                  "slot": 43,
+                  "slot": 44,
                   "classroom": ""
                 },
                 {
-                  "slot": 51,
+                  "slot": 52,
                   "classroom": ""
                 },
                 {
-                  "slot": 58,
+                  "slot": 59,
                   "classroom": ""
                 }
               ]
@@ -38172,19 +39103,19 @@
               "instructor": "Staff",
               "schedule": [
                 {
-                  "slot": 15,
+                  "slot": 14,
                   "classroom": "(S)"
                 },
                 {
-                  "slot": 22,
+                  "slot": 21,
                   "classroom": ""
                 },
                 {
-                  "slot": 52,
+                  "slot": 51,
                   "classroom": ""
                 },
                 {
-                  "slot": 59,
+                  "slot": 58,
                   "classroom": ""
                 }
               ]
@@ -38236,11 +39167,11 @@
               "instructor": "Staff",
               "schedule": [
                 {
-                  "slot": 18,
+                  "slot": 15,
                   "classroom": ""
                 },
                 {
-                  "slot": 25,
+                  "slot": 22,
                   "classroom": ""
                 }
               ]

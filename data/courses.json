@@ -12,19 +12,19 @@
               "schedule": [
                 {
                   "slot": 2,
-                  "classroom": "(S)"
+                  "classroom": "FA-217(S)"
                 },
                 {
                   "slot": 9,
-                  "classroom": ""
+                  "classroom": "FA-217"
                 },
                 {
                   "slot": 16,
-                  "classroom": ""
+                  "classroom": "FA-217"
                 },
                 {
                   "slot": 23,
-                  "classroom": ""
+                  "classroom": "FA-217"
                 }
               ]
             }
@@ -40,19 +40,19 @@
               "schedule": [
                 {
                   "slot": 37,
-                  "classroom": ""
+                  "classroom": "FF-216"
                 },
                 {
                   "slot": 44,
-                  "classroom": ""
+                  "classroom": "FF-216"
                 },
                 {
                   "slot": 51,
-                  "classroom": ""
+                  "classroom": "FF-216"
                 },
                 {
                   "slot": 58,
-                  "classroom": "(S)"
+                  "classroom": "FF-216(S)"
                 }
               ]
             },
@@ -62,19 +62,19 @@
               "schedule": [
                 {
                   "slot": 4,
-                  "classroom": "(S)"
+                  "classroom": "FF-216(S)"
                 },
                 {
                   "slot": 11,
-                  "classroom": ""
+                  "classroom": "FF-216"
                 },
                 {
                   "slot": 18,
-                  "classroom": ""
+                  "classroom": "FF-216"
                 },
                 {
                   "slot": 25,
-                  "classroom": ""
+                  "classroom": "FF-216"
                 }
               ]
             },
@@ -84,19 +84,19 @@
               "schedule": [
                 {
                   "slot": 37,
-                  "classroom": ""
+                  "classroom": "FF-212"
                 },
                 {
                   "slot": 44,
-                  "classroom": ""
+                  "classroom": "FF-212"
                 },
                 {
                   "slot": 51,
-                  "classroom": ""
+                  "classroom": "FF-212"
                 },
                 {
                   "slot": 58,
-                  "classroom": "(S)"
+                  "classroom": "FF-212(S)"
                 }
               ]
             },
@@ -106,19 +106,19 @@
               "schedule": [
                 {
                   "slot": 4,
-                  "classroom": "(S)"
+                  "classroom": "FF-212(S)"
                 },
                 {
                   "slot": 11,
-                  "classroom": ""
+                  "classroom": "FF-212"
                 },
                 {
                   "slot": 18,
-                  "classroom": ""
+                  "classroom": "FF-212"
                 },
                 {
                   "slot": 25,
-                  "classroom": ""
+                  "classroom": "FF-212"
                 }
               ]
             }
@@ -156,19 +156,19 @@
               "schedule": [
                 {
                   "slot": 15,
-                  "classroom": "(S)"
+                  "classroom": "FF-202(S)"
                 },
                 {
                   "slot": 22,
-                  "classroom": ""
+                  "classroom": "FF-202"
                 },
                 {
                   "slot": 52,
-                  "classroom": ""
+                  "classroom": "FF-202"
                 },
                 {
                   "slot": 59,
-                  "classroom": ""
+                  "classroom": "FF-202"
                 }
               ]
             },
@@ -322,19 +322,19 @@
               "schedule": [
                 {
                   "slot": 4,
-                  "classroom": "(S)"
+                  "classroom": "FA-314(S)"
                 },
                 {
                   "slot": 11,
-                  "classroom": ""
+                  "classroom": "FA-314"
                 },
                 {
                   "slot": 18,
-                  "classroom": ""
+                  "classroom": "FA-314"
                 },
                 {
                   "slot": 25,
-                  "classroom": ""
+                  "classroom": "FA-314"
                 }
               ]
             }
@@ -11984,7 +11984,24 @@
             {
               "number": "1",
               "instructor": "Burak Soner",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 35,
+                  "classroom": ""
+                },
+                {
+                  "slot": 37,
+                  "classroom": ""
+                },
+                {
+                  "slot": 42,
+                  "classroom": ""
+                },
+                {
+                  "slot": 44,
+                  "classroom": ""
+                }
+              ]
             }
           ]
         },
@@ -16014,19 +16031,19 @@
               "instructor": "Çavlan Başarır",
               "schedule": [
                 {
-                  "slot": 4,
+                  "slot": 16,
                   "classroom": "(S)"
                 },
                 {
-                  "slot": 11,
+                  "slot": 23,
                   "classroom": ""
                 },
                 {
-                  "slot": 36,
+                  "slot": 53,
                   "classroom": ""
                 },
                 {
-                  "slot": 43,
+                  "slot": 60,
                   "classroom": ""
                 }
               ]
@@ -17379,7 +17396,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "İbrahim Mert Öztürk",
               "schedule": [
                 {
                   "slot": 0,
@@ -17401,7 +17418,7 @@
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Abdürrahim Özer",
               "schedule": [
                 {
                   "slot": 0,
@@ -17423,7 +17440,7 @@
             },
             {
               "number": "3",
-              "instructor": "Staff",
+              "instructor": "İbrahim Mert Öztürk",
               "schedule": [
                 {
                   "slot": 1,
@@ -17445,29 +17462,29 @@
             },
             {
               "number": "4",
-              "instructor": "Staff",
+              "instructor": "Nahide Işık Demirakın",
               "schedule": [
                 {
-                  "slot": 2,
+                  "slot": 1,
                   "classroom": "(S)"
                 },
                 {
-                  "slot": 9,
+                  "slot": 8,
                   "classroom": ""
                 },
                 {
-                  "slot": 39,
+                  "slot": 38,
                   "classroom": ""
                 },
                 {
-                  "slot": 46,
+                  "slot": 45,
                   "classroom": ""
                 }
               ]
             },
             {
               "number": "5",
-              "instructor": "Staff",
+              "instructor": "İrfan Ertan",
               "schedule": [
                 {
                   "slot": 2,
@@ -17489,7 +17506,7 @@
             },
             {
               "number": "6",
-              "instructor": "Staff",
+              "instructor": "Nahide Işık Demirakın",
               "schedule": [
                 {
                   "slot": 2,
@@ -17511,7 +17528,29 @@
             },
             {
               "number": "7",
-              "instructor": "Staff",
+              "instructor": "Mert Oğur",
+              "schedule": [
+                {
+                  "slot": 2,
+                  "classroom": "(S)"
+                },
+                {
+                  "slot": 9,
+                  "classroom": ""
+                },
+                {
+                  "slot": 39,
+                  "classroom": ""
+                },
+                {
+                  "slot": 46,
+                  "classroom": ""
+                }
+              ]
+            },
+            {
+              "number": "8",
+              "instructor": "Mert Oğur",
               "schedule": [
                 {
                   "slot": 3,
@@ -17532,8 +17571,8 @@
               ]
             },
             {
-              "number": "8",
-              "instructor": "Staff",
+              "number": "9",
+              "instructor": "Ahmet Hilmi Güven",
               "schedule": [
                 {
                   "slot": 4,
@@ -17554,30 +17593,8 @@
               ]
             },
             {
-              "number": "9",
-              "instructor": "Staff",
-              "schedule": [
-                {
-                  "slot": 14,
-                  "classroom": "(S)"
-                },
-                {
-                  "slot": 21,
-                  "classroom": ""
-                },
-                {
-                  "slot": 51,
-                  "classroom": ""
-                },
-                {
-                  "slot": 58,
-                  "classroom": ""
-                }
-              ]
-            },
-            {
               "number": "10",
-              "instructor": "Staff",
+              "instructor": "İbrahim Mert Öztürk",
               "schedule": [
                 {
                   "slot": 14,
@@ -17599,7 +17616,7 @@
             },
             {
               "number": "11",
-              "instructor": "Staff",
+              "instructor": "Mert Oğur",
               "schedule": [
                 {
                   "slot": 14,
@@ -17621,7 +17638,7 @@
             },
             {
               "number": "12",
-              "instructor": "Staff",
+              "instructor": "Abdürrahim Özer",
               "schedule": [
                 {
                   "slot": 15,
@@ -17643,7 +17660,7 @@
             },
             {
               "number": "13",
-              "instructor": "Staff",
+              "instructor": "Nahide Işık Demirakın",
               "schedule": [
                 {
                   "slot": 15,
@@ -17665,7 +17682,7 @@
             },
             {
               "number": "14",
-              "instructor": "Staff",
+              "instructor": "İrfan Ertan",
               "schedule": [
                 {
                   "slot": 16,
@@ -17687,7 +17704,7 @@
             },
             {
               "number": "15",
-              "instructor": "Staff",
+              "instructor": "Nahide Işık Demirakın",
               "schedule": [
                 {
                   "slot": 16,
@@ -17709,7 +17726,7 @@
             },
             {
               "number": "16",
-              "instructor": "Staff",
+              "instructor": "Abdürrahim Özer",
               "schedule": [
                 {
                   "slot": 16,
@@ -17731,7 +17748,7 @@
             },
             {
               "number": "17",
-              "instructor": "Kudret Emiroğlu",
+              "instructor": "İrfan Ertan",
               "schedule": [
                 {
                   "slot": 17,
@@ -17753,7 +17770,7 @@
             },
             {
               "number": "18",
-              "instructor": "Staff",
+              "instructor": "İbrahim Mert Öztürk",
               "schedule": [
                 {
                   "slot": 18,
@@ -17775,7 +17792,7 @@
             },
             {
               "number": "19",
-              "instructor": "Staff",
+              "instructor": "Abdürrahim Özer",
               "schedule": [
                 {
                   "slot": 18,
@@ -20640,6 +20657,14 @@
                 {
                   "slot": 42,
                   "classroom": ""
+                },
+                {
+                  "slot": 65,
+                  "classroom": ""
+                },
+                {
+                  "slot": 72,
+                  "classroom": ""
                 }
               ]
             },
@@ -20662,6 +20687,14 @@
                 {
                   "slot": 56,
                   "classroom": ""
+                },
+                {
+                  "slot": 65,
+                  "classroom": ""
+                },
+                {
+                  "slot": 72,
+                  "classroom": ""
                 }
               ]
             },
@@ -20683,6 +20716,14 @@
                 },
                 {
                   "slot": 43,
+                  "classroom": ""
+                },
+                {
+                  "slot": 65,
+                  "classroom": ""
+                },
+                {
+                  "slot": 72,
                   "classroom": ""
                 }
               ]
@@ -20788,6 +20829,14 @@
                 },
                 {
                   "slot": 45,
+                  "classroom": ""
+                },
+                {
+                  "slot": 64,
+                  "classroom": ""
+                },
+                {
+                  "slot": 71,
                   "classroom": ""
                 }
               ]
@@ -21218,7 +21267,20 @@
             {
               "number": "1",
               "instructor": "Staff",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 57,
+                  "classroom": ""
+                },
+                {
+                  "slot": 64,
+                  "classroom": ""
+                },
+                {
+                  "slot": 71,
+                  "classroom": ""
+                }
+              ]
             }
           ]
         },
@@ -23055,43 +23117,43 @@
               "schedule": [
                 {
                   "slot": 3,
-                  "classroom": ""
+                  "classroom": "FA-317"
                 },
                 {
                   "slot": 10,
-                  "classroom": ""
+                  "classroom": "FA-317"
                 },
                 {
                   "slot": 14,
-                  "classroom": ""
+                  "classroom": "FA-317"
                 },
                 {
                   "slot": 17,
-                  "classroom": ""
+                  "classroom": "FA-317"
                 },
                 {
                   "slot": 21,
-                  "classroom": ""
+                  "classroom": "FA-317"
                 },
                 {
                   "slot": 24,
-                  "classroom": ""
+                  "classroom": "FA-317"
                 },
                 {
                   "slot": 35,
-                  "classroom": ""
+                  "classroom": "FA-317"
                 },
                 {
                   "slot": 42,
-                  "classroom": ""
+                  "classroom": "FA-317"
                 },
                 {
                   "slot": 49,
-                  "classroom": ""
+                  "classroom": "FA-317"
                 },
                 {
                   "slot": 56,
-                  "classroom": ""
+                  "classroom": "FA-317"
                 }
               ]
             }
@@ -23107,19 +23169,19 @@
               "schedule": [
                 {
                   "slot": 4,
-                  "classroom": "(S)"
+                  "classroom": "FA-317(S)"
                 },
                 {
                   "slot": 11,
-                  "classroom": ""
+                  "classroom": "FA-317"
                 },
                 {
                   "slot": 18,
-                  "classroom": ""
+                  "classroom": "FA-317"
                 },
                 {
                   "slot": 25,
-                  "classroom": ""
+                  "classroom": "FA-317"
                 }
               ]
             }
@@ -23135,19 +23197,19 @@
               "schedule": [
                 {
                   "slot": 37,
-                  "classroom": ""
+                  "classroom": "FA-313"
                 },
                 {
                   "slot": 44,
-                  "classroom": ""
+                  "classroom": "FA-313"
                 },
                 {
                   "slot": 51,
-                  "classroom": ""
+                  "classroom": "FA-313"
                 },
                 {
                   "slot": 58,
-                  "classroom": ""
+                  "classroom": "FA-313"
                 }
               ]
             }
@@ -23163,19 +23225,19 @@
               "schedule": [
                 {
                   "slot": 2,
-                  "classroom": ""
+                  "classroom": "FA-118"
                 },
                 {
                   "slot": 9,
-                  "classroom": ""
+                  "classroom": "FA-118"
                 },
                 {
                   "slot": 16,
-                  "classroom": ""
+                  "classroom": "FA-214"
                 },
                 {
                   "slot": 23,
-                  "classroom": ""
+                  "classroom": "FA-214"
                 }
               ]
             }
@@ -23202,43 +23264,43 @@
               "schedule": [
                 {
                   "slot": 3,
-                  "classroom": ""
+                  "classroom": "FA-314"
                 },
                 {
                   "slot": 10,
-                  "classroom": ""
+                  "classroom": "FA-314"
                 },
                 {
                   "slot": 14,
-                  "classroom": ""
+                  "classroom": "FA-314"
                 },
                 {
                   "slot": 17,
-                  "classroom": ""
+                  "classroom": "FA-314"
                 },
                 {
                   "slot": 21,
-                  "classroom": ""
+                  "classroom": "FA-314"
                 },
                 {
                   "slot": 24,
-                  "classroom": ""
+                  "classroom": "FA-314"
                 },
                 {
                   "slot": 35,
-                  "classroom": ""
+                  "classroom": "FA-314"
                 },
                 {
                   "slot": 42,
-                  "classroom": ""
+                  "classroom": "FA-314"
                 },
                 {
                   "slot": 49,
-                  "classroom": ""
+                  "classroom": "FA-314"
                 },
                 {
                   "slot": 56,
-                  "classroom": ""
+                  "classroom": "FA-314"
                 }
               ]
             }
@@ -23254,19 +23316,19 @@
               "schedule": [
                 {
                   "slot": 2,
-                  "classroom": ""
+                  "classroom": "FA-317"
                 },
                 {
                   "slot": 9,
-                  "classroom": ""
+                  "classroom": "FA-317"
                 },
                 {
                   "slot": 16,
-                  "classroom": ""
+                  "classroom": "FA-317"
                 },
                 {
                   "slot": 23,
-                  "classroom": ""
+                  "classroom": "FA-317"
                 }
               ]
             }
@@ -23282,19 +23344,19 @@
               "schedule": [
                 {
                   "slot": 36,
-                  "classroom": ""
+                  "classroom": "FA-118"
                 },
                 {
                   "slot": 43,
-                  "classroom": ""
+                  "classroom": "FA-118"
                 },
                 {
                   "slot": 50,
-                  "classroom": ""
+                  "classroom": "FA-314"
                 },
                 {
                   "slot": 57,
-                  "classroom": ""
+                  "classroom": "FA-314"
                 }
               ]
             }
@@ -23321,43 +23383,43 @@
               "schedule": [
                 {
                   "slot": 3,
-                  "classroom": ""
+                  "classroom": "FA-214"
                 },
                 {
                   "slot": 10,
-                  "classroom": ""
+                  "classroom": "FA-214"
                 },
                 {
                   "slot": 14,
-                  "classroom": ""
+                  "classroom": "FA-214"
                 },
                 {
                   "slot": 17,
-                  "classroom": ""
+                  "classroom": "FA-214"
                 },
                 {
                   "slot": 21,
-                  "classroom": ""
+                  "classroom": "FA-214"
                 },
                 {
                   "slot": 24,
-                  "classroom": ""
+                  "classroom": "FA-214"
                 },
                 {
                   "slot": 35,
-                  "classroom": ""
+                  "classroom": "FA-214"
                 },
                 {
                   "slot": 42,
-                  "classroom": ""
+                  "classroom": "FA-214"
                 },
                 {
                   "slot": 49,
-                  "classroom": ""
+                  "classroom": "FA-214"
                 },
                 {
                   "slot": 56,
-                  "classroom": ""
+                  "classroom": "FA-214"
                 }
               ]
             }
@@ -23373,19 +23435,19 @@
               "schedule": [
                 {
                   "slot": 2,
-                  "classroom": ""
+                  "classroom": "FA-313"
                 },
                 {
                   "slot": 9,
-                  "classroom": ""
+                  "classroom": "FA-313"
                 },
                 {
                   "slot": 39,
-                  "classroom": ""
+                  "classroom": "FA-313"
                 },
                 {
                   "slot": 46,
-                  "classroom": ""
+                  "classroom": "FA-313"
                 }
               ]
             }
@@ -23401,19 +23463,19 @@
               "schedule": [
                 {
                   "slot": 38,
-                  "classroom": ""
+                  "classroom": "FA-118"
                 },
                 {
                   "slot": 45,
-                  "classroom": ""
+                  "classroom": "FA-118"
                 },
                 {
                   "slot": 52,
-                  "classroom": ""
+                  "classroom": "FA-214"
                 },
                 {
                   "slot": 59,
-                  "classroom": ""
+                  "classroom": "FA-214"
                 }
               ]
             }
@@ -25395,6 +25457,28 @@
                   "classroom": ""
                 }
               ]
+            },
+            {
+              "number": "6",
+              "instructor": "Staff",
+              "schedule": [
+                {
+                  "slot": 14,
+                  "classroom": ""
+                },
+                {
+                  "slot": 21,
+                  "classroom": ""
+                },
+                {
+                  "slot": 51,
+                  "classroom": ""
+                },
+                {
+                  "slot": 58,
+                  "classroom": ""
+                }
+              ]
             }
           ]
         },
@@ -25492,34 +25576,6 @@
                 },
                 {
                   "slot": 44,
-                  "classroom": ""
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "code": "LNG 134",
-          "name": "Intermediate German I",
-          "sections": [
-            {
-              "number": "1",
-              "instructor": "Staff",
-              "schedule": [
-                {
-                  "slot": 16,
-                  "classroom": ""
-                },
-                {
-                  "slot": 23,
-                  "classroom": ""
-                },
-                {
-                  "slot": 53,
-                  "classroom": ""
-                },
-                {
-                  "slot": 60,
                   "classroom": ""
                 }
               ]
@@ -25727,12 +25783,46 @@
             {
               "number": "1",
               "instructor": "Özlem Aksu Kurtoğlu",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 4,
+                  "classroom": ""
+                },
+                {
+                  "slot": 11,
+                  "classroom": ""
+                },
+                {
+                  "slot": 36,
+                  "classroom": ""
+                },
+                {
+                  "slot": 43,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "2",
               "instructor": "Özlem Aksu Kurtoğlu",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 14,
+                  "classroom": ""
+                },
+                {
+                  "slot": 21,
+                  "classroom": ""
+                },
+                {
+                  "slot": 51,
+                  "classroom": ""
+                },
+                {
+                  "slot": 58,
+                  "classroom": ""
+                }
+              ]
             }
           ]
         },
@@ -25743,22 +25833,90 @@
             {
               "number": "1",
               "instructor": "Özlem Aksu Kurtoğlu",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 2,
+                  "classroom": ""
+                },
+                {
+                  "slot": 9,
+                  "classroom": ""
+                },
+                {
+                  "slot": 39,
+                  "classroom": ""
+                },
+                {
+                  "slot": 46,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "2",
               "instructor": "Özlem Aksu Kurtoğlu",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 3,
+                  "classroom": ""
+                },
+                {
+                  "slot": 10,
+                  "classroom": ""
+                },
+                {
+                  "slot": 35,
+                  "classroom": ""
+                },
+                {
+                  "slot": 42,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "3",
-              "instructor": "Staff",
-              "schedule": []
+              "instructor": "Özlem Aksu Kurtoğlu",
+              "schedule": [
+                {
+                  "slot": 15,
+                  "classroom": ""
+                },
+                {
+                  "slot": 22,
+                  "classroom": ""
+                },
+                {
+                  "slot": 52,
+                  "classroom": ""
+                },
+                {
+                  "slot": 59,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "4",
-              "instructor": "Staff",
-              "schedule": []
+              "instructor": "Nurbanu Aydın",
+              "schedule": [
+                {
+                  "slot": 1,
+                  "classroom": ""
+                },
+                {
+                  "slot": 8,
+                  "classroom": ""
+                },
+                {
+                  "slot": 38,
+                  "classroom": ""
+                },
+                {
+                  "slot": 45,
+                  "classroom": ""
+                }
+              ]
             }
           ]
         },
@@ -25768,7 +25926,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Nurbanu Aydın",
+              "instructor": "Özlem Aksu Kurtoğlu",
               "schedule": []
             }
           ]
@@ -25796,7 +25954,24 @@
             {
               "number": "2",
               "instructor": "Nurbanu Aydın",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 15,
+                  "classroom": ""
+                },
+                {
+                  "slot": 22,
+                  "classroom": ""
+                },
+                {
+                  "slot": 52,
+                  "classroom": ""
+                },
+                {
+                  "slot": 59,
+                  "classroom": ""
+                }
+              ]
             }
           ]
         },
@@ -25953,19 +26128,19 @@
               "instructor": "Masumi Hiratsuka",
               "schedule": [
                 {
-                  "slot": 4,
+                  "slot": 15,
                   "classroom": ""
                 },
                 {
-                  "slot": 11,
+                  "slot": 22,
                   "classroom": ""
                 },
                 {
-                  "slot": 36,
+                  "slot": 52,
                   "classroom": ""
                 },
                 {
-                  "slot": 43,
+                  "slot": 59,
                   "classroom": ""
                 }
               ]
@@ -26009,19 +26184,19 @@
               "instructor": "Masumi Hiratsuka",
               "schedule": [
                 {
-                  "slot": 15,
+                  "slot": 4,
                   "classroom": ""
                 },
                 {
-                  "slot": 22,
+                  "slot": 11,
                   "classroom": ""
                 },
                 {
-                  "slot": 52,
+                  "slot": 36,
                   "classroom": ""
                 },
                 {
-                  "slot": 59,
+                  "slot": 43,
                   "classroom": ""
                 }
               ]
@@ -27274,17 +27449,68 @@
             {
               "number": "1",
               "instructor": "Gözde Esen",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 39,
+                  "classroom": ""
+                },
+                {
+                  "slot": 46,
+                  "classroom": ""
+                },
+                {
+                  "slot": 53,
+                  "classroom": ""
+                },
+                {
+                  "slot": 60,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "2",
               "instructor": "Tuğçe Özgen Genç",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 39,
+                  "classroom": ""
+                },
+                {
+                  "slot": 46,
+                  "classroom": ""
+                },
+                {
+                  "slot": 53,
+                  "classroom": ""
+                },
+                {
+                  "slot": 60,
+                  "classroom": ""
+                }
+              ]
             },
             {
               "number": "3",
               "instructor": "Ayşe Başak Tanyeri Günsür",
-              "schedule": []
+              "schedule": [
+                {
+                  "slot": 39,
+                  "classroom": ""
+                },
+                {
+                  "slot": 46,
+                  "classroom": ""
+                },
+                {
+                  "slot": 53,
+                  "classroom": ""
+                },
+                {
+                  "slot": 60,
+                  "classroom": ""
+                }
+              ]
             }
           ]
         },
@@ -33729,7 +33955,7 @@
             },
             {
               "number": "3",
-              "instructor": "Mary Katrina Krizan",
+              "instructor": "Jeremy Richard Spring & Mary Katrina Krizan",
               "schedule": []
             },
             {
@@ -39010,28 +39236,6 @@
           "code": "TRIN 134",
           "name": "Texts and Composition in French II",
           "sections": [
-            {
-              "number": "1",
-              "instructor": "Staff",
-              "schedule": [
-                {
-                  "slot": 1,
-                  "classroom": "(S)"
-                },
-                {
-                  "slot": 8,
-                  "classroom": ""
-                },
-                {
-                  "slot": 38,
-                  "classroom": ""
-                },
-                {
-                  "slot": 45,
-                  "classroom": ""
-                }
-              ]
-            },
             {
               "number": "2",
               "instructor": "Staff",

@@ -5673,97 +5673,97 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Staff",
+              "instructor": "İbrahim Mert Öztürk",
               "schedule": []
             },
             {
               "number": "2",
-              "instructor": "Staff",
+              "instructor": "Abdürrahim Özer",
               "schedule": []
             },
             {
               "number": "3",
-              "instructor": "Staff",
+              "instructor": "İbrahim Mert Öztürk",
               "schedule": []
             },
             {
               "number": "4",
-              "instructor": "Staff",
+              "instructor": "Nahide Işık Demirakın",
               "schedule": []
             },
             {
               "number": "5",
-              "instructor": "Staff",
+              "instructor": "İrfan Ertan",
               "schedule": []
             },
             {
               "number": "6",
-              "instructor": "Staff",
+              "instructor": "Nahide Işık Demirakın",
               "schedule": []
             },
             {
               "number": "7",
-              "instructor": "Staff",
+              "instructor": "Mert Oğur",
               "schedule": []
             },
             {
               "number": "8",
-              "instructor": "Staff",
+              "instructor": "Mert Oğur",
               "schedule": []
             },
             {
               "number": "9",
-              "instructor": "Staff",
+              "instructor": "Ahmet Hilmi Güven",
               "schedule": []
             },
             {
               "number": "10",
-              "instructor": "Staff",
+              "instructor": "İbrahim Mert Öztürk",
               "schedule": []
             },
             {
               "number": "11",
-              "instructor": "Staff",
+              "instructor": "Mert Oğur",
               "schedule": []
             },
             {
               "number": "12",
-              "instructor": "Staff",
+              "instructor": "Abdürrahim Özer",
               "schedule": []
             },
             {
               "number": "13",
-              "instructor": "Staff",
+              "instructor": "Nahide Işık Demirakın",
               "schedule": []
             },
             {
               "number": "14",
-              "instructor": "Staff",
+              "instructor": "İrfan Ertan",
               "schedule": []
             },
             {
               "number": "15",
-              "instructor": "Staff",
+              "instructor": "Nahide Işık Demirakın",
               "schedule": []
             },
             {
               "number": "16",
-              "instructor": "Staff",
+              "instructor": "Abdürrahim Özer",
               "schedule": []
             },
             {
               "number": "17",
-              "instructor": "Kudret Emiroğlu",
+              "instructor": "İrfan Ertan",
               "schedule": []
             },
             {
               "number": "18",
-              "instructor": "Staff",
+              "instructor": "İbrahim Mert Öztürk",
               "schedule": []
             },
             {
               "number": "19",
-              "instructor": "Staff",
+              "instructor": "Abdürrahim Özer",
               "schedule": []
             }
           ]
@@ -8450,6 +8450,11 @@
               "number": "5",
               "instructor": "Staff",
               "schedule": []
+            },
+            {
+              "number": "6",
+              "instructor": "Staff",
+              "schedule": []
             }
           ]
         },
@@ -8480,17 +8485,6 @@
             },
             {
               "number": "2",
-              "instructor": "Staff",
-              "schedule": []
-            }
-          ]
-        },
-        {
-          "code": "LNG 134",
-          "name": "Intermediate German I",
-          "sections": [
-            {
-              "number": "1",
               "instructor": "Staff",
               "schedule": []
             }
@@ -8603,12 +8597,12 @@
             },
             {
               "number": "3",
-              "instructor": "Staff",
+              "instructor": "Özlem Aksu Kurtoğlu",
               "schedule": []
             },
             {
               "number": "4",
-              "instructor": "Staff",
+              "instructor": "Nurbanu Aydın",
               "schedule": []
             }
           ]
@@ -8619,7 +8613,7 @@
           "sections": [
             {
               "number": "1",
-              "instructor": "Nurbanu Aydın",
+              "instructor": "Özlem Aksu Kurtoğlu",
               "schedule": []
             }
           ]
@@ -12037,7 +12031,7 @@
             },
             {
               "number": "3",
-              "instructor": "Mary Katrina Krizan",
+              "instructor": "Jeremy Richard Spring & Mary Katrina Krizan",
               "schedule": []
             },
             {
@@ -14251,11 +14245,6 @@
           "code": "TRIN 134",
           "name": "Texts and Composition in French II",
           "sections": [
-            {
-              "number": "1",
-              "instructor": "Staff",
-              "schedule": []
-            },
             {
               "number": "2",
               "instructor": "Staff",
